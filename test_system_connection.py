@@ -1,0 +1,22 @@
+import unittest
+from datetime import datetime,timedelta,timezone
+from integration_engine import evaluate_event
+from paper_ledger import initial
+from system_connection import simulate
+class SystemTests(unittest.TestCase):
+    def test_pipeline(self):
+        t="2026-12-16T14:30:00Z"
+        e=dict(id="q",feed="iex",item_codes=["2.02"],first_seen=t,mapping_decision_at=t,issuer_mapping=dict(symbol="X",mapping_observed_at=t))
+        q=dict(symbol="X",feed="iex",as_of=t,entry=10,stop=9.8)
+        a=dict(equity=100,cash=100,open_positions=0,daily_loss=0)
+        rows=[]
+        for i in range(60):
+            x=datetime(2026,9,1,tzinfo=timezone.utc)+timedelta(days=i//2)
+            rows.append(dict(id=str(i),feed="iex",item_codes=["2.02"],source_kind="observed",entry_at=x.isoformat(),available_at=(x+timedelta(hours=4)).isoformat(),returns={str(h):.01 for h in (15,30,60,180)}))
+        b=dict(symbol="X",feed="iex",start="2026-12-16T14:31:00Z",end="2026-12-16T14:32:00Z",open=9.99,high=10.1,low=9.9,close=10)
+        s,ints=simulate(initial(),[evaluate_event(e,rows,t,a,q)],{"X":q},[b],b["end"])
+        self.assertIn("X",s["positions"])
+        self.assertEqual(len(s["fills"]),1)
+        self.assertEqual(simulate(s,[],{},[b],b["end"],ints)[0],s)
+        s,_=simulate(initial(),[evaluate_event(e,[],t,a,q)],{"X":q},[b],b["end"])
+        self.assertEqual(s["fills"],[])
