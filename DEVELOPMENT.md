@@ -68,3 +68,6 @@
 
 ## 2026-12-16 — iteration 17
 - Added decision_engine.py (4c59e6f) and synthetic tests (16efd76). Fixed ex-ante horizon default 60 minutes; requires 50 events, 20 days, 10k resamples, positive net mean and positive lower CI. Returns research candidate only, no order routing. Thresholds provisional, no profitability or OOS claim. Updated probe triggers. New tests pending runner verification. Latest persisted state 99 events, 74 mapped, zero orders; authorized outcome storage remains unresolved. Pages configured by owner, deployment not independently verified.
+
+## 2026-12-16 — iteration 18
+- Rebuilt monochrome terminal (c949db1) with animated event gravity, actual event-to-catalyst constellation, explicitly synthetic path visualization, and stored-outcome learning core. Archive remains searchable text for exact metadata. No trained neural network or actual Monte Carlo result claimed. Browser rendering and Pages deployment pending verification. No change to trading or collector.
