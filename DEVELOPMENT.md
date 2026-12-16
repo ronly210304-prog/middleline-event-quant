@@ -83,3 +83,6 @@
 
 ## 2026-12-16 — iteration 21
 - Verified prior ledger run 49777009074: 34 tests passed, no completed real paths. Added adaptive_memory.py (2cdac22) and synthetic tests (cb26e03): ex-ante prediction audit, horizon maturity, feed matching, dedup, Brier score, calibration bins, nontraded outcomes. In-memory only; no actual recalibration or persistent authorized outcomes yet. New test results pending. Terminal final polish deferred until engine integration. Other projects unchanged.
+
+## 2026-12-16 — iteration 22
+- Verified run 49777332268: 35 tests passed, no completed real paths. Added integration_engine.py (c5f3b51) and synthetic integration test (bfd70be): event readiness, matching feed/symbol, 60-second quote freshness, conditional estimate, decision and risk sizing, duplicate position check. Pure orchestration only; no fills, adaptive update, persistence or real quote acquisition connected. Default 60-minute horizon and quote freshness provisional. New tests pending. Terminal unchanged; other projects unchanged.
