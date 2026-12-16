@@ -119,3 +119,6 @@
 
 ## 2026-12-16 — iteration 33 / restart recovery
 - Added local atomic JSON checkpoint (0613c4e) and synthetic roundtrip/missing-intent test (5555182). Single-writer persistent volume required; not connected to live probe or public storage. CI result not yet verified. No vendor data persisted, no other workflows changed.
+
+## 2026-12-16 — iteration 34
+- Integrated local checkpoint into simulation cycle (b43110b), extended synthetic integration test for entry, restart, replay, timed exit and second restart (cdb2449). CI lookup returned no runs; tests not verified. Requires authorized persistent volume, single writer, complete chronological bar batches. Live probe remains read-only. No other workflows changed.
