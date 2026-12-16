@@ -1,6 +1,9 @@
 name: Market data probe
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['market_probe.py', 'market_data.py', '.github/workflows/market-probe.yml']
 permissions:
   contents: read
 jobs:
