@@ -26,3 +26,8 @@
 ## 2026-12-16 — iteration 5
 - Added price_paths.py (60adaa8) and test_price_paths.py (d94c79b): prospective entry anchor after first observation and mapping, completed same-session contiguous minute bars only, exact symbol match, 5/15/30/60/180-minute return and MFE/MAE, no silent gap fill. Research only; no orders.
 - Current model excludes events whose anchor is outside regular hours; exchange calendar, provider licensing, actual data ingestion, observed availability timestamps and integration remain pending. Tests use synthetic fixtures only; runner result for new tests not verified. Last verified state 99 SEC events and zero orders. No paid service or live trading.
+
+## 2026-12-16 — iteration 6
+- Added market_data.py (58a8813): read-only Alpaca historical minute bar adapter with IEX feed, raw adjustment, bounded pagination, explicit time window and environment credentials. Added test_market_data.py (237c4b5) using synthetic HTTP responses. No live calls or orders made.
+- Free Basic data is IEX-limited; https://docs.alpaca.markets/us/docs/about-market-data-api and https://docs.alpaca.markets/us/docs/market-data-faq . Provider data and derived outputs must not be committed publicly without permission. Adapter remains opt-in and disconnected from public persistence; use authorized personal research storage. No credential values logged.
+- Last verified state 99 SEC events. New tests and actual provider connectivity remain unverified. Next: verify credentials and permitted storage, calendar integration and end-to-end outcome collection. No paid API or live trading.
