@@ -92,3 +92,6 @@
 
 ## 2026-12-16 — iteration 24
 - Verified checkpoint run 49778420497: 38 tests passed. Added bounded operation cycle, dedup, future-event exclusion and in-memory abstention journal (3f0d1d6), tests (8b9739a), and wired actual SEC metadata into event probe with explicitly empty history and no quotes. No candidate execution or durable learning; independent candidate sizes are not simultaneous allocations. New integration run pending. Vendor storage remains unresolved. Terminal and other projects unchanged.
+
+## 2026-12-16 — iteration 25
+- Verified run 49778737135: 39 tests passed, real SEC research cycle abstention verified, no completed paths. Added paper_execution.py (54edb3f), synthetic test (881cb00): completed next-minute bars, provisional 5 bps slippage and 5 bps fee per side, risk recheck, gap-aware stop, time exit, replay protection. No actual fills or workflow execution connection; missing-bar/session handling, aggregate risk and durable storage remain open. New tests pending. Terminal and other projects unchanged.
