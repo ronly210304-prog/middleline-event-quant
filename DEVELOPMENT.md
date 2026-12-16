@@ -56,3 +56,6 @@
 
 ## 2026-12-16 — iteration 13
 - Verified manual collector run 49774398130 succeeded; persisted report 10:24 UTC: 99 events, 74 mapped, zero orders. Updated separate event probe triggers (3bb9c2b) for state and statistical module changes; collector unchanged. Added docs/index.html (94d8e56), public report fetch and animated projected 3D wireframe pipeline, explicit unverified probability labels. Browser rendering and new probe results not yet verified. No paid APIs, vendor data publication or live orders. Next: verify completed paths and authorized durable storage.
+
+## 2026-12-16 — iteration 14
+- Verified run 49774771835: 25 tests passed, calendar received, mapped events verified, no completed paths. Added searchable public event metadata and stored-outcome audit to docs/index.html (ef59d0e). Learning status remains unverified; no vendor data published. GitHub Pages requires owner to enable main /docs in Settings; connector lacks Pages configuration. Browser test pending. Collector and other projects unchanged.
