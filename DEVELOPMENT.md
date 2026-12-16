@@ -80,3 +80,6 @@
 
 ## 2026-12-16 — iteration 20
 - Verified run 49776740052: 32 tests passed, no completed actual paths. Added pure decimal paper ledger (56bffe0), synthetic tests (5897393), and workflow trigger. Initial $100, fees, cash conservation, four slots, full closes, duplicate fill ID protection, JSON roundtrip, mark-to-market. No actual fills, durable atomic persistence, timestamp validation, or broker routing. New tests pending. Authorized price storage remains blocker; other projects unchanged.
+
+## 2026-12-16 — iteration 21
+- Verified prior ledger run 49777009074: 34 tests passed, no completed real paths. Added adaptive_memory.py (2cdac22) and synthetic tests (cb26e03): ex-ante prediction audit, horizon maturity, feed matching, dedup, Brier score, calibration bins, nontraded outcomes. In-memory only; no actual recalibration or persistent authorized outcomes yet. New test results pending. Terminal final polish deferred until engine integration. Other projects unchanged.
