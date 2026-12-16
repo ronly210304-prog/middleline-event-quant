@@ -5,6 +5,7 @@ import json
 from engine import FILE
 from event_observation import observe_batch
 from operation_cycle import cycle
+from history_bridge import history_rows
 
 def main():
     try:
@@ -22,6 +23,10 @@ def main():
         if not sessions: raise RuntimeError('empty calendar')
         print('Event probe: exchange calendar received')
         results=observe_batch(events.values(),now.isoformat(),limit=100,sessions=sessions)
+        cutoff=datetime.now(timezone.utc).isoformat()
+        history=history_rows(events.values(),results,cutoff)
+        cycle([dict(e,feed="iex") for e in events.values()],history,cutoff,{"equity":100,"cash":100,"open_positions":0,"daily_loss":0})
+        print("Event probe: observation-to-research bridge executed")
         if not results:
             print("Event probe: no mapped events")
             return 1
