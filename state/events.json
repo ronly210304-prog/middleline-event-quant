@@ -1,0 +1,2208 @@
+{
+  "969e8e500f9d9c28d796c35c344fb5988c1830728e274b067f3a64b7cb24717e": {
+    "id": "969e8e500f9d9c28d796c35c344fb5988c1830728e274b067f3a64b7cb24717e",
+    "accession": "0000950103-26-019315",
+    "title": "8-K - Braze, Inc. (0001676238) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1676238/000095010326019315/0000950103-26-019315-index.htm",
+    "source_updated": "2026-12-15T17:30:54-05:00",
+    "first_seen": "2026-12-16T05:25:36.490386+00:00",
+    "item_codes": [
+      "8.01"
+    ],
+    "catalysts": [
+      "other"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "85046c6a1991bd98376f24542ccffc044febb907d43ed130db34d88d74b9ee85": {
+    "id": "85046c6a1991bd98376f24542ccffc044febb907d43ed130db34d88d74b9ee85",
+    "accession": "0000812011-26-000183",
+    "title": "8-K - VAIL RESORTS INC (0000812011) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/812011/000081201126000183/0000812011-26-000183-index.htm",
+    "source_updated": "2026-12-15T17:28:41-05:00",
+    "first_seen": "2026-12-16T05:25:36.490844+00:00",
+    "item_codes": [
+      "5.07",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "526bf0a7c2bceefcc1bea16cb114bb9db8c264200da67ff9dedd304f15b55a0b": {
+    "id": "526bf0a7c2bceefcc1bea16cb114bb9db8c264200da67ff9dedd304f15b55a0b",
+    "accession": "0001493152-26-056906",
+    "title": "8-K - Eightco Holdings Inc. (0001892492) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1892492/000149315226056906/0001493152-26-056906-index.htm",
+    "source_updated": "2026-12-15T17:28:13-05:00",
+    "first_seen": "2026-12-16T05:25:36.490913+00:00",
+    "item_codes": [
+      "5.03",
+      "5.07",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "1a0eeb8d48979b56272d3ecf61d4d87dff22a06dacf8b0c9e55ae29bbba62ed0": {
+    "id": "1a0eeb8d48979b56272d3ecf61d4d87dff22a06dacf8b0c9e55ae29bbba62ed0",
+    "accession": "0001493152-26-056899",
+    "title": "8-K - Kairos Pharma, LTD. (0001962011) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1962011/000149315226056899/0001493152-26-056899-index.htm",
+    "source_updated": "2026-12-15T17:25:16-05:00",
+    "first_seen": "2026-12-16T05:25:36.490967+00:00",
+    "item_codes": [
+      "5.07",
+      "8.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "other"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "ec52c380e8f91a2457c2237849cb4d978e8b40397e2eee3e6d23a2cce7c16636": {
+    "id": "ec52c380e8f91a2457c2237849cb4d978e8b40397e2eee3e6d23a2cce7c16636",
+    "accession": "0001104659-26-137429",
+    "title": "8-K - ICAHN ENTERPRISES L.P. (0000813762) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/813762/000110465926137429/0001104659-26-137429-index.htm",
+    "source_updated": "2026-12-15T17:24:50-05:00",
+    "first_seen": "2026-12-16T05:25:36.491013+00:00",
+    "item_codes": [
+      "1.02",
+      "2.01",
+      "7.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "agreement_termination",
+      "acquisition_disposition",
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "6a753386287efabcf551d7615516df7aa931dd5dc0c1b51841348dd8d57cdf46": {
+    "id": "6a753386287efabcf551d7615516df7aa931dd5dc0c1b51841348dd8d57cdf46",
+    "accession": "0001493152-26-056897",
+    "title": "8-K - Venu Holding Corp (0001770501) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1770501/000149315226056897/0001493152-26-056897-index.htm",
+    "source_updated": "2026-12-15T17:23:51-05:00",
+    "first_seen": "2026-12-16T05:25:36.491065+00:00",
+    "item_codes": [
+      "3.02",
+      "8.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "equity_issuance",
+      "other",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "843dafbe8e2382ffcd98c3f7f9f60e10a9f208805ae22a162ae6a22f2c5b9a34": {
+    "id": "843dafbe8e2382ffcd98c3f7f9f60e10a9f208805ae22a162ae6a22f2c5b9a34",
+    "accession": "0001104659-26-137427",
+    "title": "8-K - PRINCIPAL FINANCIAL GROUP INC (0001126328) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926137427/0001104659-26-137427-index.htm",
+    "source_updated": "2026-12-15T17:23:45-05:00",
+    "first_seen": "2026-12-16T05:25:36.491112+00:00",
+    "item_codes": [
+      "5.04",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "b635d16dba8d27fcff91110b6139dc955ffda71398c146507b382e4747f01acb": {
+    "id": "b635d16dba8d27fcff91110b6139dc955ffda71398c146507b382e4747f01acb",
+    "accession": "0001628280-26-079369",
+    "title": "8-K - GREIF, INC (0000043920) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/43920/000162828026079369/0001628280-26-079369-index.htm",
+    "source_updated": "2026-12-15T17:21:47-05:00",
+    "first_seen": "2026-12-16T05:25:36.491154+00:00",
+    "item_codes": [
+      "5.04",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "09cf42c06037978aca5549c6bcb30e96c132af70305b076a1e7cec993d0924e9": {
+    "id": "09cf42c06037978aca5549c6bcb30e96c132af70305b076a1e7cec993d0924e9",
+    "accession": "0001079973-26-001626",
+    "title": "8-K - BION ENVIRONMENTAL TECHNOLOGIES INC (0000875729) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/875729/000107997326001626/0001079973-26-001626-index.htm",
+    "source_updated": "2026-12-15T17:21:21-05:00",
+    "first_seen": "2026-12-16T05:25:36.491200+00:00",
+    "item_codes": [
+      "1.01",
+      "2.03",
+      "9.01"
+    ],
+    "catalysts": [
+      "material_agreement",
+      "debt",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "4fd40550792e2290257f788da8a217da3fef4b9ed8220a20cdfc9bd680fa7b51": {
+    "id": "4fd40550792e2290257f788da8a217da3fef4b9ed8220a20cdfc9bd680fa7b51",
+    "accession": "0000916540-26-000031",
+    "title": "8-K - DARLING INGREDIENTS INC. (0000916540) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/916540/000091654026000031/0000916540-26-000031-index.htm",
+    "source_updated": "2026-12-15T17:20:51-05:00",
+    "first_seen": "2026-12-16T05:25:36.491247+00:00",
+    "item_codes": [
+      "7.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "0d833f7b9d25651f22c54ac9af45f16bd5e84c3d4d4f99aefd21205f4e5e2e76": {
+    "id": "0d833f7b9d25651f22c54ac9af45f16bd5e84c3d4d4f99aefd21205f4e5e2e76",
+    "accession": "0001628280-26-079365",
+    "title": "8-K/A - HF Sinclair Corp (0001915657) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1915657/000162828026079365/0001628280-26-079365-index.htm",
+    "source_updated": "2026-12-15T17:19:01-05:00",
+    "first_seen": "2026-12-16T05:25:36.491291+00:00",
+    "item_codes": [
+      "5.04",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "05d0af4897a1928f245a65e46d7b2a83bcb1c35b0eaa49d623a159cafc90679c": {
+    "id": "05d0af4897a1928f245a65e46d7b2a83bcb1c35b0eaa49d623a159cafc90679c",
+    "accession": "0001213900-26-129796",
+    "title": "8-K/A - Tessera Defense & Homeland Security Inc. (0001739174) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1739174/000121390026129796/0001213900-26-129796-index.htm",
+    "source_updated": "2026-12-15T17:16:25-05:00",
+    "first_seen": "2026-12-16T05:25:36.491337+00:00",
+    "item_codes": [
+      "4.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "auditor_change",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "5f0430827cd86971a5a2359f796537a061584cd8e577c8067d04826bc5ee0ae6": {
+    "id": "5f0430827cd86971a5a2359f796537a061584cd8e577c8067d04826bc5ee0ae6",
+    "accession": "0001104659-26-137418",
+    "title": "8-K - International Seaways, Inc. (0001679049) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1679049/000110465926137418/0001104659-26-137418-index.htm",
+    "source_updated": "2026-12-15T17:15:22-05:00",
+    "first_seen": "2026-12-16T05:25:36.491381+00:00",
+    "item_codes": [
+      "5.02",
+      "9.01"
+    ],
+    "catalysts": [
+      "management_change",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "7eaf265e2031000e281893f9d22c2ad405772fdf7a54e3349f7f376d0d0d0c8d": {
+    "id": "7eaf265e2031000e281893f9d22c2ad405772fdf7a54e3349f7f376d0d0d0c8d",
+    "accession": "0001859392-26-000119",
+    "title": "8-K - Galaxy Digital Inc. (0001859392) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1859392/000185939226000119/0001859392-26-000119-index.htm",
+    "source_updated": "2026-12-15T17:14:44-05:00",
+    "first_seen": "2026-12-16T05:25:36.491426+00:00",
+    "item_codes": [
+      "7.01"
+    ],
+    "catalysts": [
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "29ff7be18d177e9abce8ac4e224b3c2deceb41e8586271453c5dce09c629da8f": {
+    "id": "29ff7be18d177e9abce8ac4e224b3c2deceb41e8586271453c5dce09c629da8f",
+    "accession": "0001999371-26-027677",
+    "title": "8-K - CASEYS GENERAL STORES INC (0000726958) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/726958/000199937126027677/0001999371-26-027677-index.htm",
+    "source_updated": "2026-12-15T17:12:45-05:00",
+    "first_seen": "2026-12-16T05:25:36.491468+00:00",
+    "item_codes": [
+      "5.04",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "d69df19523951a08ea163bea41ab7aecbaba625093e767ca444a518b14fa89a8": {
+    "id": "d69df19523951a08ea163bea41ab7aecbaba625093e767ca444a518b14fa89a8",
+    "accession": "0001023731-26-000190",
+    "title": "8-K - 8X8 INC /DE/ (0001023731) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1023731/000102373126000190/0001023731-26-000190-index.htm",
+    "source_updated": "2026-12-15T17:11:37-05:00",
+    "first_seen": "2026-12-16T05:25:36.491510+00:00",
+    "item_codes": [
+      "1.01",
+      "1.02",
+      "2.03",
+      "9.01"
+    ],
+    "catalysts": [
+      "material_agreement",
+      "agreement_termination",
+      "debt",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "80c65a42ecf5849228001530a0e367775b672f4660684a9e901bd1cf5c0e678c": {
+    "id": "80c65a42ecf5849228001530a0e367775b672f4660684a9e901bd1cf5c0e678c",
+    "accession": "0001328581-26-000036",
+    "title": "8-K - BOISE CASCADE Co (0001328581) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1328581/000132858126000036/0001328581-26-000036-index.htm",
+    "source_updated": "2026-12-15T17:10:17-05:00",
+    "first_seen": "2026-12-16T05:25:36.491558+00:00",
+    "item_codes": [
+      "5.04",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "71690dd8e79231a6a81a8ac764b0f4635fb5d33e1a8334e5490e10b67573ffc3": {
+    "id": "71690dd8e79231a6a81a8ac764b0f4635fb5d33e1a8334e5490e10b67573ffc3",
+    "accession": "0001493152-26-056886",
+    "title": "8-K/A - Quetta Acquisition Corp (0001978528) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1978528/000149315226056886/0001493152-26-056886-index.htm",
+    "source_updated": "2026-12-15T17:09:56-05:00",
+    "first_seen": "2026-12-16T05:25:36.491601+00:00",
+    "item_codes": [
+      "5.07",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "33d4c05796885fff6f6e6365cbb4264da89e456d64f867ef03f1f0634bd079a5": {
+    "id": "33d4c05796885fff6f6e6365cbb4264da89e456d64f867ef03f1f0634bd079a5",
+    "accession": "0001628280-26-079363",
+    "title": "8-K - Nuveen Farmland REIT (0002085428) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/2085428/000162828026079363/0001628280-26-079363-index.htm",
+    "source_updated": "2026-12-15T17:08:30-05:00",
+    "first_seen": "2026-12-16T05:25:36.491642+00:00",
+    "item_codes": [
+      "8.01"
+    ],
+    "catalysts": [
+      "other"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "cff2570fd552847c73680b20307dfc01e5009789f2f00f70963f000f0a9b9934": {
+    "id": "cff2570fd552847c73680b20307dfc01e5009789f2f00f70963f000f0a9b9934",
+    "accession": "0001003078-26-000145",
+    "title": "8-K - MSC INDUSTRIAL DIRECT CO INC (0001003078) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1003078/000100307826000145/0001003078-26-000145-index.htm",
+    "source_updated": "2026-12-15T17:07:53-05:00",
+    "first_seen": "2026-12-16T05:25:36.491683+00:00",
+    "item_codes": [
+      "7.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "068b5e95b827d4862106f0ed245b5519dc52361b899a767e778440c68cffef12": {
+    "id": "068b5e95b827d4862106f0ed245b5519dc52361b899a767e778440c68cffef12",
+    "accession": "0001674335-26-000149",
+    "title": "8-K - JELD-WEN Holding, Inc. (0001674335) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1674335/000167433526000149/0001674335-26-000149-index.htm",
+    "source_updated": "2026-12-15T17:06:27-05:00",
+    "first_seen": "2026-12-16T05:25:36.491722+00:00",
+    "item_codes": [
+      "3.01",
+      "7.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "1072f9d82fdb58146f7275553725b77486d9622b38c7092a4fd3039717f01029": {
+    "id": "1072f9d82fdb58146f7275553725b77486d9622b38c7092a4fd3039717f01029",
+    "accession": "0001213900-26-129780",
+    "title": "8-K - Allarity Therapeutics, Inc. (0001860657) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1860657/000121390026129780/0001213900-26-129780-index.htm",
+    "source_updated": "2026-12-15T17:05:14-05:00",
+    "first_seen": "2026-12-16T05:25:36.491764+00:00",
+    "item_codes": [
+      "5.02"
+    ],
+    "catalysts": [
+      "management_change"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "ad8600478896ebdb645994be479b6766c44bc7bac0e356f07604082cdafad77f": {
+    "id": "ad8600478896ebdb645994be479b6766c44bc7bac0e356f07604082cdafad77f",
+    "accession": "0001104659-26-137400",
+    "title": "8-K - DeFi Capital Markets, Inc. (0000102109) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/102109/000110465926137400/0001104659-26-137400-index.htm",
+    "source_updated": "2026-12-15T17:03:57-05:00",
+    "first_seen": "2026-12-16T05:25:36.491854+00:00",
+    "item_codes": [
+      "5.03",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "08bf9f69483810f7b782d2cd62117bd2c12cacf148be3d26e76b27ed62889cb7": {
+    "id": "08bf9f69483810f7b782d2cd62117bd2c12cacf148be3d26e76b27ed62889cb7",
+    "accession": "0000899051-26-000166",
+    "title": "8-K - ALLSTATE CORP (0000899051) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/0000899051-26-000166-index.htm",
+    "source_updated": "2026-12-15T17:01:33-05:00",
+    "first_seen": "2026-12-16T05:25:36.491896+00:00",
+    "item_codes": [
+      "8.01"
+    ],
+    "catalysts": [
+      "other"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "51af12adf0b2c950a0f43d7ef609b71d7bfd4983783db3392893cf555fa50611": {
+    "id": "51af12adf0b2c950a0f43d7ef609b71d7bfd4983783db3392893cf555fa50611",
+    "accession": "0001214659-26-015475",
+    "title": "8-K - Pearl Diver Credit Co Inc. (0001998043) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1998043/000121465926015475/0001214659-26-015475-index.htm",
+    "source_updated": "2026-12-15T17:00:31-05:00",
+    "first_seen": "2026-12-16T05:25:36.491934+00:00",
+    "item_codes": [
+      "8.01"
+    ],
+    "catalysts": [
+      "other"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "980f70ff6c0d4f2b92aec21305080252a7a1fc04b1cea1882386ac3d3640e1c1": {
+    "id": "980f70ff6c0d4f2b92aec21305080252a7a1fc04b1cea1882386ac3d3640e1c1",
+    "accession": "0001213900-26-129771",
+    "title": "8-K - TEG OVERSEAS, INC. (0001999261) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1999261/000121390026129771/0001213900-26-129771-index.htm",
+    "source_updated": "2026-12-15T17:00:14-05:00",
+    "first_seen": "2026-12-16T05:25:36.491967+00:00",
+    "item_codes": [
+      "4.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "auditor_change",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "0057a6257501e77fa9e520cdd780bba59a79ca5146fca170a81969450869b840": {
+    "id": "0057a6257501e77fa9e520cdd780bba59a79ca5146fca170a81969450869b840",
+    "accession": "0001193125-26-497675",
+    "title": "8-K - CIVISTA BANCSHARES, INC. (0000944745) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/944745/000119312526497675/0001193125-26-497675-index.htm",
+    "source_updated": "2026-12-15T17:00:14-05:00",
+    "first_seen": "2026-12-16T05:25:36.492007+00:00",
+    "item_codes": [
+      "8.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "other",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "d13a3564c8452192ecdf132def6ec0ffab673f2b03fff54196534310315eaf2c": {
+    "id": "d13a3564c8452192ecdf132def6ec0ffab673f2b03fff54196534310315eaf2c",
+    "accession": "0001193125-26-497668",
+    "title": "8-K - Overland Advantage (0001965934) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1965934/000119312526497668/0001193125-26-497668-index.htm",
+    "source_updated": "2026-12-15T16:58:24-05:00",
+    "first_seen": "2026-12-16T05:25:36.492052+00:00",
+    "item_codes": [
+      "3.02"
+    ],
+    "catalysts": [
+      "equity_issuance"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "db3b488ce2d46cf706efd01a37efeaee2e89a5709dd5891cf7ce8b22d279dde0": {
+    "id": "db3b488ce2d46cf706efd01a37efeaee2e89a5709dd5891cf7ce8b22d279dde0",
+    "accession": "0001376139-26-000054",
+    "title": "8-K - CVR ENERGY INC (0001376139) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1376139/000137613926000054/0001376139-26-000054-index.htm",
+    "source_updated": "2026-12-15T16:55:03-05:00",
+    "first_seen": "2026-12-16T05:25:36.492088+00:00",
+    "item_codes": [
+      "1.01",
+      "2.01",
+      "2.03",
+      "3.02",
+      "3.03",
+      "5.03",
+      "7.01",
+      "8.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "material_agreement",
+      "acquisition_disposition",
+      "debt",
+      "equity_issuance",
+      "unclassified",
+      "unclassified",
+      "unclassified",
+      "other",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "38d38a31a5d71e23445dfaa2a888d7ecc73bc9ad0b0845285075c86f77785bd7": {
+    "id": "38d38a31a5d71e23445dfaa2a888d7ecc73bc9ad0b0845285075c86f77785bd7",
+    "accession": "0001628280-26-079354",
+    "title": "8-K - Ascend Wellness Holdings, Inc. (0001756390) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1756390/000162828026079354/0001628280-26-079354-index.htm",
+    "source_updated": "2026-12-15T16:52:56-05:00",
+    "first_seen": "2026-12-16T05:25:36.492149+00:00",
+    "item_codes": [
+      "8.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "other",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "d42bac2a540bc97de0fb698e7a32af7f9aad9d8db5ea22c18bb0698a40bec0d0": {
+    "id": "d42bac2a540bc97de0fb698e7a32af7f9aad9d8db5ea22c18bb0698a40bec0d0",
+    "accession": "0001628280-26-079353",
+    "title": "8-K - Zurn Elkay Water Solutions Corp (0001439288) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1439288/000162828026079353/0001628280-26-079353-index.htm",
+    "source_updated": "2026-12-15T16:52:39-05:00",
+    "first_seen": "2026-12-16T05:25:36.492190+00:00",
+    "item_codes": [
+      "5.04",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "03df208cf3a5f20a95f07ab5d005c4a40e8e08808273b9d77024bdd2be7b1316": {
+    "id": "03df208cf3a5f20a95f07ab5d005c4a40e8e08808273b9d77024bdd2be7b1316",
+    "accession": "0000046619-26-000023",
+    "title": "8-K - HEICO CORP (0000046619) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/46619/000004661926000023/0000046619-26-000023-index.htm",
+    "source_updated": "2026-12-15T16:50:37-05:00",
+    "first_seen": "2026-12-16T05:25:36.492230+00:00",
+    "item_codes": [
+      "2.02",
+      "9.01"
+    ],
+    "catalysts": [
+      "earnings",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "90b8b6b5d3405d60f1f4ce236fc021d328353b54630f6d7bed28244d460f7777": {
+    "id": "90b8b6b5d3405d60f1f4ce236fc021d328353b54630f6d7bed28244d460f7777",
+    "accession": "0001539497-26-003343",
+    "title": "8-K - Citigroup Commercial Mortgage Trust 2026-MFAM2 (0002161829) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/2161829/000153949726003343/0001539497-26-003343-index.htm",
+    "source_updated": "2026-12-15T16:46:30-05:00",
+    "first_seen": "2026-12-16T05:25:36.492269+00:00",
+    "item_codes": [
+      "8.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "other",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "028263c18b4cf75d0941206bb331c63df57b66c3db55cbb188188151c9dc06b3": {
+    "id": "028263c18b4cf75d0941206bb331c63df57b66c3db55cbb188188151c9dc06b3",
+    "accession": "0001140361-26-048181",
+    "title": "8-K - Cenntro Inc. (0001707919) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1707919/000114036126048181/0001140361-26-048181-index.htm",
+    "source_updated": "2026-12-15T16:45:52-05:00",
+    "first_seen": "2026-12-16T05:25:36.492306+00:00",
+    "item_codes": [
+      "5.03",
+      "7.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "06c5563e9719188a98347b446abdf2985cf3310eeddd4bc1701446866143447d": {
+    "id": "06c5563e9719188a98347b446abdf2985cf3310eeddd4bc1701446866143447d",
+    "accession": "0000939057-26-000322",
+    "title": "8-K - PROVIDENT FINANCIAL HOLDINGS INC (0001010470) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1010470/000093905726000322/0000939057-26-000322-index.htm",
+    "source_updated": "2026-12-15T16:45:26-05:00",
+    "first_seen": "2026-12-16T05:25:36.492349+00:00",
+    "item_codes": [
+      "5.04",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "5453602cc078497863c03adb83bfc6d2c5a37d848a2715aaa87e84d03c9cff99": {
+    "id": "5453602cc078497863c03adb83bfc6d2c5a37d848a2715aaa87e84d03c9cff99",
+    "accession": "0001628280-26-079340",
+    "title": "8-K - Driven Brands Holdings Inc. (0001804745) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1804745/000162828026079340/0001628280-26-079340-index.htm",
+    "source_updated": "2026-12-15T16:45:11-05:00",
+    "first_seen": "2026-12-16T05:25:36.492394+00:00",
+    "item_codes": [
+      "5.02"
+    ],
+    "catalysts": [
+      "management_change"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "1734a6e8a10640bdb9db9a8258ab93d5da8117b9795c46c078de021c5448b328": {
+    "id": "1734a6e8a10640bdb9db9a8258ab93d5da8117b9795c46c078de021c5448b328",
+    "accession": "0001193125-26-497628",
+    "title": "8-K - DANA Inc (0000026780) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/26780/000119312526497628/0001193125-26-497628-index.htm",
+    "source_updated": "2026-12-15T16:44:34-05:00",
+    "first_seen": "2026-12-16T05:25:36.492435+00:00",
+    "item_codes": [
+      "1.01",
+      "2.03",
+      "8.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "material_agreement",
+      "debt",
+      "other",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "8cb67adca50852a27cfea5368dbb2abc3f22de80449cf877da91c4ea2c91e19a": {
+    "id": "8cb67adca50852a27cfea5368dbb2abc3f22de80449cf877da91c4ea2c91e19a",
+    "accession": "0001539497-26-003342",
+    "title": "8-K - BBCMS Mortgage Trust 2026-5C44 (0002168148) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/2168148/000153949726003342/0001539497-26-003342-index.htm",
+    "source_updated": "2026-12-15T16:43:55-05:00",
+    "first_seen": "2026-12-16T05:25:36.492480+00:00",
+    "item_codes": [
+      "8.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "other",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "ead51cc6b1444ef67c27c3d3e9fb7f9a21a61f76214a4a069c1ee4e145b4652c": {
+    "id": "ead51cc6b1444ef67c27c3d3e9fb7f9a21a61f76214a4a069c1ee4e145b4652c",
+    "accession": "0000950142-26-003289",
+    "title": "8-K - DANA Inc (0000026780) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/26780/000095014226003289/0000950142-26-003289-index.htm",
+    "source_updated": "2026-12-15T16:42:37-05:00",
+    "first_seen": "2026-12-16T05:25:36.492522+00:00",
+    "item_codes": [
+      "7.01",
+      "8.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "other",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "c2f64fe346a9cbf7f5937806902b531c0680965550194f64440e21a7753a0c6f": {
+    "id": "c2f64fe346a9cbf7f5937806902b531c0680965550194f64440e21a7753a0c6f",
+    "accession": "0001140361-26-048179",
+    "title": "8-K/A - Bank7 Corp. (0001746129) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1746129/000114036126048179/0001140361-26-048179-index.htm",
+    "source_updated": "2026-12-15T16:41:54-05:00",
+    "first_seen": "2026-12-16T05:25:36.492566+00:00",
+    "item_codes": [
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "a3047ea6dd8941e7692c2e95e96d0aa604a3291fdde9aad08f0dd9129658bdbf": {
+    "id": "a3047ea6dd8941e7692c2e95e96d0aa604a3291fdde9aad08f0dd9129658bdbf",
+    "accession": "0001628280-26-079335",
+    "title": "8-K - GRAIL, Inc. (0001699031) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1699031/000162828026079335/0001628280-26-079335-index.htm",
+    "source_updated": "2026-12-15T16:40:59-05:00",
+    "first_seen": "2026-12-16T05:25:36.492606+00:00",
+    "item_codes": [
+      "7.01",
+      "8.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "other",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "b8134d48a10ad0174ddf1aaf04c8165568ce9e614b6be33d1f16e38b83ca063c": {
+    "id": "b8134d48a10ad0174ddf1aaf04c8165568ce9e614b6be33d1f16e38b83ca063c",
+    "accession": "0001193125-26-497623",
+    "title": "8-K - BLUE RIDGE BANKSHARES, INC. (0000842717) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/842717/000119312526497623/0001193125-26-497623-index.htm",
+    "source_updated": "2026-12-15T16:40:56-05:00",
+    "first_seen": "2026-12-16T05:25:36.492647+00:00",
+    "item_codes": [
+      "5.07",
+      "8.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "other",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "d36886ef104b879438dc4e9a11b9e6eb4527f50bf441cfc44ad7f8265a17fd1b": {
+    "id": "d36886ef104b879438dc4e9a11b9e6eb4527f50bf441cfc44ad7f8265a17fd1b",
+    "accession": "0001213900-26-129754",
+    "title": "8-K - Planet Green Holdings Corp. (0001117057) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026129754/0001213900-26-129754-index.htm",
+    "source_updated": "2026-12-15T16:40:29-05:00",
+    "first_seen": "2026-12-16T05:25:36.492691+00:00",
+    "item_codes": [
+      "1.01",
+      "3.02",
+      "9.01"
+    ],
+    "catalysts": [
+      "material_agreement",
+      "equity_issuance",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "f74583e21961d15d6ca1e1dfd7a209aec1dfc2032610822cf176b1ac3c32ddee": {
+    "id": "f74583e21961d15d6ca1e1dfd7a209aec1dfc2032610822cf176b1ac3c32ddee",
+    "accession": "0001656472-26-000079",
+    "title": "8-K/A - Cronos Group Inc. (0001656472) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1656472/000165647226000079/0001656472-26-000079-index.htm",
+    "source_updated": "2026-12-15T16:40:25-05:00",
+    "first_seen": "2026-12-16T05:25:36.492735+00:00",
+    "item_codes": [
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "78ea17bb44afea23b98648cf2a15a189e4ef7197b8bb9616c6b6060a0ecd774c": {
+    "id": "78ea17bb44afea23b98648cf2a15a189e4ef7197b8bb9616c6b6060a0ecd774c",
+    "accession": "0001213900-26-129753",
+    "title": "8-K - Planet Green Holdings Corp. (0001117057) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026129753/0001213900-26-129753-index.htm",
+    "source_updated": "2026-12-15T16:40:25-05:00",
+    "first_seen": "2026-12-16T05:25:36.492777+00:00",
+    "item_codes": [
+      "8.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "other",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "2dc5c278004f1fd19c0441f44160f71ede83b9d3804d9ff76750fe68bff0482c": {
+    "id": "2dc5c278004f1fd19c0441f44160f71ede83b9d3804d9ff76750fe68bff0482c",
+    "accession": "0001171843-26-008070",
+    "title": "8-K - Edesa Biotech, Inc. (0001540159) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1540159/000117184326008070/0001171843-26-008070-index.htm",
+    "source_updated": "2026-12-15T16:40:16-05:00",
+    "first_seen": "2026-12-16T05:25:36.492844+00:00",
+    "item_codes": [
+      "2.02",
+      "9.01"
+    ],
+    "catalysts": [
+      "earnings",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "f1d47d54c800869ded0430d869ea8eb319b2eb7922f1a9f6a0b175400a407a96": {
+    "id": "f1d47d54c800869ded0430d869ea8eb319b2eb7922f1a9f6a0b175400a407a96",
+    "accession": "0001047340-26-000054",
+    "title": "8-K - DEL MONTE CORP (0001047340) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1047340/000104734026000054/0001047340-26-000054-index.htm",
+    "source_updated": "2026-12-15T16:38:34-05:00",
+    "first_seen": "2026-12-16T05:25:36.492890+00:00",
+    "item_codes": [
+      "2.05",
+      "2.06",
+      "7.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "restructuring",
+      "impairment",
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "aaf63c5dd6bc4fbc074536b14040790857c271f5796e004248e18bed5eab36dc": {
+    "id": "aaf63c5dd6bc4fbc074536b14040790857c271f5796e004248e18bed5eab36dc",
+    "accession": "0000049938-26-000056",
+    "title": "8-K - IMPERIAL OIL LTD (0000049938) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/49938/000004993826000056/0000049938-26-000056-index.htm",
+    "source_updated": "2026-12-15T16:37:56-05:00",
+    "first_seen": "2026-12-16T05:25:36.492937+00:00",
+    "item_codes": [
+      "7.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "93da0b9ca10a754abc0978a9ec61c6eee0a5404f27a7abfcfd3d16a0dea60d1a": {
+    "id": "93da0b9ca10a754abc0978a9ec61c6eee0a5404f27a7abfcfd3d16a0dea60d1a",
+    "accession": "0001628280-26-079325",
+    "title": "8-K - BullFrog AI Holdings, Inc. (0001829247) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026079325/0001628280-26-079325-index.htm",
+    "source_updated": "2026-12-15T16:34:20-05:00",
+    "first_seen": "2026-12-16T05:25:36.492978+00:00",
+    "item_codes": [
+      "8.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "other",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "186b4c53a05740ad5192bd5eb82d351687b9f3338ca9511f56dcec3fc97038aa": {
+    "id": "186b4c53a05740ad5192bd5eb82d351687b9f3338ca9511f56dcec3fc97038aa",
+    "accession": "0000072331-26-000085",
+    "title": "8-K - NORDSON CORP (0000072331) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/72331/000007233126000085/0000072331-26-000085-index.htm",
+    "source_updated": "2026-12-15T16:34:03-05:00",
+    "first_seen": "2026-12-16T05:25:36.493017+00:00",
+    "item_codes": [
+      "2.02",
+      "7.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "earnings",
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "85b72cd9329e59bc9ceefe187c0c947ab97952d9505602e633906ff6434e1fd0": {
+    "id": "85b72cd9329e59bc9ceefe187c0c947ab97952d9505602e633906ff6434e1fd0",
+    "accession": "0001805526-26-000214",
+    "title": "8-K - DeFi Development Corp. (0001805526) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1805526/000180552626000214/0001805526-26-000214-index.htm",
+    "source_updated": "2026-12-15T16:33:20-05:00",
+    "first_seen": "2026-12-16T05:25:36.493060+00:00",
+    "item_codes": [
+      "8.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "other",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "9ef976db1baa84809f11a1bf96f3825807b44bedf9fba7acfb6564f6e8eab309": {
+    "id": "9ef976db1baa84809f11a1bf96f3825807b44bedf9fba7acfb6564f6e8eab309",
+    "accession": "0001185185-26-006059",
+    "title": "8-K - VSEE HEALTH, INC. (0001864531) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1864531/000118518526006059/0001185185-26-006059-index.htm",
+    "source_updated": "2026-12-15T16:33:18-05:00",
+    "first_seen": "2026-12-16T05:25:36.493100+00:00",
+    "item_codes": [
+      "5.02"
+    ],
+    "catalysts": [
+      "management_change"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "31faaf691914c5fee0bd56efe39ffa55e55ea6405bde686af41f28673f1a5e8b": {
+    "id": "31faaf691914c5fee0bd56efe39ffa55e55ea6405bde686af41f28673f1a5e8b",
+    "accession": "0001628280-26-079324",
+    "title": "8-K - PENSKE AUTOMOTIVE GROUP, INC. (0001019849) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1019849/000162828026079324/0001628280-26-079324-index.htm",
+    "source_updated": "2026-12-15T16:32:26-05:00",
+    "first_seen": "2026-12-16T05:25:36.493141+00:00",
+    "item_codes": [
+      "5.04",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "e9034ac6ec5b1986c43bb4dbb0e4ad55b318db9eb74e12bd61ad82a5250c594c": {
+    "id": "e9034ac6ec5b1986c43bb4dbb0e4ad55b318db9eb74e12bd61ad82a5250c594c",
+    "accession": "0000730263-26-000040",
+    "title": "8-K - THOR INDUSTRIES INC (0000730263) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/730263/000073026326000040/0000730263-26-000040-index.htm",
+    "source_updated": "2026-12-15T16:31:48-05:00",
+    "first_seen": "2026-12-16T05:25:36.493180+00:00",
+    "item_codes": [
+      "8.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "other",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "dd4897b8dcfdc73a99953fd7a208940a479b2651380ed82e0d9ef63eb3dd524c": {
+    "id": "dd4897b8dcfdc73a99953fd7a208940a479b2651380ed82e0d9ef63eb3dd524c",
+    "accession": "0000846617-26-000058",
+    "title": "8-K - Dime Commercial Bancshares, Inc. /NY/ (0000846617) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/846617/000084661726000058/0000846617-26-000058-index.htm",
+    "source_updated": "2026-12-15T16:30:52-05:00",
+    "first_seen": "2026-12-16T05:25:36.493221+00:00",
+    "item_codes": [
+      "8.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "other",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "4bd557d0b03e8a9e696f60c135f4c2ecefab0292b1f2afaed109815bc841751b": {
+    "id": "4bd557d0b03e8a9e696f60c135f4c2ecefab0292b1f2afaed109815bc841751b",
+    "accession": "0000700564-26-000044",
+    "title": "8-K - FULTON FINANCIAL CORP (0000700564) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/700564/000070056426000044/0000700564-26-000044-index.htm",
+    "source_updated": "2026-12-15T16:30:51-05:00",
+    "first_seen": "2026-12-16T05:25:36.493259+00:00",
+    "item_codes": [
+      "7.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "3de2086d84cf50b23ce654935d06fa5301871ffec924877c657969ab28d695f9": {
+    "id": "3de2086d84cf50b23ce654935d06fa5301871ffec924877c657969ab28d695f9",
+    "accession": "0001185185-26-006057",
+    "title": "8-K - VSEE HEALTH, INC. (0001864531) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1864531/000118518526006057/0001185185-26-006057-index.htm",
+    "source_updated": "2026-12-15T16:30:32-05:00",
+    "first_seen": "2026-12-16T05:25:36.493296+00:00",
+    "item_codes": [
+      "5.03",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "f231549d4bd1f0fea90218dc41eb77aa146c79957135a36567740c46625f553e": {
+    "id": "f231549d4bd1f0fea90218dc41eb77aa146c79957135a36567740c46625f553e",
+    "accession": "0001213900-26-129742",
+    "title": "8-K - FARADAY FUTURE INTELLIGENT ELECTRIC INC. (0001805521) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1805521/000121390026129742/0001213900-26-129742-index.htm",
+    "source_updated": "2026-12-15T16:30:32-05:00",
+    "first_seen": "2026-12-16T05:25:36.493337+00:00",
+    "item_codes": [
+      "1.01",
+      "3.02",
+      "8.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "material_agreement",
+      "equity_issuance",
+      "other",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "8b3427bf2d11444041808eabb239314c5191690a5bd5a3ada59ce010c7e691b9": {
+    "id": "8b3427bf2d11444041808eabb239314c5191690a5bd5a3ada59ce010c7e691b9",
+    "accession": "0001493152-26-056859",
+    "title": "8-K - Legacy Education Inc. (0001836754) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1836754/000149315226056859/0001493152-26-056859-index.htm",
+    "source_updated": "2026-12-15T16:30:31-05:00",
+    "first_seen": "2026-12-16T05:25:36.493382+00:00",
+    "item_codes": [
+      "5.07"
+    ],
+    "catalysts": [
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "1b8b001f01d28fb01b1b731e5677825bd6d2235da612d05ade34b56ebb35953c": {
+    "id": "1b8b001f01d28fb01b1b731e5677825bd6d2235da612d05ade34b56ebb35953c",
+    "accession": "0001728688-26-000058",
+    "title": "8-K - i3 Verticals, Inc. (0001728688) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1728688/000172868826000058/0001728688-26-000058-index.htm",
+    "source_updated": "2026-12-15T16:30:21-05:00",
+    "first_seen": "2026-12-16T05:25:36.493422+00:00",
+    "item_codes": [
+      "5.02",
+      "8.01"
+    ],
+    "catalysts": [
+      "management_change",
+      "other"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "31172f63aa3af5a446e28f5872601f8a2083289c7cb0c6ac69f02975f8f135be": {
+    "id": "31172f63aa3af5a446e28f5872601f8a2083289c7cb0c6ac69f02975f8f135be",
+    "accession": "0001193125-26-497576",
+    "title": "8-K - Contango Silver & Gold Inc. (0001502377) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1502377/000119312526497576/0001193125-26-497576-index.htm",
+    "source_updated": "2026-12-15T16:30:18-05:00",
+    "first_seen": "2026-12-16T05:25:36.493465+00:00",
+    "item_codes": [
+      "5.02",
+      "7.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "management_change",
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "4d0f4373f769af1affa04de98534dbc4157918f57d3dd8b942e11d26d7a171d9": {
+    "id": "4d0f4373f769af1affa04de98534dbc4157918f57d3dd8b942e11d26d7a171d9",
+    "accession": "0001193125-26-497578",
+    "title": "8-K - CERENOME, INC. (0001095981) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1095981/000119312526497578/0001193125-26-497578-index.htm",
+    "source_updated": "2026-12-15T16:30:18-05:00",
+    "first_seen": "2026-12-16T05:25:36.493511+00:00",
+    "item_codes": [
+      "3.01"
+    ],
+    "catalysts": [
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "9390d4472a80136010887b1472f2609f3ebb015a0241d622c06bd89e649f2b29": {
+    "id": "9390d4472a80136010887b1472f2609f3ebb015a0241d622c06bd89e649f2b29",
+    "accession": "0001193125-26-497577",
+    "title": "8-K - Axsome Therapeutics, Inc. (0001579428) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1579428/000119312526497577/0001193125-26-497577-index.htm",
+    "source_updated": "2026-12-15T16:30:17-05:00",
+    "first_seen": "2026-12-16T05:25:36.493559+00:00",
+    "item_codes": [
+      "5.02",
+      "9.01"
+    ],
+    "catalysts": [
+      "management_change",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "1f04b40f7c3f996c695dc8c38c1bd06902cc401d3d7a53ee80e1dc7053de8450": {
+    "id": "1f04b40f7c3f996c695dc8c38c1bd06902cc401d3d7a53ee80e1dc7053de8450",
+    "accession": "0001193125-26-497579",
+    "title": "8-K - PACCAR INC (0000075362) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/75362/000119312526497579/0001193125-26-497579-index.htm",
+    "source_updated": "2026-12-15T16:30:17-05:00",
+    "first_seen": "2026-12-16T05:25:36.493602+00:00",
+    "item_codes": [
+      "8.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "other",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "e84d97f27f7a5558d69e488dd13275b9f58c0c4dfc8c5e044a1f363f26eb8e62": {
+    "id": "e84d97f27f7a5558d69e488dd13275b9f58c0c4dfc8c5e044a1f363f26eb8e62",
+    "accession": "0001171843-26-008068",
+    "title": "8-K - BeyondSpring Inc. (0001677940) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1677940/000117184326008068/0001171843-26-008068-index.htm",
+    "source_updated": "2026-12-15T16:30:16-05:00",
+    "first_seen": "2026-12-16T05:25:36.493641+00:00",
+    "item_codes": [
+      "8.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "other",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "488a89e65c9139d46790544c7741d8556fd075e5a9eeecc7b8fc9c946ef71f64": {
+    "id": "488a89e65c9139d46790544c7741d8556fd075e5a9eeecc7b8fc9c946ef71f64",
+    "accession": "0001079973-26-001622",
+    "title": "8-K - NOCOPI TECHNOLOGIES INC/MD/ (0000888981) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/888981/000107997326001622/0001079973-26-001622-index.htm",
+    "source_updated": "2026-12-15T16:30:15-05:00",
+    "first_seen": "2026-12-16T05:25:36.493682+00:00",
+    "item_codes": [
+      "5.02",
+      "7.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "management_change",
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "605e0e4db03ab1a7bb38262a5e50541be18b81400622899df1ad0608ef30c4ec": {
+    "id": "605e0e4db03ab1a7bb38262a5e50541be18b81400622899df1ad0608ef30c4ec",
+    "accession": "0001538263-26-000128",
+    "title": "8-K - HomeTrust Bancshares, Inc. (0001538263) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1538263/000153826326000128/0001538263-26-000128-index.htm",
+    "source_updated": "2026-12-15T16:30:13-05:00",
+    "first_seen": "2026-12-16T05:25:36.493729+00:00",
+    "item_codes": [
+      "5.02",
+      "5.07",
+      "8.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "management_change",
+      "unclassified",
+      "other",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "5546d22e64dccf1d97bce4a0428d2c25adc944936ef58411c6e48e655e48e833": {
+    "id": "5546d22e64dccf1d97bce4a0428d2c25adc944936ef58411c6e48e655e48e833",
+    "accession": "0001104659-26-137366",
+    "title": "8-K - Mayville Engineering Company, Inc. (0001766368) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1766368/000110465926137366/0001104659-26-137366-index.htm",
+    "source_updated": "2026-12-15T16:30:12-05:00",
+    "first_seen": "2026-12-16T05:25:36.493774+00:00",
+    "item_codes": [
+      "5.04"
+    ],
+    "catalysts": [
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "dbef7b1f293896c8eee4a8f84ca3a18046f10567361d982223eacee142011a0a": {
+    "id": "dbef7b1f293896c8eee4a8f84ca3a18046f10567361d982223eacee142011a0a",
+    "accession": "0000939930-26-000067",
+    "title": "8-K - PYXUS INTERNATIONAL, INC. (0000939930) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/939930/000093993026000067/0000939930-26-000067-index.htm",
+    "source_updated": "2026-12-15T16:30:00-05:00",
+    "first_seen": "2026-12-16T05:25:36.493845+00:00",
+    "item_codes": [
+      "8.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "other",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "01d7407d15bada67d71daed142eea4076906a17e3d23e11784d1c224778bad5e": {
+    "id": "01d7407d15bada67d71daed142eea4076906a17e3d23e11784d1c224778bad5e",
+    "accession": "0001628280-26-079322",
+    "title": "8-K - Ocugen, Inc. (0001372299) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1372299/000162828026079322/0001628280-26-079322-index.htm",
+    "source_updated": "2026-12-15T16:29:30-05:00",
+    "first_seen": "2026-12-16T05:25:36.493882+00:00",
+    "item_codes": [
+      "8.01"
+    ],
+    "catalysts": [
+      "other"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "988ab76fe87901c26103dc12e8255f993905b6f2625b01ebe2a13efa3ae9fb22": {
+    "id": "988ab76fe87901c26103dc12e8255f993905b6f2625b01ebe2a13efa3ae9fb22",
+    "accession": "0001753926-26-002424",
+    "title": "8-K - Rocket Lab Corp (0001819994) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002424/0001753926-26-002424-index.htm",
+    "source_updated": "2026-12-15T16:28:13-05:00",
+    "first_seen": "2026-12-16T05:25:36.493917+00:00",
+    "item_codes": [
+      "7.01",
+      "8.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "other",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "d42229b0a866e9e6634cadfaab704ede1ed2ddc92422455017e2f830cbbd702f": {
+    "id": "d42229b0a866e9e6634cadfaab704ede1ed2ddc92422455017e2f830cbbd702f",
+    "accession": "0001213900-26-129730",
+    "title": "8-K - VARONIS SYSTEMS INC (0001361113) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1361113/000121390026129730/0001213900-26-129730-index.htm",
+    "source_updated": "2026-12-15T16:25:29-05:00",
+    "first_seen": "2026-12-16T05:25:36.493971+00:00",
+    "item_codes": [
+      "8.01"
+    ],
+    "catalysts": [
+      "other"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "29aa55ab7ec8d70bc4ba07db9a3c0fd6f5321e2d96e042d684b81cd2b7facfd7": {
+    "id": "29aa55ab7ec8d70bc4ba07db9a3c0fd6f5321e2d96e042d684b81cd2b7facfd7",
+    "accession": "0001663577-26-000416",
+    "title": "8-K - Stewards, Inc. (0001795851) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000416/0001663577-26-000416-index.htm",
+    "source_updated": "2026-12-15T16:24:00-05:00",
+    "first_seen": "2026-12-16T05:25:36.494007+00:00",
+    "item_codes": [
+      "5.05",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "70df5089132ed9663ba615d8fad5beb7d0a1f8579f457aff67cda870aa143cf4": {
+    "id": "70df5089132ed9663ba615d8fad5beb7d0a1f8579f457aff67cda870aa143cf4",
+    "accession": "0001193125-26-497549",
+    "title": "8-K - WORTHINGTON ENTERPRISES, INC. (0000108516) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/108516/000119312526497549/0001193125-26-497549-index.htm",
+    "source_updated": "2026-12-15T16:23:50-05:00",
+    "first_seen": "2026-12-16T05:25:36.494048+00:00",
+    "item_codes": [
+      "2.02",
+      "8.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "earnings",
+      "other",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "8a6ba78e27768101bdf4ace1e5cec7cd23a1522a07adae689f1c5fb7119ed795": {
+    "id": "8a6ba78e27768101bdf4ace1e5cec7cd23a1522a07adae689f1c5fb7119ed795",
+    "accession": "0001482541-26-000098",
+    "title": "8-K - BNB Standard Corp (0001482541) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1482541/000148254126000098/0001482541-26-000098-index.htm",
+    "source_updated": "2026-12-15T16:23:35-05:00",
+    "first_seen": "2026-12-16T05:25:36.494092+00:00",
+    "item_codes": [
+      "2.02"
+    ],
+    "catalysts": [
+      "earnings"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "9708c5341024cf668190dad153eb2c3abb83a52d30f8b7c37713c3545ba0df90": {
+    "id": "9708c5341024cf668190dad153eb2c3abb83a52d30f8b7c37713c3545ba0df90",
+    "accession": "0000950103-26-019310",
+    "title": "8-K - Iridium Communications Inc. (0001418819) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019310/0000950103-26-019310-index.htm",
+    "source_updated": "2026-12-15T16:22:46-05:00",
+    "first_seen": "2026-12-16T05:25:36.494130+00:00",
+    "item_codes": [
+      "8.01"
+    ],
+    "catalysts": [
+      "other"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "73031fd6caa569cce75e2583923fdc07ee283899e64466935ba4b6a0c7d57636": {
+    "id": "73031fd6caa569cce75e2583923fdc07ee283899e64466935ba4b6a0c7d57636",
+    "accession": "0001213900-26-129720",
+    "title": "8-K - AIR INDUSTRIES GROUP (0001009891) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1009891/000121390026129720/0001213900-26-129720-index.htm",
+    "source_updated": "2026-12-15T16:20:58-05:00",
+    "first_seen": "2026-12-16T05:25:36.494168+00:00",
+    "item_codes": [
+      "8.01"
+    ],
+    "catalysts": [
+      "other"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "56809ebc6c848d482069e4aff5157fdb1829c7205677011ea741622d193fd9c7": {
+    "id": "56809ebc6c848d482069e4aff5157fdb1829c7205677011ea741622d193fd9c7",
+    "accession": "0001104659-26-137346",
+    "title": "8-K - BLOOMIA HOLDINGS, INC. (0000875355) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/875355/000110465926137346/0001104659-26-137346-index.htm",
+    "source_updated": "2026-12-15T16:20:50-05:00",
+    "first_seen": "2026-12-16T05:25:36.494209+00:00",
+    "item_codes": [
+      "1.01",
+      "2.03",
+      "9.01"
+    ],
+    "catalysts": [
+      "material_agreement",
+      "debt",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "da749917246451e560dea91ccda8d324d5299cfed8e1208421757cd0b0229949": {
+    "id": "da749917246451e560dea91ccda8d324d5299cfed8e1208421757cd0b0229949",
+    "accession": "0001437749-26-039887",
+    "title": "8-K - ASTROTECH Corp (0001001907) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1001907/000143774926039887/0001437749-26-039887-index.htm",
+    "source_updated": "2026-12-15T16:19:32-05:00",
+    "first_seen": "2026-12-16T05:25:36.494253+00:00",
+    "item_codes": [
+      "5.02"
+    ],
+    "catalysts": [
+      "management_change"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "2d5e01669d2481ac6f5248fd877a74503353686dc4b618474fcee6c4d4dc1807": {
+    "id": "2d5e01669d2481ac6f5248fd877a74503353686dc4b618474fcee6c4d4dc1807",
+    "accession": "0001627282-26-000097",
+    "title": "8-K - CaliberCos Inc. (0001627282) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1627282/000162728226000097/0001627282-26-000097-index.htm",
+    "source_updated": "2026-12-15T16:19:26-05:00",
+    "first_seen": "2026-12-16T05:25:36.494297+00:00",
+    "item_codes": [
+      "7.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "b8125a7e60c9e1393f4fb7558c1fb1d9c0026c79528f1f4309540bfa28fc7431": {
+    "id": "b8125a7e60c9e1393f4fb7558c1fb1d9c0026c79528f1f4309540bfa28fc7431",
+    "accession": "0001628280-26-079307",
+    "title": "8-K - Rithm Perpetual Life Residential Trust (0002081628) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/2081628/000162828026079307/0001628280-26-079307-index.htm",
+    "source_updated": "2026-12-15T16:19:01-05:00",
+    "first_seen": "2026-12-16T05:25:36.494335+00:00",
+    "item_codes": [
+      "8.01"
+    ],
+    "catalysts": [
+      "other"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "62df59986ea7b759603836ca7690044ef6931b78f8d5f0fd5349b77caf034e36": {
+    "id": "62df59986ea7b759603836ca7690044ef6931b78f8d5f0fd5349b77caf034e36",
+    "accession": "0001193125-26-497524",
+    "title": "8-K - Genasys Inc. (0000924383) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/924383/000119312526497524/0001193125-26-497524-index.htm",
+    "source_updated": "2026-12-15T16:18:48-05:00",
+    "first_seen": "2026-12-16T05:25:36.494372+00:00",
+    "item_codes": [
+      "2.02",
+      "9.01"
+    ],
+    "catalysts": [
+      "earnings",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "592badd984a0b02fbf4fb4231fefa91dc2af030c0bcb8ee3b0560cd0e67fe089": {
+    "id": "592badd984a0b02fbf4fb4231fefa91dc2af030c0bcb8ee3b0560cd0e67fe089",
+    "accession": "0001193125-26-497523",
+    "title": "8-K - Phoenix Energy One, LLC (0001818643) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1818643/000119312526497523/0001193125-26-497523-index.htm",
+    "source_updated": "2026-12-15T16:18:12-05:00",
+    "first_seen": "2026-12-16T05:25:36.494410+00:00",
+    "item_codes": [
+      "5.02"
+    ],
+    "catalysts": [
+      "management_change"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "40356e81fa2dcf89a5e2d1e0d2beec081192f5cbc9c51b5da0ba1e5e354add28": {
+    "id": "40356e81fa2dcf89a5e2d1e0d2beec081192f5cbc9c51b5da0ba1e5e354add28",
+    "accession": "0001104659-26-137341",
+    "title": "8-K - Liminatus Pharma, Inc. (0001971387) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1971387/000110465926137341/0001104659-26-137341-index.htm",
+    "source_updated": "2026-12-15T16:17:43-05:00",
+    "first_seen": "2026-12-16T05:25:36.494449+00:00",
+    "item_codes": [
+      "5.02",
+      "5.03",
+      "7.01",
+      "8.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "management_change",
+      "unclassified",
+      "unclassified",
+      "other",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "eed2b97f68a3c27d84e4117f8ee9e773950f13d8ef5ca80dcab47118877ffede": {
+    "id": "eed2b97f68a3c27d84e4117f8ee9e773950f13d8ef5ca80dcab47118877ffede",
+    "accession": "0001837607-26-000094",
+    "title": "8-K - AEON Biopharma, Inc. (0001837607) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1837607/000183760726000094/0001837607-26-000094-index.htm",
+    "source_updated": "2026-12-15T16:17:14-05:00",
+    "first_seen": "2026-12-16T05:25:36.494507+00:00",
+    "item_codes": [
+      "5.02",
+      "5.07",
+      "9.01"
+    ],
+    "catalysts": [
+      "management_change",
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "337b382ff053fd5b3e7a9b5d1534fa1b5107be0a4cf7f70e82697653487393fc": {
+    "id": "337b382ff053fd5b3e7a9b5d1534fa1b5107be0a4cf7f70e82697653487393fc",
+    "accession": "0001437749-26-039886",
+    "title": "8-K - IDT CORP (0001005731) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1005731/000143774926039886/0001437749-26-039886-index.htm",
+    "source_updated": "2026-12-15T16:16:46-05:00",
+    "first_seen": "2026-12-16T05:25:36.494553+00:00",
+    "item_codes": [
+      "5.07",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "cb1a5936df993f27b1538ab5f1b239723f9ca1d7fece4478f8bb52b129cef502": {
+    "id": "cb1a5936df993f27b1538ab5f1b239723f9ca1d7fece4478f8bb52b129cef502",
+    "accession": "0001193125-26-497518",
+    "title": "8-K - Dave Inc./DE (0001841408) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1841408/000119312526497518/0001193125-26-497518-index.htm",
+    "source_updated": "2026-12-15T16:16:23-05:00",
+    "first_seen": "2026-12-16T05:25:36.494600+00:00",
+    "item_codes": [
+      "5.02",
+      "7.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "management_change",
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "8f6be61e768108dada8ca5b5998dfe52e4d2e03868e3958374731ab6dc1eb078": {
+    "id": "8f6be61e768108dada8ca5b5998dfe52e4d2e03868e3958374731ab6dc1eb078",
+    "accession": "0000049196-26-000096",
+    "title": "8-K - HUNTINGTON BANCSHARES INC /MD/ (0000049196) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/49196/000004919626000096/0000049196-26-000096-index.htm",
+    "source_updated": "2026-12-15T16:16:18-05:00",
+    "first_seen": "2026-12-16T05:25:36.494645+00:00",
+    "item_codes": [
+      "8.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "other",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "dcd2905e36446ba1e00ece3f7959a9a864c2325b7a635e97ecfdb4e646a1f36a": {
+    "id": "dcd2905e36446ba1e00ece3f7959a9a864c2325b7a635e97ecfdb4e646a1f36a",
+    "accession": "0001999371-26-027669",
+    "title": "8-K - Western New England Bancorp, Inc. (0001157647) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1157647/000199937126027669/0001999371-26-027669-index.htm",
+    "source_updated": "2026-12-15T16:16:16-05:00",
+    "first_seen": "2026-12-16T05:25:36.494684+00:00",
+    "item_codes": [
+      "5.04",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "658f1d76ee7e1f1f418f4d6a3c1fd9c3ae8c046ec49a8e644abc1f261f11dbef": {
+    "id": "658f1d76ee7e1f1f418f4d6a3c1fd9c3ae8c046ec49a8e644abc1f261f11dbef",
+    "accession": "0001032208-26-000059",
+    "title": "8-K - SEMPRA (0001032208) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1032208/000103220826000059/0001032208-26-000059-index.htm",
+    "source_updated": "2026-12-15T16:16:04-05:00",
+    "first_seen": "2026-12-16T05:25:36.494723+00:00",
+    "item_codes": [
+      "5.02"
+    ],
+    "catalysts": [
+      "management_change"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "04c003535670aeec96db2f93912c517e63d7abcebc425b7bbd4a12ed164dbd04": {
+    "id": "04c003535670aeec96db2f93912c517e63d7abcebc425b7bbd4a12ed164dbd04",
+    "accession": "0001482541-26-000096",
+    "title": "8-K/A - BNB Standard Corp (0001482541) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1482541/000148254126000096/0001482541-26-000096-index.htm",
+    "source_updated": "2026-12-15T16:15:43-05:00",
+    "first_seen": "2026-12-16T05:25:36.494761+00:00",
+    "item_codes": [
+      "5.02"
+    ],
+    "catalysts": [
+      "management_change"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "267c6d9c69674ef8795430eab18519b689a8a51b93acc3b9a4051bcf4453f358": {
+    "id": "267c6d9c69674ef8795430eab18519b689a8a51b93acc3b9a4051bcf4453f358",
+    "accession": "0001193125-26-497515",
+    "title": "8-K - Virginia Power Fuel Securitization II, LLC (0002157508) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/2157508/000119312526497515/0001193125-26-497515-index.htm",
+    "source_updated": "2026-12-15T16:15:41-05:00",
+    "first_seen": "2026-12-16T05:25:36.494826+00:00",
+    "item_codes": [
+      "8.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "other",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "d9a2b8c6656dada998e15d119997049b8f34129f9eb7df79724f910230e616a1": {
+    "id": "d9a2b8c6656dada998e15d119997049b8f34129f9eb7df79724f910230e616a1",
+    "accession": "0001104659-26-137338",
+    "title": "8-K - Option Care Health, Inc. (0001014739) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1014739/000110465926137338/0001104659-26-137338-index.htm",
+    "source_updated": "2026-12-15T16:15:40-05:00",
+    "first_seen": "2026-12-16T05:25:36.494910+00:00",
+    "item_codes": [
+      "5.07"
+    ],
+    "catalysts": [
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "7ffd45cdd99a5f5ac4b95693abb39e49e560846b455f95556e839ce6cd93376d": {
+    "id": "7ffd45cdd99a5f5ac4b95693abb39e49e560846b455f95556e839ce6cd93376d",
+    "accession": "0001213900-26-129714",
+    "title": "8-K - Foxx Development Holdings Inc. (0002013807) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/2013807/000121390026129714/0001213900-26-129714-index.htm",
+    "source_updated": "2026-12-15T16:15:32-05:00",
+    "first_seen": "2026-12-16T05:25:36.494951+00:00",
+    "item_codes": [
+      "5.03",
+      "8.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "other",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "3bebf3663e1abc0a46e729e2b880ab203b35bf0cf7676630ef3a4c7c3f9bd97f": {
+    "id": "3bebf3663e1abc0a46e729e2b880ab203b35bf0cf7676630ef3a4c7c3f9bd97f",
+    "accession": "0002088896-26-000015",
+    "title": "8-K - X-Energy, Inc. (0002088896) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/2088896/000208889626000015/0002088896-26-000015-index.htm",
+    "source_updated": "2026-12-15T16:15:31-05:00",
+    "first_seen": "2026-12-16T05:25:36.494993+00:00",
+    "item_codes": [
+      "5.02",
+      "7.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "management_change",
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "4ec29d4ae1eb6ab9464eb662d7415eff96592477d9528c3be280f462b630be5b": {
+    "id": "4ec29d4ae1eb6ab9464eb662d7415eff96592477d9528c3be280f462b630be5b",
+    "accession": "0001193125-26-497514",
+    "title": "8-K - JPMORGAN CHASE & CO (0000019617) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/19617/000119312526497514/0001193125-26-497514-index.htm",
+    "source_updated": "2026-12-15T16:15:31-05:00",
+    "first_seen": "2026-12-16T05:25:36.495037+00:00",
+    "item_codes": [
+      "8.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "other",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "a1cbc14b8294766c80535607fabbed9dd669466d982641c52b7e5d5c349ef3dc": {
+    "id": "a1cbc14b8294766c80535607fabbed9dd669466d982641c52b7e5d5c349ef3dc",
+    "accession": "0001493152-26-056853",
+    "title": "8-K - VIVOS INC (0001449349) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1449349/000149315226056853/0001493152-26-056853-index.htm",
+    "source_updated": "2026-12-15T16:15:29-05:00",
+    "first_seen": "2026-12-16T05:25:36.495077+00:00",
+    "item_codes": [
+      "5.07"
+    ],
+    "catalysts": [
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "ace6cb176f96f25677753e09520789930e10918dfe4641cb805a2e3ce5b6cf68": {
+    "id": "ace6cb176f96f25677753e09520789930e10918dfe4641cb805a2e3ce5b6cf68",
+    "accession": "0001193125-26-497513",
+    "title": "8-K - Exzeo Group, Inc. (0001873951) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1873951/000119312526497513/0001193125-26-497513-index.htm",
+    "source_updated": "2026-12-15T16:15:20-05:00",
+    "first_seen": "2026-12-16T05:25:36.495116+00:00",
+    "item_codes": [
+      "5.02"
+    ],
+    "catalysts": [
+      "management_change"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  },
+  "f207e7f57375445b03319d386c6947d5638f6d0d76777387272db2031f8d870b": {
+    "id": "f207e7f57375445b03319d386c6947d5638f6d0d76777387272db2031f8d870b",
+    "accession": "0000094845-26-000050",
+    "title": "8-K/A - LEVI STRAUSS & CO (0000094845) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/94845/000009484526000050/0000094845-26-000050-index.htm",
+    "source_updated": "2026-12-15T16:15:16-05:00",
+    "first_seen": "2026-12-16T05:25:36.495156+00:00",
+    "item_codes": [
+      "5.02",
+      "9.01"
+    ],
+    "catalysts": [
+      "management_change",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null
+  }
+}
