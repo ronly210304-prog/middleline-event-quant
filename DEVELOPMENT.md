@@ -65,3 +65,6 @@
 
 ## 2026-12-16 — iteration 16
 - Verified expanded probe run 49775385637: 25 tests passed, exchange calendar and mapped events verified, no completed paths before US regular open. Added independent scheduled read-only probe at 15:17, 18:17, 21:17 UTC weekdays; fixed UTC schedule covers intraday and post-close checks (seasonal variation), no changes to collector. New schedule execution unverified. No vendor outcomes persisted; authorized storage remains blocker. Pages owner setup: main /docs.
+
+## 2026-12-16 — iteration 17
+- Added decision_engine.py (4c59e6f) and synthetic tests (16efd76). Fixed ex-ante horizon default 60 minutes; requires 50 events, 20 days, 10k resamples, positive net mean and positive lower CI. Returns research candidate only, no order routing. Thresholds provisional, no profitability or OOS claim. Updated probe triggers. New tests pending runner verification. Latest persisted state 99 events, 74 mapped, zero orders; authorized outcome storage remains unresolved. Pages configured by owner, deployment not independently verified.
