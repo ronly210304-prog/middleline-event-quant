@@ -5,7 +5,7 @@ on:
     - cron: '17 15,18,21 * * 1-5'
   push:
     branches: [main]
-    paths: ['persistence.py', 'test_persistence.py', 'integration_engine.py', 'test_integration_engine.py', 'adaptive_memory.py', 'test_adaptive_memory.py', 'paper_ledger.py', 'test_paper_ledger.py', 'risk_engine.py', 'test_risk_engine.py', 'paper_risk.py', 'test_paper_risk.py', 'decision_engine.py', 'test_decision_engine.py', 'state/events.json', 'state/report.json', 'conditional_research.py', 'test_conditional_research.py', 'event_probe.py', 'event_observation.py', 'test_event_observation.py', '.github/workflows/event-probe.yml']
+    paths: ['operation_cycle.py', 'test_operation_cycle.py', 'persistence.py', 'test_persistence.py', 'integration_engine.py', 'test_integration_engine.py', 'adaptive_memory.py', 'test_adaptive_memory.py', 'paper_ledger.py', 'test_paper_ledger.py', 'risk_engine.py', 'test_risk_engine.py', 'paper_risk.py', 'test_paper_risk.py', 'decision_engine.py', 'test_decision_engine.py', 'state/events.json', 'state/report.json', 'conditional_research.py', 'test_conditional_research.py', 'event_probe.py', 'event_observation.py', 'test_event_observation.py', '.github/workflows/event-probe.yml']
 permissions:
   contents: read
 jobs:
