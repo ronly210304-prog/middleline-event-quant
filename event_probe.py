@@ -6,6 +6,9 @@ from engine import FILE
 from event_observation import observe_batch
 from operation_cycle import cycle
 from history_bridge import history_rows
+from system_connection import execution_bars, simulate
+from paper_ledger import initial
+from market_data import fetch_bars
 
 def main():
     try:
@@ -25,7 +28,18 @@ def main():
         results=observe_batch(events.values(),now.isoformat(),limit=100,sessions=sessions)
         cutoff=datetime.now(timezone.utc).isoformat()
         history=history_rows(events.values(),results,cutoff)
-        cycle([dict(e,feed="iex") for e in events.values()],history,cutoff,{"equity":100,"cash":100,"open_positions":0,"daily_loss":0})
+        audit=cycle([dict(e,feed="iex") for e in events.values()],history,cutoff,{"equity":100,"cash":100,"open_positions":0,"daily_loss":0})
+        # Read-only smoke test, no quote or trade authorization.
+        end=now.replace(second=0,microsecond=0)
+        start=end-timedelta(minutes=5)
+        raw=[]
+        if any(op<=start and end<=cl for op,cl in sessions):
+            symbol=next(e["issuer_mapping"]["symbol"] for e in events.values() if e.get("issuer_mapping",{}).get("symbol"))
+            raw=fetch_bars(symbol,start.isoformat(),end.isoformat())
+        bars=execution_bars(raw,cutoff,sessions)
+        state,_=simulate(initial(),audit["journal"],{},bars,cutoff)
+        if state["fills"]: raise RuntimeError("unexpected fill without quote")
+        print("Event probe: execution bridge abstention verified")
         print("Event probe: observation-to-research bridge executed")
         if not results:
             print("Event probe: no mapped events")
