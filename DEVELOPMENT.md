@@ -13,3 +13,8 @@
 - Integrated shared SEC item taxonomy into Atom feed parser; accession deduplication, UTC future-update rejection, observed timestamp and explicit research-only eligibility. No issuer inferred from accession prefix (may be filer agent). Missing item codes remain unclassified.
 - Added synthetic XML unit fixture; actual test execution and live feed format not yet verified. Commits 2842450 and cd4faeb.
 - Next: verify live feed coverage, runner and SEC_USER_AGENT; connect licensed minute bars and point-in-time issuer mapping. No orders or paid APIs.
+
+## 2026-12-16 — iteration 3
+- Verified manual Actions run 49725989235 succeeded after secret correction; six existing tests passed, 99 actual SEC events persisted, all 99 contain item codes (not necessarily recognized catalysts).
+- Added issuer_mapping.py (74a2906) and test_issuer_mapping.py (ba7dcb1): strict SEC archive URL/accession/title agreement, current symbol snapshots, ambiguous ticker rejection and future snapshot exclusion. Historical trade eligibility remains false.
+- Mapping module is not yet connected to collection; new tests not yet executed on runner. Next: fetch official symbol snapshots, integrate prospective mapping and licensed minute-bar data. No paid API or orders.
