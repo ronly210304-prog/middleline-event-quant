@@ -35,3 +35,7 @@
 ## 2026-12-16 — iteration 7
 - Reviewed HEAD 634bd44 and actual Actions run 49727442908: all 17 unit tests passed; live IEX probe failed with RuntimeError, exact cause unknown. Added safe missing-secret name diagnostic and shortened request window (4935513); enabled push-triggered read-only probe for relevant changes (a22900e). No secret values, bars or derived data published.
 - Official documentation confirms paper credentials use data.alpaca.markets and key headers; delayed SIP may be available free for historical research (https://docs.alpaca.markets/us/docs/market-data-faq). Retain IEX until authentication verified. No paid API or live orders. New probe run not yet verified. Existing five-minute collector unchanged.
+
+## 2026-12-16 — iteration 8
+- Verified actual Actions run 49727606975 logs: 17 tests passed and authenticated IEX minute bars received. Added event_observation.py (8c81dc3) and test_event_observation.py (9c80f87), connecting prospective mapped events to bounded minute-bar requests and completed horizon calculations in memory. No price data or derived outcomes published.
+- New tests not yet executed on GitHub. Automatic persistence of licensed results, exchange calendar and next-session policy, and actual mapped event end-to-end verification remain pending. Public SEC collector unchanged; no paid services or orders.
