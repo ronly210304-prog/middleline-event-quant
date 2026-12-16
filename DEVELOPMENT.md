@@ -74,3 +74,6 @@
 
 ## 2026-12-16 — iteration 19
 - Verified run 49775769935: 27 tests passed; calendar and mapping verified, no completed paths. Concurrent terminal commit c949db1 already implements requested animations; preserved it after write conflict. Added paper_risk.py (bda7e78), tests (d1b20dc), probe trigger (9aa9535). Provisional 0.5% per trade and 2% daily loss budget, fractional cash cap; assumes stop execution and excludes fees/gaps, no portfolio exposure accounting yet. New tests pending. No live orders or public vendor data. Authorized durable outcome storage remains blocker.
+
+## 2026-12-16 — iteration 19
+- Verified terminal source persisted; Pages deployment unverified. Added BUILD 019, file silhouette, star trails and memory pulses (05a6aab). Added pure risk sizing (dbc634d), provisional 0.5% planned risk, 2% daily loss gate, 25% notional cap, four slots, 20 bps friction, fractional quantity. No execution; gap loss and aggregate open risk not yet modeled. Added tests and workflow trigger; results pending. No vendor storage or other project changes.
