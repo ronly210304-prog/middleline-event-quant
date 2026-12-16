@@ -18,6 +18,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install numpy
+      - run: python -m unittest discover -v
       - name: Collect actual events
         env:
           SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
