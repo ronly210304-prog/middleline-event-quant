@@ -86,3 +86,6 @@
 
 ## 2026-12-16 — iteration 22
 - Verified run 49777332268: 35 tests passed, no completed real paths. Added integration_engine.py (c5f3b51) and synthetic integration test (bfd70be): event readiness, matching feed/symbol, 60-second quote freshness, conditional estimate, decision and risk sizing, duplicate position check. Pure orchestration only; no fills, adaptive update, persistence or real quote acquisition connected. Default 60-minute horizon and quote freshness provisional. New tests pending. Terminal unchanged; other projects unchanged.
+
+## 2026-12-16 — iteration 23
+- Verified run 49778155686: 36 tests passed, no completed real paths. Added local atomic checkpoint primitive (551515c), SHA256 integrity, schema version, explicit authorization flag, fsync and replace; synthetic recovery/corruption tests (70b647a). No remote durable storage, concurrency locking, encryption or license authorization established. New tests pending. No actual vendor data persisted. Terminal and other projects unchanged.
