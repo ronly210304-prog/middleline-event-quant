@@ -77,3 +77,6 @@
 
 ## 2026-12-16 — iteration 19
 - Verified terminal source persisted; Pages deployment unverified. Added BUILD 019, file silhouette, star trails and memory pulses (05a6aab). Added pure risk sizing (dbc634d), provisional 0.5% planned risk, 2% daily loss gate, 25% notional cap, four slots, 20 bps friction, fractional quantity. No execution; gap loss and aggregate open risk not yet modeled. Added tests and workflow trigger; results pending. No vendor storage or other project changes.
+
+## 2026-12-16 — iteration 20
+- Verified run 49776740052: 32 tests passed, no completed actual paths. Added pure decimal paper ledger (56bffe0), synthetic tests (5897393), and workflow trigger. Initial $100, fees, cash conservation, four slots, full closes, duplicate fill ID protection, JSON roundtrip, mark-to-market. No actual fills, durable atomic persistence, timestamp validation, or broker routing. New tests pending. Authorized price storage remains blocker; other projects unchanged.
