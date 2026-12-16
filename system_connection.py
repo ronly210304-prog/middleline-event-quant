@@ -38,3 +38,15 @@ def execution_bars(raw,as_of,sessions):
         if key in result and result[key]!=row: raise ValueError("conflicting bar")
         result[key]=row
     return [result[k] for k in sorted(result)]
+
+
+def simulate_checkpoint(path, journal, quotes, bars, as_of):
+    """Single-writer local simulation; caller must authorize data retention."""
+    from pathlib import Path
+    from paper_checkpoint import load_checkpoint, save_checkpoint
+    from paper_ledger import initial
+    path = Path(path)
+    state, intents = load_checkpoint(path) if path.exists() else (initial(), [])
+    state, intents = simulate(state, journal, quotes, bars, as_of, intents)
+    save_checkpoint(path, state, intents)
+    return state, intents
