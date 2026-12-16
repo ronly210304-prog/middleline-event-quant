@@ -12,7 +12,7 @@ def regular(t):
     x=t.astimezone(NY)
     return x.weekday()<5 and (9,30)<=(x.hour,x.minute)<(16,0)
 
-def outcome(event,bars,observed_at,horizons=HORIZONS):
+def outcome(event,bars,observed_at,horizons=HORIZONS, session=None):
     """Bars are start-labelled UTC minutes from a verified source for the mapped symbol.
     Use only completed contiguous bars, same regular session, and entry after mapping.
     Exchange holidays/early closes require source calendar validation upstream.
@@ -23,11 +23,14 @@ def outcome(event,bars,observed_at,horizons=HORIZONS):
     ready=max(timestamp(event["first_seen"]),timestamp(event["mapping_decision_at"]),timestamp(mapping["mapping_observed_at"]))
     if ready>observed: return {"status":"not_ready"}
     anchor=ready.replace(second=0,microsecond=0)+MINUTE
+    if session is not None:
+        anchor, close=session
+        if anchor<ready or close<=anchor: raise ValueError('invalid session anchor')
     series={}
     for b in bars:
         t=timestamp(b["timestamp"])
         if t.second or t.microsecond or t+MINUTE>observed: continue
-        if not regular(t) or t<anchor: continue
+        if not regular(t) or t<anchor or (session is not None and t>=close): continue
         if b.get("symbol")!=mapping["symbol"]: continue
         values=tuple(float(b[k]) for k in ("open","high","low","close"))
         o,h,l,c=values
