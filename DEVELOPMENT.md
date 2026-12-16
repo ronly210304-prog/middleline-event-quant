@@ -49,3 +49,7 @@
 
 ## 2026-12-16 — iteration 11
 - Verified Actions 49745432302: 23 tests passed, actual exchange calendar received, no completed paths. Persisted report still dated 05:25 UTC with 99 events and no mapped count. Probe previously enriched only in memory, resetting mapping time every invocation. Changed event_probe.py (e610332) to require durable collector mapping rather than silently reset anchor. No change to existing collector workflow. Run existing Event research workflow manually if scheduled collection remains stale; connector has no dispatch action. New probe execution pending. No prices published, no orders. Next: verify durable mapping and actual paths, then authorized storage and learning.
+
+## 2026-12-16 — iteration 12
+- Verified run 49753724507: 23 tests passed; integration failed because durable mapping missing. Public report remains 99 events from 05:25 UTC. Existing collector unchanged; manual run still required.
+- While blocked, added conditional_research.py (60dfc23): exact item-code/feed matching, observed-only records, availability cutoff, deduplication, minimum 50 events/20 UTC days, equal-day weighted 10,000 day-cluster bootstrap and net mean confidence intervals, joint reversal frequency. Cost assumption 20 bps round trip, research only. Added synthetic unit tests; new runner results not yet verified. No actual estimates or trades. Provenance labels must be validated upstream; complete-case bias and cross-day dependence remain. Authorized storage and actual completed paths still pending.
