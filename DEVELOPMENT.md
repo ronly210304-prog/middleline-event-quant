@@ -59,3 +59,6 @@
 
 ## 2026-12-16 — iteration 14
 - Verified run 49774771835: 25 tests passed, calendar received, mapped events verified, no completed paths. Added searchable public event metadata and stored-outcome audit to docs/index.html (ef59d0e). Learning status remains unverified; no vendor data published. GitHub Pages requires owner to enable main /docs in Settings; connector lacks Pages configuration. Browser test pending. Collector and other projects unchanged.
+
+## 2026-12-16 — iteration 15
+- Applied black/white/gray terminal palette, CSS dot-text effect and responsive layout (847eb8b). Browser rendering and Pages deployment not verified. Expanded ephemeral probe limit from 10 to 100 to cover current 74 mapped events; no vendor outcomes persisted. New runner result pending. Existing collector unchanged. Actual learning and authorized storage remain pending.
