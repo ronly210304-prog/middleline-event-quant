@@ -1,5 +1,7 @@
 import json, os, hashlib, urllib.request, datetime as dt, pathlib, xml.etree.ElementTree as ET
 import numpy as np
+import re
+from sec_metadata import timestamp, ITEMS
 ROOT=pathlib.Path("state")
 ROOT.mkdir(exist_ok=True)
 FILE=ROOT/"events.json"
@@ -16,7 +18,28 @@ def collect():
         uid=e.findtext("a:id","",ns)
         if not uid: continue
         link=e.find("a:link",ns)
-        yield {"id":hashlib.sha256(uid.encode()).hexdigest(),"title":e.findtext("a:title","",ns),"source":"SEC","url":link.get("href","") if link is not None else "", "source_updated":e.findtext("a:updated","",ns),"first_seen":now().isoformat(),"status":"unclassified","outcomes":{}}
+        event = parse_entry(e, ns, now())
+        if event is not None: yield event
+def parse_entry(e, ns, observed):
+    uid=e.findtext("a:id","",ns)
+    link=e.find("a:link",ns)
+    url=link.get("href","") if link is not None else ""
+    match=re.search(r"\d{10}-\d{2}-\d{6}",uid+" "+url)
+    if not match: return None
+    updated=e.findtext("a:updated","",ns)
+    try:
+        if timestamp(updated)>observed: return None
+    except (ValueError, AttributeError): return None
+    summary=e.findtext("a:summary","",ns)
+    codes=sorted(set(re.findall(r"\bItem\s+(\d\.\d{2})\b",summary,re.I)))
+    accession=match.group()
+    return {"id":hashlib.sha256(uid.encode()).hexdigest(),"accession":accession,
+            "title":e.findtext("a:title","",ns),"source":"SEC","url":url,
+            "source_updated":updated,"first_seen":observed.isoformat(),
+            "item_codes":codes,"catalysts":[ITEMS.get(c,"unclassified") for c in codes],
+            "status":"classified" if codes else "unclassified","outcomes":{},
+            "historical_trade_eligible":False,"direction":None,"strength":None}
+
 def simulate(paths,seed=42):
     a=np.asarray(paths,dtype=float)
     if a.ndim!=2 or len(a)<50 or a.shape[1]!=len(HORIZONS) or not np.isfinite(a).all(): return {"decision":"PASS","reason":"insufficient valid observations"}
@@ -26,9 +49,11 @@ def simulate(paths,seed=42):
 def main():
     data=json.loads(FILE.read_text()) if FILE.exists() else {}
     added=0
+    seen={v.get("accession") for v in data.values() if v.get("accession")}
     for event in collect():
-        if event["id"] not in data:
+        if event["id"] not in data and event["accession"] not in seen:
             data[event["id"]]=event
+            seen.add(event["accession"])
             added+=1
     tmp=FILE.with_suffix(".tmp")
     tmp.write_text(json.dumps(data,indent=2,ensure_ascii=False))
