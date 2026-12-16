@@ -4,6 +4,7 @@ from session_calendar import fetch_sessions, NY
 import json
 from engine import FILE
 from event_observation import observe_batch
+from operation_cycle import cycle
 
 def main():
     try:
@@ -13,6 +14,9 @@ def main():
             print('Event probe: durable mapping missing; run collector first')
             return 1
         now=datetime.now(timezone.utc)
+        audit=cycle([dict(e,feed='iex') for e in events.values()],[],now.isoformat(),{'equity':100,'cash':100,'open_positions':0,'daily_loss':0})
+        if audit['orders'] or audit['candidates']: raise RuntimeError('unexpected empty-history candidate')
+        print('Event probe: research cycle abstention verified')
         day=now.astimezone(NY).date()
         sessions=fetch_sessions(day-timedelta(days=14),day+timedelta(days=7))
         if not sessions: raise RuntimeError('empty calendar')
