@@ -18,3 +18,7 @@
 - Verified manual Actions run 49725989235 succeeded after secret correction; six existing tests passed, 99 actual SEC events persisted, all 99 contain item codes (not necessarily recognized catalysts).
 - Added issuer_mapping.py (74a2906) and test_issuer_mapping.py (ba7dcb1): strict SEC archive URL/accession/title agreement, current symbol snapshots, ambiguous ticker rejection and future snapshot exclusion. Historical trade eligibility remains false.
 - Mapping module is not yet connected to collection; new tests not yet executed on runner. Next: fetch official symbol snapshots, integrate prospective mapping and licensed minute-bar data. No paid API or orders.
+
+## 2026-12-16 — iteration 4
+- Integrated official SEC company ticker snapshot fetch and prospective enrichment into collector (174476f); existing event first_seen and outcomes are retained; missing or ambiguous symbols remain unresolved and historical eligibility stays false. Mapping request failure does not prevent event persistence. Added mapped_events and mapping_error report fields.
+- Added test_enrichment.py (77956cb) for prospective mapping, preservation of observation/outcomes, and repeated enrichment. New tests and actual SEC symbol endpoint not yet verified on runner. Existing successful collection: 99 events, six earlier tests passed. Next: verify runner, add licensed minute-bar ingestion and point-in-time outcome capture. No paid API or orders.
