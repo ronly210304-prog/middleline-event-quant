@@ -71,3 +71,6 @@
 
 ## 2026-12-16 — iteration 18
 - Rebuilt monochrome terminal (c949db1) with animated event gravity, actual event-to-catalyst constellation, explicitly synthetic path visualization, and stored-outcome learning core. Archive remains searchable text for exact metadata. No trained neural network or actual Monte Carlo result claimed. Browser rendering and Pages deployment pending verification. No change to trading or collector.
+
+## 2026-12-16 — iteration 19
+- Verified run 49775769935: 27 tests passed; calendar and mapping verified, no completed paths. Concurrent terminal commit c949db1 already implements requested animations; preserved it after write conflict. Added paper_risk.py (bda7e78), tests (d1b20dc), probe trigger (9aa9535). Provisional 0.5% per trade and 2% daily loss budget, fractional cash cap; assumes stop execution and excludes fees/gaps, no portfolio exposure accounting yet. New tests pending. No live orders or public vendor data. Authorized durable outcome storage remains blocker.
