@@ -104,3 +104,6 @@
 
 ## 2026-12-16 — iteration 28 / scope freeze
 - Verified run 49780875974: 42 tests passed; real SEC abstention, no completed paths. Hardened portfolio cycle with conservative cash-based 25% fill cap, 2% reserved risk cap and chronological watermark (3324e76); updated synthetic test (c1ad407). New tests pending. Watermark requires complete chronological batches; late bars are skipped, not recovered. Freeze feature expansion: remaining release gates are end-to-end intent/data wiring, authorized durable state, actual forward observation and validation, truthful reporting/terminal. No profitability claim. Other projects unchanged.
+
+## 2026-12-16 — iteration 29 / release gate 1
+- Verified run 49781681373: 42 tests passed, real SEC abstention, no completed paths. Added explicit journal-to-intent bridge (f79f752) and synthetic end-to-end research-to-ledger test (cdc8767), fixed 60-minute horizon, conflict rejection, prior intent replay. New tests pending. Quote provenance relies on caller supplying original matched quote; real history/quote/bar ingestion and adaptive feedback not yet wired. No actual fills, vendor persistence or other project changes. Scope freeze retained.
