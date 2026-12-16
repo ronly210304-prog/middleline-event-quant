@@ -39,3 +39,7 @@
 ## 2026-12-16 — iteration 8
 - Verified actual Actions run 49727606975 logs: 17 tests passed and authenticated IEX minute bars received. Added event_observation.py (8c81dc3) and test_event_observation.py (9c80f87), connecting prospective mapped events to bounded minute-bar requests and completed horizon calculations in memory. No price data or derived outcomes published.
 - New tests not yet executed on GitHub. Automatic persistence of licensed results, exchange calendar and next-session policy, and actual mapped event end-to-end verification remain pending. Public SEC collector unchanged; no paid services or orders.
+
+## 2026-12-16 — iteration 9
+- Reviewed HEAD 9a45fba, observation module and persisted report (99 events, zero orders); no runs for that HEAD. Added event_probe.py (414761e) and separate read-only workflow (94bb764). It enriches stored SEC events in memory and attempts bounded observations, reporting only coarse status. Run 49735552179 started; completion not yet verified. No changes to five-minute collector.
+- Mapping performed at current observation time cannot retroactively label earlier price paths. Outside-session anchors and incomplete horizons may yield no paths; a successful probe is not proof of completed event outcomes. Calendar and durable authorized storage remain pending. Alpaca FAQ confirms delayed SIP requests with end at least 15 minutes old; https://docs.alpaca.markets/us/docs/market-data-faq . Personal-use restrictions remain; no public price persistence or orders.
