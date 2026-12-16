@@ -62,3 +62,6 @@
 
 ## 2026-12-16 — iteration 15
 - Applied black/white/gray terminal palette, CSS dot-text effect and responsive layout (847eb8b). Browser rendering and Pages deployment not verified. Expanded ephemeral probe limit from 10 to 100 to cover current 74 mapped events; no vendor outcomes persisted. New runner result pending. Existing collector unchanged. Actual learning and authorized storage remain pending.
+
+## 2026-12-16 — iteration 16
+- Verified expanded probe run 49775385637: 25 tests passed, exchange calendar and mapped events verified, no completed paths before US regular open. Added independent scheduled read-only probe at 15:17, 18:17, 21:17 UTC weekdays; fixed UTC schedule covers intraday and post-close checks (seasonal variation), no changes to collector. New schedule execution unverified. No vendor outcomes persisted; authorized storage remains blocker. Pages owner setup: main /docs.
