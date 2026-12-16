@@ -107,3 +107,6 @@
 
 ## 2026-12-16 — iteration 29 / release gate 1
 - Verified run 49781681373: 42 tests passed, real SEC abstention, no completed paths. Added explicit journal-to-intent bridge (f79f752) and synthetic end-to-end research-to-ledger test (cdc8767), fixed 60-minute horizon, conflict rejection, prior intent replay. New tests pending. Quote provenance relies on caller supplying original matched quote; real history/quote/bar ingestion and adaptive feedback not yet wired. No actual fills, vendor persistence or other project changes. Scope freeze retained.
+
+## 2026-12-16 — iteration 30 / release gate 1
+- Verified run 49781867189: 43 tests passed including synthetic end-to-end ledger. Added completed observation history bridge (9e8fa70), maturity/dedup test (252c7cf), wired ephemeral history into event probe. No vendor data printed or persisted. New run pending; no completed real paths yet. Feed is caller-supplied IEX assumption; live quote/intent wiring and durable state remain blocked. Scope freeze retained.
