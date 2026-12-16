@@ -7,3 +7,9 @@
 - SEC public API: https://www.sec.gov/search-filings/edgar-application-programming-interfaces ; fair access: https://www.sec.gov/search-filings/edgar-search-assistance/accessing-edgar-data .
 - Next: connect bounded SEC submissions requests, verify actual runner, obtain licensed minute bars and point-in-time security mapping. SEC_USER_AGENT configuration unverified. No paid services or live orders.
 - Test execution not yet confirmed at time of this log.
+
+## 2026-12-16 — iteration 2
+- Reviewed HEAD d096da8 and schedule/manual runs (none returned for that HEAD).
+- Integrated shared SEC item taxonomy into Atom feed parser; accession deduplication, UTC future-update rejection, observed timestamp and explicit research-only eligibility. No issuer inferred from accession prefix (may be filer agent). Missing item codes remain unclassified.
+- Added synthetic XML unit fixture; actual test execution and live feed format not yet verified. Commits 2842450 and cd4faeb.
+- Next: verify live feed coverage, runner and SEC_USER_AGENT; connect licensed minute bars and point-in-time issuer mapping. No orders or paid APIs.
