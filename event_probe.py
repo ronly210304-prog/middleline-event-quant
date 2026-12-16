@@ -1,5 +1,6 @@
 """Ephemeral integration check; never publish vendor data or derived results."""
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
+from session_calendar import fetch_sessions, NY
 import json
 from engine import FILE, enrich_events, fetch_symbol_snapshot
 from event_observation import observe_batch
@@ -9,7 +10,12 @@ def main():
         events=json.loads(FILE.read_text())
         snapshot=fetch_symbol_snapshot()
         enrich_events(events,snapshot,datetime.now(timezone.utc).isoformat())
-        results=observe_batch(events.values(),datetime.now(timezone.utc).isoformat(),limit=10)
+        now=datetime.now(timezone.utc)
+        day=now.astimezone(NY).date()
+        sessions=fetch_sessions(day-timedelta(days=14),day+timedelta(days=7))
+        if not sessions: raise RuntimeError('empty calendar')
+        print('Event probe: exchange calendar received')
+        results=observe_batch(events.values(),now.isoformat(),limit=10,sessions=sessions)
         if not results:
             print("Event probe: no mapped events")
             return 1
