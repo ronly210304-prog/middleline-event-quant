@@ -113,3 +113,6 @@
 
 ## 2026-12-16 — iteration 31 / release gate 1
 - Verified run 49783156451: 44 tests passed, observation bridge executed, no completed real paths. Added provider-minute execution adapter to system_connection.py with completed-minute, IEX, session interval and duplicate checks; synthetic tests added. Adapter not yet invoked by live probe; requires verified session interval pairs. New tests pending. No actual fills, remote storage or other project changes. Scope freeze retained.
+
+## 2026-12-16 — iteration 32 / release gate 1
+- Prior run 49785048944 pending at inspection; logs unavailable (404). Wired execution adapter and simulator into automatic read-only probe, with bounded five-minute IEX fetch only during verified session, no quotes, no fills permitted. This is an abstention smoke test, not autonomous trading. New run pending. Actual quote/intent lifecycle and authorized durable storage remain unresolved. Scope freeze retained; no other projects changed.
