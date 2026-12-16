@@ -1,6 +1,8 @@
 name: Event integration probe
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '17 15,18,21 * * 1-5'
   push:
     branches: [main]
     paths: ['state/events.json', 'state/report.json', 'conditional_research.py', 'test_conditional_research.py', 'event_probe.py', 'event_observation.py', 'test_event_observation.py', '.github/workflows/event-probe.yml']
@@ -9,7 +11,7 @@ permissions:
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 6
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
