@@ -20,3 +20,15 @@ class SystemTests(unittest.TestCase):
         self.assertEqual(simulate(s,[],{},[b],b["end"],ints)[0],s)
         s,_=simulate(initial(),[evaluate_event(e,[],t,a,q)],{"X":q},[b],b["end"])
         self.assertEqual(s["fills"],[])
+
+    def test_provider_bars(self):
+        from system_connection import execution_bars
+        from sec_metadata import timestamp
+        t="2026-12-16T14:30:00Z"
+        b=dict(symbol="X",feed="iex",timestamp=t,open=10,high=10,low=10,close=10)
+        sessions=[(timestamp(t),timestamp("2026-12-16T21:00:00Z"))]
+        self.assertEqual(execution_bars([b],t,sessions),[])
+        rows=execution_bars([b,b],"2026-12-16T14:31:00Z",sessions)
+        self.assertEqual(len(rows),1)
+        self.assertEqual(timestamp(rows[0]["end"]),timestamp("2026-12-16T14:31:00Z"))
+        self.assertEqual(execution_bars([b],"2026-12-16T14:31:00Z",[]),[])
