@@ -101,3 +101,6 @@
 
 ## 2026-12-16 — iteration 27
 - Verified run 49779630397: 41 tests passed, SEC abstention verified, no completed paths. Added sequential in-memory portfolio cycle (5fd9c44) and synthetic shared-cash/replay test (f48c1b7). Requires supplied intents and completed bars; no actual workflow execution, intent adapter, portfolio-wide chronological watermark, aggregate risk or fill-time 25% cap yet. Cash-based risk recheck is conservative provisional rule. New tests pending. No vendor persistence, terminal or other project changes.
+
+## 2026-12-16 — iteration 28 / scope freeze
+- Verified run 49780875974: 42 tests passed; real SEC abstention, no completed paths. Hardened portfolio cycle with conservative cash-based 25% fill cap, 2% reserved risk cap and chronological watermark (3324e76); updated synthetic test (c1ad407). New tests pending. Watermark requires complete chronological batches; late bars are skipped, not recovered. Freeze feature expansion: remaining release gates are end-to-end intent/data wiring, authorized durable state, actual forward observation and validation, truthful reporting/terminal. No profitability claim. Other projects unchanged.
