@@ -17,7 +17,7 @@ def main():
         sessions=fetch_sessions(day-timedelta(days=14),day+timedelta(days=7))
         if not sessions: raise RuntimeError('empty calendar')
         print('Event probe: exchange calendar received')
-        results=observe_batch(events.values(),now.isoformat(),limit=10,sessions=sessions)
+        results=observe_batch(events.values(),now.isoformat(),limit=100,sessions=sessions)
         if not results:
             print("Event probe: no mapped events")
             return 1
