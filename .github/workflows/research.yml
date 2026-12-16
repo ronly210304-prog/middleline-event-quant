@@ -1,0 +1,31 @@
+name: Event research
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '3,8,13,18,23,28,33,38,43,48,53,58 * * * 1-5'
+permissions:
+  contents: write
+concurrency:
+  group: event-research
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy
+      - name: Collect actual events
+        env:
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+        run: python engine.py
+      - name: Persist public research state
+        run: |
+          git config user.name "event-research[bot]"
+          git config user.email "event-research[bot]@users.noreply.github.com"
+          git add state/
+          git diff --cached --quiet || git commit -m "Update event research state"
+          git push
