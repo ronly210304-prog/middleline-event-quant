@@ -98,3 +98,6 @@
 
 ## 2026-12-16 — iteration 26
 - Verified run 49778966747: 40 tests passed, real SEC abstention verified, no completed paths. Added adaptive_learning.py (1223ba2), tests (64a5ef2): matured prediction residual correction by horizon/feed/probability bucket, minimum 30 observations and shrinkage n/(n+50), no correction when insufficient. Research-only; independent date diversity, catalyst stratification, genuine OOS provenance and calibration benefit validation remain required before decision integration. No actual training or persistence. New tests pending. Terminal and other projects unchanged.
+
+## 2026-12-16 — iteration 27
+- Verified run 49779630397: 41 tests passed, SEC abstention verified, no completed paths. Added sequential in-memory portfolio cycle (5fd9c44) and synthetic shared-cash/replay test (f48c1b7). Requires supplied intents and completed bars; no actual workflow execution, intent adapter, portfolio-wide chronological watermark, aggregate risk or fill-time 25% cap yet. Cash-based risk recheck is conservative provisional rule. New tests pending. No vendor persistence, terminal or other project changes.
