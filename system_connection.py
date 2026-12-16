@@ -20,3 +20,21 @@ def simulate(state,journal,quotes,bars,as_of,prior_intents=()):
         if i["id"] in intents and intents[i["id"]]!=i: raise ValueError("conflicting intent")
         intents[i["id"]]=i
     return advance(state,list(intents.values()),bars,as_of),list(intents.values())
+
+
+def execution_bars(raw,as_of,sessions):
+    """Convert completed IEX minutes within verified regular sessions."""
+    from datetime import timedelta
+    now=timestamp(as_of)
+    result={}
+    for b in raw:
+        if b.get("feed")!="iex": continue
+        start=timestamp(b["timestamp"])
+        end=start+timedelta(minutes=1)
+        if start.second or start.microsecond or end>now: continue
+        if not any(op<=start and end<=cl for op,cl in sessions): continue
+        row=dict(symbol=b["symbol"],feed="iex",start=start.isoformat(),end=end.isoformat(),**{k:b[k] for k in ("open","high","low","close")})
+        key=(start,b["symbol"])
+        if key in result and result[key]!=row: raise ValueError("conflicting bar")
+        result[key]=row
+    return [result[k] for k in sorted(result)]
