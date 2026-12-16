@@ -110,3 +110,6 @@
 
 ## 2026-12-16 — iteration 30 / release gate 1
 - Verified run 49781867189: 43 tests passed including synthetic end-to-end ledger. Added completed observation history bridge (9e8fa70), maturity/dedup test (252c7cf), wired ephemeral history into event probe. No vendor data printed or persisted. New run pending; no completed real paths yet. Feed is caller-supplied IEX assumption; live quote/intent wiring and durable state remain blocked. Scope freeze retained.
+
+## 2026-12-16 — iteration 31 / release gate 1
+- Verified run 49783156451: 44 tests passed, observation bridge executed, no completed real paths. Added provider-minute execution adapter to system_connection.py with completed-minute, IEX, session interval and duplicate checks; synthetic tests added. Adapter not yet invoked by live probe; requires verified session interval pairs. New tests pending. No actual fills, remote storage or other project changes. Scope freeze retained.
