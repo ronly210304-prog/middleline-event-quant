@@ -95,3 +95,6 @@
 
 ## 2026-12-16 — iteration 25
 - Verified run 49778737135: 39 tests passed, real SEC research cycle abstention verified, no completed paths. Added paper_execution.py (54edb3f), synthetic test (881cb00): completed next-minute bars, provisional 5 bps slippage and 5 bps fee per side, risk recheck, gap-aware stop, time exit, replay protection. No actual fills or workflow execution connection; missing-bar/session handling, aggregate risk and durable storage remain open. New tests pending. Terminal and other projects unchanged.
+
+## 2026-12-16 — iteration 26
+- Verified run 49778966747: 40 tests passed, real SEC abstention verified, no completed paths. Added adaptive_learning.py (1223ba2), tests (64a5ef2): matured prediction residual correction by horizon/feed/probability bucket, minimum 30 observations and shrinkage n/(n+50), no correction when insufficient. Research-only; independent date diversity, catalyst stratification, genuine OOS provenance and calibration benefit validation remain required before decision integration. No actual training or persistence. New tests pending. Terminal and other projects unchanged.
