@@ -15,6 +15,19 @@ class SystemTests(unittest.TestCase):
             rows.append(dict(id=str(i),feed="iex",item_codes=["2.02"],source_kind="observed",entry_at=x.isoformat(),available_at=(x+timedelta(hours=4)).isoformat(),returns={str(h):.01 for h in (15,30,60,180)}))
         b=dict(symbol="X",feed="iex",start="2026-12-16T14:31:00Z",end="2026-12-16T14:32:00Z",open=9.99,high=10.1,low=9.9,close=10)
         s,ints=simulate(initial(),[evaluate_event(e,rows,t,a,q)],{"X":q},[b],b["end"])
+        import tempfile
+        from pathlib import Path
+        from system_connection import simulate_checkpoint
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "state.json"
+            first = simulate_checkpoint(p,[evaluate_event(e,rows,t,a,q)],{"X":q},[b],b["end"])
+            self.assertEqual(first,(s,ints))
+            self.assertEqual(simulate_checkpoint(p,[],{},[b],b["end"]),first)
+            exit_bar = dict(b,start="2026-12-16T15:30:00Z",end="2026-12-16T15:31:00Z")
+            closed = simulate_checkpoint(p,[],{},[exit_bar],exit_bar["end"])
+            self.assertEqual(len(closed[0]["fills"]),2)
+            self.assertEqual(closed[0]["positions"],{})
+            self.assertEqual(simulate_checkpoint(p,[],{},[exit_bar],exit_bar["end"]),closed)
         self.assertIn("X",s["positions"])
         self.assertEqual(len(s["fills"]),1)
         self.assertEqual(simulate(s,[],{},[b],b["end"],ints)[0],s)
