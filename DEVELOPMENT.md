@@ -116,3 +116,6 @@
 
 ## 2026-12-16 — iteration 32 / release gate 1
 - Prior run 49785048944 pending at inspection; logs unavailable (404). Wired execution adapter and simulator into automatic read-only probe, with bounded five-minute IEX fetch only during verified session, no quotes, no fills permitted. This is an abstention smoke test, not autonomous trading. New run pending. Actual quote/intent lifecycle and authorized durable storage remain unresolved. Scope freeze retained; no other projects changed.
+
+## 2026-12-16 — iteration 33 / restart recovery
+- Added local atomic JSON checkpoint (0613c4e) and synthetic roundtrip/missing-intent test (5555182). Single-writer persistent volume required; not connected to live probe or public storage. CI result not yet verified. No vendor data persisted, no other workflows changed.
