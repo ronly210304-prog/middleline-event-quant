@@ -2,14 +2,16 @@
 from datetime import datetime, timezone, timedelta
 from session_calendar import fetch_sessions, NY
 import json
-from engine import FILE, enrich_events, fetch_symbol_snapshot
+from engine import FILE
 from event_observation import observe_batch
 
 def main():
     try:
         events=json.loads(FILE.read_text())
-        snapshot=fetch_symbol_snapshot()
-        enrich_events(events,snapshot,datetime.now(timezone.utc).isoformat())
+        # Never reset the observation anchor on each probe.
+        if not any(e.get('issuer_mapping',{}).get('symbol') for e in events.values()):
+            print('Event probe: durable mapping missing; run collector first')
+            return 1
         now=datetime.now(timezone.utc)
         day=now.astimezone(NY).date()
         sessions=fetch_sessions(day-timedelta(days=14),day+timedelta(days=7))
