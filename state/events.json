@@ -239,11 +239,11 @@
     "issuer_mapping": {
       "cik": "43920",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "09cf42c06037978aca5549c6bcb30e96c132af70305b076a1e7cec993d0924e9": {
     "id": "09cf42c06037978aca5549c6bcb30e96c132af70305b076a1e7cec993d0924e9",
@@ -543,11 +543,11 @@
     "issuer_mapping": {
       "cik": "1978528",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "33d4c05796885fff6f6e6365cbb4264da89e456d64f867ef03f1f0634bd079a5": {
     "id": "33d4c05796885fff6f6e6365cbb4264da89e456d64f867ef03f1f0634bd079a5",
@@ -571,11 +571,11 @@
     "issuer_mapping": {
       "cik": "2085428",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "cff2570fd552847c73680b20307dfc01e5009789f2f00f70963f000f0a9b9934": {
     "id": "cff2570fd552847c73680b20307dfc01e5009789f2f00f70963f000f0a9b9934",
@@ -719,11 +719,11 @@
     "issuer_mapping": {
       "cik": "899051",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "51af12adf0b2c950a0f43d7ef609b71d7bfd4983783db3392893cf555fa50611": {
     "id": "51af12adf0b2c950a0f43d7ef609b71d7bfd4983783db3392893cf555fa50611",
@@ -747,11 +747,11 @@
     "issuer_mapping": {
       "cik": "1998043",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "980f70ff6c0d4f2b92aec21305080252a7a1fc04b1cea1882386ac3d3640e1c1": {
     "id": "980f70ff6c0d4f2b92aec21305080252a7a1fc04b1cea1882386ac3d3640e1c1",
@@ -835,11 +835,11 @@
     "issuer_mapping": {
       "cik": "1965934",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "db3b488ce2d46cf706efd01a37efeaee2e89a5709dd5891cf7ce8b22d279dde0": {
     "id": "db3b488ce2d46cf706efd01a37efeaee2e89a5709dd5891cf7ce8b22d279dde0",
@@ -969,11 +969,11 @@
     "issuer_mapping": {
       "cik": "46619",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "90b8b6b5d3405d60f1f4ce236fc021d328353b54630f6d7bed28244d460f7777": {
     "id": "90b8b6b5d3405d60f1f4ce236fc021d328353b54630f6d7bed28244d460f7777",
@@ -999,11 +999,11 @@
     "issuer_mapping": {
       "cik": "2161829",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "028263c18b4cf75d0941206bb331c63df57b66c3db55cbb188188151c9dc06b3": {
     "id": "028263c18b4cf75d0941206bb331c63df57b66c3db55cbb188188151c9dc06b3",
@@ -1153,11 +1153,11 @@
     "issuer_mapping": {
       "cik": "2168148",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "ead51cc6b1444ef67c27c3d3e9fb7f9a21a61f76214a4a069c1ee4e145b4652c": {
     "id": "ead51cc6b1444ef67c27c3d3e9fb7f9a21a61f76214a4a069c1ee4e145b4652c",
@@ -1491,11 +1491,11 @@
     "issuer_mapping": {
       "cik": "1829247",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "186b4c53a05740ad5192bd5eb82d351687b9f3338ca9511f56dcec3fc97038aa": {
     "id": "186b4c53a05740ad5192bd5eb82d351687b9f3338ca9511f56dcec3fc97038aa",
@@ -1553,11 +1553,11 @@
     "issuer_mapping": {
       "cik": "1805526",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "9ef976db1baa84809f11a1bf96f3825807b44bedf9fba7acfb6564f6e8eab309": {
     "id": "9ef976db1baa84809f11a1bf96f3825807b44bedf9fba7acfb6564f6e8eab309",
@@ -1581,11 +1581,11 @@
     "issuer_mapping": {
       "cik": "1864531",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "31faaf691914c5fee0bd56efe39ffa55e55ea6405bde686af41f28673f1a5e8b": {
     "id": "31faaf691914c5fee0bd56efe39ffa55e55ea6405bde686af41f28673f1a5e8b",
@@ -1671,11 +1671,11 @@
     "issuer_mapping": {
       "cik": "846617",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "4bd557d0b03e8a9e696f60c135f4c2ecefab0292b1f2afaed109815bc841751b": {
     "id": "4bd557d0b03e8a9e696f60c135f4c2ecefab0292b1f2afaed109815bc841751b",
@@ -1701,11 +1701,11 @@
     "issuer_mapping": {
       "cik": "700564",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "3de2086d84cf50b23ce654935d06fa5301871ffec924877c657969ab28d695f9": {
     "id": "3de2086d84cf50b23ce654935d06fa5301871ffec924877c657969ab28d695f9",
@@ -1731,11 +1731,11 @@
     "issuer_mapping": {
       "cik": "1864531",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "f231549d4bd1f0fea90218dc41eb77aa146c79957135a36567740c46625f553e": {
     "id": "f231549d4bd1f0fea90218dc41eb77aa146c79957135a36567740c46625f553e",
@@ -2275,11 +2275,11 @@
     "issuer_mapping": {
       "cik": "1482541",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "9708c5341024cf668190dad153eb2c3abb83a52d30f8b7c37713c3545ba0df90": {
     "id": "9708c5341024cf668190dad153eb2c3abb83a52d30f8b7c37713c3545ba0df90",
@@ -2449,11 +2449,11 @@
     "issuer_mapping": {
       "cik": "2081628",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "62df59986ea7b759603836ca7690044ef6931b78f8d5f0fd5349b77caf034e36": {
     "id": "62df59986ea7b759603836ca7690044ef6931b78f8d5f0fd5349b77caf034e36",
@@ -2543,11 +2543,11 @@
     "issuer_mapping": {
       "cik": "1971387",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "eed2b97f68a3c27d84e4117f8ee9e773950f13d8ef5ca80dcab47118877ffede": {
     "id": "eed2b97f68a3c27d84e4117f8ee9e773950f13d8ef5ca80dcab47118877ffede",
@@ -2637,11 +2637,11 @@
     "issuer_mapping": {
       "cik": "1841408",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "8f6be61e768108dada8ca5b5998dfe52e4d2e03868e3958374731ab6dc1eb078": {
     "id": "8f6be61e768108dada8ca5b5998dfe52e4d2e03868e3958374731ab6dc1eb078",
@@ -2667,11 +2667,11 @@
     "issuer_mapping": {
       "cik": "49196",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "dcd2905e36446ba1e00ece3f7959a9a864c2325b7a635e97ecfdb4e646a1f36a": {
     "id": "dcd2905e36446ba1e00ece3f7959a9a864c2325b7a635e97ecfdb4e646a1f36a",
@@ -2725,11 +2725,11 @@
     "issuer_mapping": {
       "cik": "1032208",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "04c003535670aeec96db2f93912c517e63d7abcebc425b7bbd4a12ed164dbd04": {
     "id": "04c003535670aeec96db2f93912c517e63d7abcebc425b7bbd4a12ed164dbd04",
@@ -2753,11 +2753,11 @@
     "issuer_mapping": {
       "cik": "1482541",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "267c6d9c69674ef8795430eab18519b689a8a51b93acc3b9a4051bcf4453f358": {
     "id": "267c6d9c69674ef8795430eab18519b689a8a51b93acc3b9a4051bcf4453f358",
@@ -2783,11 +2783,11 @@
     "issuer_mapping": {
       "cik": "2157508",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "d9a2b8c6656dada998e15d119997049b8f34129f9eb7df79724f910230e616a1": {
     "id": "d9a2b8c6656dada998e15d119997049b8f34129f9eb7df79724f910230e616a1",
@@ -2843,11 +2843,11 @@
     "issuer_mapping": {
       "cik": "2013807",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "3bebf3663e1abc0a46e729e2b880ab203b35bf0cf7676630ef3a4c7c3f9bd97f": {
     "id": "3bebf3663e1abc0a46e729e2b880ab203b35bf0cf7676630ef3a4c7c3f9bd97f",
@@ -2905,11 +2905,11 @@
     "issuer_mapping": {
       "cik": "19617",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "a1cbc14b8294766c80535607fabbed9dd669466d982641c52b7e5d5c349ef3dc": {
     "id": "a1cbc14b8294766c80535607fabbed9dd669466d982641c52b7e5d5c349ef3dc",
@@ -3039,11 +3039,11 @@
     "issuer_mapping": {
       "cik": "2134688",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "8b765264a9c7ddd09f5599a2dd32b1e31bed7016766f1727b6bf75bb99c4f77a": {
     "id": "8b765264a9c7ddd09f5599a2dd32b1e31bed7016766f1727b6bf75bb99c4f77a",
@@ -3169,11 +3169,11 @@
     "issuer_mapping": {
       "cik": "1816389",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "b0086dd13540b4084414b03523f198ae5a588f013eef1db158f3f0c309a8c4d7": {
     "id": "b0086dd13540b4084414b03523f198ae5a588f013eef1db158f3f0c309a8c4d7",
@@ -3197,11 +3197,11 @@
     "issuer_mapping": {
       "cik": "1989817",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "13a2ef37670e3a41abdd9ba201614495761a59f84976c66d8d3c3c2bd632a1b9": {
     "id": "13a2ef37670e3a41abdd9ba201614495761a59f84976c66d8d3c3c2bd632a1b9",
@@ -3225,11 +3225,11 @@
     "issuer_mapping": {
       "cik": "1902649",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "11c31c0403db82beb0b2589b6ee116b2c6fdef83353674d23279ce76bf6cb1e4": {
     "id": "11c31c0403db82beb0b2589b6ee116b2c6fdef83353674d23279ce76bf6cb1e4",
@@ -3255,11 +3255,11 @@
     "issuer_mapping": {
       "cik": "1838126",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "752dd4ce17b22e51e1a846b3bb47cdbe73221d52d7a06e40fb09ed46dd063ed0": {
     "id": "752dd4ce17b22e51e1a846b3bb47cdbe73221d52d7a06e40fb09ed46dd063ed0",
@@ -3503,11 +3503,11 @@
     "issuer_mapping": {
       "cik": "1474098",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "d97bc84d4adcd6afb4b39be93811061ea4a83156126ca552e154ef92d30ee734": {
     "id": "d97bc84d4adcd6afb4b39be93811061ea4a83156126ca552e154ef92d30ee734",
@@ -3649,11 +3649,11 @@
     "issuer_mapping": {
       "cik": "1050446",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "fb3ed95b33ba9ce2a061a23f22d8ce2c78b8708a0c56a0949c79cc31563e733b": {
     "id": "fb3ed95b33ba9ce2a061a23f22d8ce2c78b8708a0c56a0949c79cc31563e733b",
@@ -3835,11 +3835,11 @@
     "issuer_mapping": {
       "cik": "2032966",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "de583a224942fb0d76c7dfa6fea969281162d6715b978cf6d91974e1bd1f323c": {
     "id": "de583a224942fb0d76c7dfa6fea969281162d6715b978cf6d91974e1bd1f323c",
@@ -3865,11 +3865,11 @@
     "issuer_mapping": {
       "cik": "1304280",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "525cad78608094eef2979aeb2271683ad4e2149e185c5dbbcd94954bec507e8f": {
     "id": "525cad78608094eef2979aeb2271683ad4e2149e185c5dbbcd94954bec507e8f",
@@ -4521,11 +4521,11 @@
     "issuer_mapping": {
       "cik": "1816554",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "5cb513e1d49c5ffa3f427913cb7774a7903cdf8b70583a411bc165afc634c999": {
     "id": "5cb513e1d49c5ffa3f427913cb7774a7903cdf8b70583a411bc165afc634c999",
@@ -4553,11 +4553,11 @@
     "issuer_mapping": {
       "cik": "2057030",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "42541b2d53f784778625eaac415d9429ab4c69562351c141a544d168d81962ef": {
     "id": "42541b2d53f784778625eaac415d9429ab4c69562351c141a544d168d81962ef",
@@ -4583,11 +4583,11 @@
     "issuer_mapping": {
       "cik": "2085659",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "97ff6ad46d292b7201155fdd4fdd3d7340cf2547517a0e37287068a30e526ab4": {
     "id": "97ff6ad46d292b7201155fdd4fdd3d7340cf2547517a0e37287068a30e526ab4",
@@ -4649,11 +4649,11 @@
     "issuer_mapping": {
       "cik": "1564708",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "f855e0253be0176220e9c232216ecc90782ad018c6acfee12b271563f2846a9d": {
     "id": "f855e0253be0176220e9c232216ecc90782ad018c6acfee12b271563f2846a9d",
@@ -4835,11 +4835,11 @@
     "issuer_mapping": {
       "cik": "1648087",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "ba52fa3b84ac1f649ca9b1a1efeb67c4f760086b66f33d356a36795935b9074f": {
     "id": "ba52fa3b84ac1f649ca9b1a1efeb67c4f760086b66f33d356a36795935b9074f",
@@ -4959,11 +4959,11 @@
     "issuer_mapping": {
       "cik": "1859807",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "1b06919f60ae25f1e9ede0b0a3569e408c69b1a74254be9f5e647d51d79f75da": {
     "id": "1b06919f60ae25f1e9ede0b0a3569e408c69b1a74254be9f5e647d51d79f75da",
@@ -5351,11 +5351,11 @@
     "issuer_mapping": {
       "cik": "1898795",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "4afda93b4d6e96bfb167f19bf76ff917551b8c219f01e0fe27abf403f36070c5": {
     "id": "4afda93b4d6e96bfb167f19bf76ff917551b8c219f01e0fe27abf403f36070c5",
@@ -5409,11 +5409,11 @@
     "issuer_mapping": {
       "cik": "1066247",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "91bae618a0028f9d7c6a71ce175845fc0fcf763483206318e64f5f19356d16f0": {
     "id": "91bae618a0028f9d7c6a71ce175845fc0fcf763483206318e64f5f19356d16f0",
@@ -5437,11 +5437,11 @@
     "issuer_mapping": {
       "cik": "1851322",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "f1285b25f8b55a60fb1e92dd25ce3a9413287c27fa2c32750c2c65b72077284b": {
     "id": "f1285b25f8b55a60fb1e92dd25ce3a9413287c27fa2c32750c2c65b72077284b",
@@ -5467,11 +5467,11 @@
     "issuer_mapping": {
       "cik": "920760",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "9529b8813496d7f0440fadae0c52c4794dd2d9e76d191dfecbfada144196c4d5": {
     "id": "9529b8813496d7f0440fadae0c52c4794dd2d9e76d191dfecbfada144196c4d5",
@@ -5499,11 +5499,11 @@
     "issuer_mapping": {
       "cik": "719413",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "f589404b1b3b588037f666e3ee18d2d3b7d5acfc53e08d582adfba025cdef0ee": {
     "id": "f589404b1b3b588037f666e3ee18d2d3b7d5acfc53e08d582adfba025cdef0ee",
@@ -5531,11 +5531,11 @@
     "issuer_mapping": {
       "cik": "92230",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "a828531bba9f053f182ab502b9b8149b0e85aebbc2481704d3b2f8688540af21": {
     "id": "a828531bba9f053f182ab502b9b8149b0e85aebbc2481704d3b2f8688540af21",
@@ -5567,11 +5567,11 @@
     "issuer_mapping": {
       "cik": "1846235",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "27cb4d1ba18c5a2cfae30b3726be985f45a9e74fe5e472c88810340037b8442d": {
     "id": "27cb4d1ba18c5a2cfae30b3726be985f45a9e74fe5e472c88810340037b8442d",
@@ -5659,11 +5659,11 @@
     "issuer_mapping": {
       "cik": "700564",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "8c89e141da33f64a89aecaeab98552a11cfca7d58ef5e8b61e8070f110469730": {
     "id": "8c89e141da33f64a89aecaeab98552a11cfca7d58ef5e8b61e8070f110469730",
@@ -6119,11 +6119,11 @@
     "issuer_mapping": {
       "cik": "2074973",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "65c84be10c7637567b9d694bf6e9249deb16e2d90de23e2c5dd0495a75b33e8f": {
     "id": "65c84be10c7637567b9d694bf6e9249deb16e2d90de23e2c5dd0495a75b33e8f",
@@ -6247,11 +6247,11 @@
     "issuer_mapping": {
       "cik": "1925531",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "6c64b01258865d7fa9d62f936aafccf2f1294b146a86704e2ee0b9260542140b": {
     "id": "6c64b01258865d7fa9d62f936aafccf2f1294b146a86704e2ee0b9260542140b",
@@ -6361,11 +6361,11 @@
     "issuer_mapping": {
       "cik": "1831096",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "be992dd0226678a190556de87c436d85bf346f903a64ca7e3b00b6f0136a56f0": {
     "id": "be992dd0226678a190556de87c436d85bf346f903a64ca7e3b00b6f0136a56f0",
@@ -6567,11 +6567,11 @@
     "issuer_mapping": {
       "cik": "1754301",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "fffbd81ac32052acf53baffb7ca56611de6573e785a019b94cb9b495e7a6d6b9": {
     "id": "fffbd81ac32052acf53baffb7ca56611de6573e785a019b94cb9b495e7a6d6b9",
@@ -6597,11 +6597,11 @@
     "issuer_mapping": {
       "cik": "1830081",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "15b2cebe83446bf7b964b8f8d7e061c78994ce1540139a1c647a89a35913a155": {
     "id": "15b2cebe83446bf7b964b8f8d7e061c78994ce1540139a1c647a89a35913a155",
@@ -6659,11 +6659,11 @@
     "issuer_mapping": {
       "cik": "1124804",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "72d6109b13f5dacabe092c087d2986e083fd677ce4bd887ae9da935ea3fda1d6": {
     "id": "72d6109b13f5dacabe092c087d2986e083fd677ce4bd887ae9da935ea3fda1d6",
@@ -7001,11 +7001,11 @@
     "issuer_mapping": {
       "cik": "1393311",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "166fda66167ed76ec3cff18d3f7cd8529ba443e71b28f724e696a769c1087ede": {
     "id": "166fda66167ed76ec3cff18d3f7cd8529ba443e71b28f724e696a769c1087ede",
@@ -7095,11 +7095,11 @@
     "issuer_mapping": {
       "cik": "1468929",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "144f8e632826bcef39ccf6e0705b8d6b09d585e0cab2f04f43f0c5a21fe9b5e1": {
     "id": "144f8e632826bcef39ccf6e0705b8d6b09d585e0cab2f04f43f0c5a21fe9b5e1",
@@ -7125,11 +7125,11 @@
     "issuer_mapping": {
       "cik": "948320",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "653c90c2482edead8b222e419afbf02030bbeaa86e65169d16b42a12a96bfe7d": {
     "id": "653c90c2482edead8b222e419afbf02030bbeaa86e65169d16b42a12a96bfe7d",
@@ -7155,11 +7155,11 @@
     "issuer_mapping": {
       "cik": "63754",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "bd3e9253460ae2ba8a4c3c79b0c058ef7e3420545e75b4c7cea31c579ca48240": {
     "id": "bd3e9253460ae2ba8a4c3c79b0c058ef7e3420545e75b4c7cea31c579ca48240",
@@ -7453,11 +7453,11 @@
     "issuer_mapping": {
       "cik": "1969475",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "984dd0e403c442a55e189020f9e791140275fc0af3b08e2fb40b5cdeba7b1b6b": {
     "id": "984dd0e403c442a55e189020f9e791140275fc0af3b08e2fb40b5cdeba7b1b6b",
@@ -7513,11 +7513,11 @@
     "issuer_mapping": {
       "cik": "1771514",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "c3f21e61a48d716f01a9a4e41c1499db8a3fbf56da0fb7ad3fe295bd639eb4ae": {
     "id": "c3f21e61a48d716f01a9a4e41c1499db8a3fbf56da0fb7ad3fe295bd639eb4ae",
@@ -7617,11 +7617,11 @@
     "issuer_mapping": {
       "cik": "107140",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "536fa6018cc3edb2d37695a4358b0856fccacd85e9528da4b801bc2ad17e6cc3": {
     "id": "536fa6018cc3edb2d37695a4358b0856fccacd85e9528da4b801bc2ad17e6cc3",
@@ -7673,11 +7673,11 @@
     "issuer_mapping": {
       "cik": "1976927",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "9bce692d9f871cf9cebacf90aa56297da3930f86c324ae035f04ea5fbe4e5bf5": {
     "id": "9bce692d9f871cf9cebacf90aa56297da3930f86c324ae035f04ea5fbe4e5bf5",
@@ -7705,11 +7705,11 @@
     "issuer_mapping": {
       "cik": "1792509",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "b877eb3972eba4defc4afbe8a7f7518bc85357164a8457dee683570b7195cc50": {
     "id": "b877eb3972eba4defc4afbe8a7f7518bc85357164a8457dee683570b7195cc50",
@@ -7765,11 +7765,11 @@
     "issuer_mapping": {
       "cik": "1329842",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "55427e40dc000f1b8d6bed23fcbad957ddaab7359d4c00583ee8afb7a034ece4": {
     "id": "55427e40dc000f1b8d6bed23fcbad957ddaab7359d4c00583ee8afb7a034ece4",
@@ -7795,11 +7795,11 @@
     "issuer_mapping": {
       "cik": "1289237",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "4739a23a172adc59617db6e6ffa974935767fcda82b72cc0c8950680d44c868e": {
     "id": "4739a23a172adc59617db6e6ffa974935767fcda82b72cc0c8950680d44c868e",
@@ -7825,11 +7825,11 @@
     "issuer_mapping": {
       "cik": "1985375",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "239bb2f9a1d96beef9e42050164afd0c42e05f852507fe34be72884337e2a822": {
     "id": "239bb2f9a1d96beef9e42050164afd0c42e05f852507fe34be72884337e2a822",
@@ -7853,11 +7853,11 @@
     "issuer_mapping": {
       "cik": "1329842",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "9b624ce32e774bf712d1c705b1ed9b52294866780b4d0b7e40d75b9d270d77e5": {
     "id": "9b624ce32e774bf712d1c705b1ed9b52294866780b4d0b7e40d75b9d270d77e5",
@@ -7883,11 +7883,11 @@
     "issuer_mapping": {
       "cik": "1985375",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "913ff65c44c80e779f3b264555e717e6da05669392be86bddc4745031480483d": {
     "id": "913ff65c44c80e779f3b264555e717e6da05669392be86bddc4745031480483d",
@@ -7943,11 +7943,11 @@
     "issuer_mapping": {
       "cik": "1779523",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "d7fd28b1b6b0de4331429f81d9f38c13808a58e871e35700824ed63a75354626": {
     "id": "d7fd28b1b6b0de4331429f81d9f38c13808a58e871e35700824ed63a75354626",
@@ -8093,11 +8093,11 @@
     "issuer_mapping": {
       "cik": "2107762",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "68caa9b01aabe64f5d49e086775603c68cc5b25746804bf911215a9098b117b6": {
     "id": "68caa9b01aabe64f5d49e086775603c68cc5b25746804bf911215a9098b117b6",
@@ -8293,11 +8293,11 @@
     "issuer_mapping": {
       "cik": "2026767",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "0b471e837d7b3ea2ba609bca4c6b2781e2d7f4b420e9208c257f7b3334923b60": {
     "id": "0b471e837d7b3ea2ba609bca4c6b2781e2d7f4b420e9208c257f7b3334923b60",
@@ -8351,11 +8351,11 @@
     "issuer_mapping": {
       "cik": "2024203",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "826d29d220e48279b669df0977ea5d4c582dab2818d4310748dc6769a434ffb6": {
     "id": "826d29d220e48279b669df0977ea5d4c582dab2818d4310748dc6769a434ffb6",
@@ -8443,11 +8443,11 @@
     "issuer_mapping": {
       "cik": "320335",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "7ddce50f56872a7c7af6e2f42706c330e03f64d9d33d82b686711f689e8a24ac": {
     "id": "7ddce50f56872a7c7af6e2f42706c330e03f64d9d33d82b686711f689e8a24ac",
@@ -8475,11 +8475,11 @@
     "issuer_mapping": {
       "cik": "2043630",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "6a086df952290f5fbd19a8bba54a73f8d993860a8c9b7090735cd764563a4021": {
     "id": "6a086df952290f5fbd19a8bba54a73f8d993860a8c9b7090735cd764563a4021",
@@ -8573,11 +8573,11 @@
     "issuer_mapping": {
       "cik": "1685040",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "bd35fd6a809022ee38531d96c1da879e957e38f215891c09bf8b2cfe21f3eeb3": {
     "id": "bd35fd6a809022ee38531d96c1da879e957e38f215891c09bf8b2cfe21f3eeb3",
@@ -8665,11 +8665,11 @@
     "issuer_mapping": {
       "cik": "1400810",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "a094499830e7cf7ad9a8f00b7867207c99fae7b1aeab5a2e461e52e4b905edc1": {
     "id": "a094499830e7cf7ad9a8f00b7867207c99fae7b1aeab5a2e461e52e4b905edc1",
@@ -8693,11 +8693,11 @@
     "issuer_mapping": {
       "cik": "1316944",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "7b1ea76ad5f2e6974a6b1575614ab5197dc49158b9d6835d6e97fe44105e10db": {
     "id": "7b1ea76ad5f2e6974a6b1575614ab5197dc49158b9d6835d6e97fe44105e10db",
@@ -8753,11 +8753,11 @@
     "issuer_mapping": {
       "cik": "752642",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "26fac07dcf7493a09d351a98bb7331c2da86d0523557bf1dafae1a8c61f26ad8": {
     "id": "26fac07dcf7493a09d351a98bb7331c2da86d0523557bf1dafae1a8c61f26ad8",
@@ -8781,11 +8781,11 @@
     "issuer_mapping": {
       "cik": "2119505",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "a39c28bbc1362bd51b0979d276f92be227fceba5ba1944e494dd24740a8e9495": {
     "id": "a39c28bbc1362bd51b0979d276f92be227fceba5ba1944e494dd24740a8e9495",
@@ -8993,11 +8993,11 @@
     "issuer_mapping": {
       "cik": "2033770",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "fe6e449fd00f205e6a3af4d934df15dc03efb26ad6e5fae8303228feeeb84c31": {
     "id": "fe6e449fd00f205e6a3af4d934df15dc03efb26ad6e5fae8303228feeeb84c31",
@@ -9053,11 +9053,11 @@
     "issuer_mapping": {
       "cik": "1905956",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "55e4957b5760a815b01bff91b4196abc4829c86877c5446478c6123781ee602f": {
     "id": "55e4957b5760a815b01bff91b4196abc4829c86877c5446478c6123781ee602f",
@@ -9115,11 +9115,11 @@
     "issuer_mapping": {
       "cik": "2150214",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "f9544837755de8cc170b4037a37bcd9dadc3a5cbeffff01c15a0b2f01d557361": {
     "id": "f9544837755de8cc170b4037a37bcd9dadc3a5cbeffff01c15a0b2f01d557361",
@@ -9205,11 +9205,11 @@
     "issuer_mapping": {
       "cik": "1124804",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "9032c4f8571cf416c92cdbed9ef18b9c8b4bbe8b9e80c0388aeacf7cb77a1914": {
     "id": "9032c4f8571cf416c92cdbed9ef18b9c8b4bbe8b9e80c0388aeacf7cb77a1914",
@@ -9237,11 +9237,11 @@
     "issuer_mapping": {
       "cik": "1331451",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "d08c6eda610ad3df1996f3eb6f39a9204b4b25d8c2476f60bccfa705c32dade0": {
     "id": "d08c6eda610ad3df1996f3eb6f39a9204b4b25d8c2476f60bccfa705c32dade0",
@@ -9267,11 +9267,11 @@
     "issuer_mapping": {
       "cik": "1330399",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "71a925866ca5c90157a7ce76f1015e2f12e19cb1e968c81aec9dede8e5d36365": {
     "id": "71a925866ca5c90157a7ce76f1015e2f12e19cb1e968c81aec9dede8e5d36365",
@@ -9295,11 +9295,11 @@
     "issuer_mapping": {
       "cik": "1331757",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "b8a2105b84698a65f364a1c4dfdc5ce6c4f692b27f0b95a380e9f1c46b1af406": {
     "id": "b8a2105b84698a65f364a1c4dfdc5ce6c4f692b27f0b95a380e9f1c46b1af406",
@@ -9417,11 +9417,11 @@
     "issuer_mapping": {
       "cik": "1591890",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "95ab2cce1bdf3b3926765ff1dae00cbcc8738dd05edc9fa676a620ffa326953b": {
     "id": "95ab2cce1bdf3b3926765ff1dae00cbcc8738dd05edc9fa676a620ffa326953b",
@@ -9541,11 +9541,11 @@
     "issuer_mapping": {
       "cik": "1331754",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "7de2b4bb3f631dc53340ad89cc37870bb18fedd8b111bd1c0c5b3ad1082083f5": {
     "id": "7de2b4bb3f631dc53340ad89cc37870bb18fedd8b111bd1c0c5b3ad1082083f5",
@@ -9645,11 +9645,11 @@
     "issuer_mapping": {
       "cik": "1855467",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "2135048a1981e7c372e2f03790a3993455d6f4396ea93b90e243b70d685b45cb": {
     "id": "2135048a1981e7c372e2f03790a3993455d6f4396ea93b90e243b70d685b45cb",
@@ -9711,11 +9711,11 @@
     "issuer_mapping": {
       "cik": "1920453",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "5f7b279c5cb40ec55bfd905e3be9b6f4e3cd62c91baea1491368e79cbaf04cd3": {
     "id": "5f7b279c5cb40ec55bfd905e3be9b6f4e3cd62c91baea1491368e79cbaf04cd3",
@@ -9805,11 +9805,11 @@
     "issuer_mapping": {
       "cik": "2010653",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "fe347bead03b66c7750d96e04c750a6a15339c3738ea52cfc5d372d83f460198": {
     "id": "fe347bead03b66c7750d96e04c750a6a15339c3738ea52cfc5d372d83f460198",
@@ -10293,11 +10293,11 @@
     "issuer_mapping": {
       "cik": "1661059",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "752432b44549a8ea6586929778b9d9463e486abd63e514995400d63fbcf8e30e": {
     "id": "752432b44549a8ea6586929778b9d9463e486abd63e514995400d63fbcf8e30e",
@@ -10327,11 +10327,11 @@
     "issuer_mapping": {
       "cik": "2028735",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "fdee3ae7841a04e8df5b54086e0295135f319ebfc6ba09fa4bc5f7ee65dadb48": {
     "id": "fdee3ae7841a04e8df5b54086e0295135f319ebfc6ba09fa4bc5f7ee65dadb48",
@@ -10397,11 +10397,11 @@
     "issuer_mapping": {
       "cik": "2067592",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "a41a43fd0b9a68a3b3b515564c717db3afb277dfd3e7b9fbec113b441944a793": {
     "id": "a41a43fd0b9a68a3b3b515564c717db3afb277dfd3e7b9fbec113b441944a793",
@@ -10559,11 +10559,11 @@
     "issuer_mapping": {
       "cik": "1896212",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "3483f714ed1c67737cad3d0331e1a978af8eb5e399454a43e985611292dbe9fd": {
     "id": "3483f714ed1c67737cad3d0331e1a978af8eb5e399454a43e985611292dbe9fd",
@@ -10713,11 +10713,11 @@
     "issuer_mapping": {
       "cik": "899051",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "206e2cb4d055e70622049567ac63ad4593533b9c54aaea7fa5a7ae55c5bbe8a5": {
     "id": "206e2cb4d055e70622049567ac63ad4593533b9c54aaea7fa5a7ae55c5bbe8a5",
@@ -10745,11 +10745,11 @@
     "issuer_mapping": {
       "cik": "886128",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "ed771fb2a5ff89307da00f2faf3d56cd763c22ca856c919fcea0f98bbe225f9e": {
     "id": "ed771fb2a5ff89307da00f2faf3d56cd763c22ca856c919fcea0f98bbe225f9e",
@@ -11323,11 +11323,11 @@
     "issuer_mapping": {
       "cik": "1137774",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "9cb28d3b8a1416bcf889152624bdd0b4947688386d8da2e57e419edf46c2684b": {
     "id": "9cb28d3b8a1416bcf889152624bdd0b4947688386d8da2e57e419edf46c2684b",
@@ -11353,11 +11353,11 @@
     "issuer_mapping": {
       "cik": "1845437",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "fb9246b2333949d47f98717611fcf4ab8839b5508e69822902b1084d734c7acb": {
     "id": "fb9246b2333949d47f98717611fcf4ab8839b5508e69822902b1084d734c7acb",
@@ -11381,11 +11381,11 @@
     "issuer_mapping": {
       "cik": "106640",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "ac015d0a9024916faa848c68ed2ea5d992ad38f28df270287d4837e8f845c5cd": {
     "id": "ac015d0a9024916faa848c68ed2ea5d992ad38f28df270287d4837e8f845c5cd",
@@ -11473,11 +11473,11 @@
     "issuer_mapping": {
       "cik": "1930313",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "7a836181f6b51dc64dfa20e9a602bfdf93bf2d765086bf9d4f8d3bfdf914f612": {
     "id": "7a836181f6b51dc64dfa20e9a602bfdf93bf2d765086bf9d4f8d3bfdf914f612",
@@ -11503,11 +11503,11 @@
     "issuer_mapping": {
       "cik": "1526113",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "3e3d2e9bd405d291fae88f23357601ab48657ff231858c1d199a8fe9e219498a": {
     "id": "3e3d2e9bd405d291fae88f23357601ab48657ff231858c1d199a8fe9e219498a",
@@ -11743,11 +11743,11 @@
     "issuer_mapping": {
       "cik": "1564708",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "3fcce7c6aed1ef7752db1098fdec52961d79960e16b1ccde96eef1fbe93e27a8": {
     "id": "3fcce7c6aed1ef7752db1098fdec52961d79960e16b1ccde96eef1fbe93e27a8",
@@ -11813,11 +11813,11 @@
     "issuer_mapping": {
       "cik": "1849635",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "ec71e91bb7a2b3dbff766efc054a14464084f35e4d96166db6560f43ab662df2": {
     "id": "ec71e91bb7a2b3dbff766efc054a14464084f35e4d96166db6560f43ab662df2",
@@ -11879,11 +11879,11 @@
     "issuer_mapping": {
       "cik": "2032528",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "412411de1441420f6696c7e4caf7bc3ae22b2573a78140183c7c122b29300dff": {
     "id": "412411de1441420f6696c7e4caf7bc3ae22b2573a78140183c7c122b29300dff",
@@ -12125,11 +12125,11 @@
     "issuer_mapping": {
       "cik": "787250",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   },
   "53c63e11026bc3d820015b5570eb98e3809a116659504be92a9d7ae5e0c26d02": {
     "id": "53c63e11026bc3d820015b5570eb98e3809a116659504be92a9d7ae5e0c26d02",
@@ -12190,5 +12190,513 @@
       "historical_trade_eligible": false
     },
     "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "33d9bb55f8008190a3eeabddf833f1b8cc314fd8a411baf84a354ee30019c19f": {
+    "id": "33d9bb55f8008190a3eeabddf833f1b8cc314fd8a411baf84a354ee30019c19f",
+    "accession": "0001331463-26-000246",
+    "title": "8-K - Federal Home Loan Bank of Boston (0001331463) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1331463/000133146326000246/0001331463-26-000246-index.htm",
+    "source_updated": "2026-12-17T14:45:49-05:00",
+    "first_seen": "2026-12-17T19:48:30.006449+00:00",
+    "item_codes": [
+      "2.03"
+    ],
+    "catalysts": [
+      "debt"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1331463",
+      "symbol": null,
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
+      "reason": "missing or multiple symbols",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
+  },
+  "ce634a0641bd18b0750f8afe0314c64bd505d92d8ba2786945110d29d517ea37": {
+    "id": "ce634a0641bd18b0750f8afe0314c64bd505d92d8ba2786945110d29d517ea37",
+    "accession": "0001654954-26-010632",
+    "title": "8-K - COMMUNITY BANCORP /VT (0000718413) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/718413/000165495426010632/0001654954-26-010632-index.htm",
+    "source_updated": "2026-12-17T14:35:59-05:00",
+    "first_seen": "2026-12-17T19:48:30.006718+00:00",
+    "item_codes": [
+      "8.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "other",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "718413",
+      "symbol": "CMTV",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
+  },
+  "469ff7676247b995026a443ba44b8d6134e0ec01c20dd0fd0cb5f4ca946f95ab": {
+    "id": "469ff7676247b995026a443ba44b8d6134e0ec01c20dd0fd0cb5f4ca946f95ab",
+    "accession": "0000812011-26-000186",
+    "title": "8-K - VAIL RESORTS INC (0000812011) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/812011/000081201126000186/0000812011-26-000186-index.htm",
+    "source_updated": "2026-12-17T14:33:56-05:00",
+    "first_seen": "2026-12-17T19:48:30.006756+00:00",
+    "item_codes": [
+      "5.07",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "812011",
+      "symbol": "MTN",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
+  },
+  "3c813f88933a6fa0e0a9e517ec4e98f0190d3a69d7d4c26eb23bb9235b56ea8f": {
+    "id": "3c813f88933a6fa0e0a9e517ec4e98f0190d3a69d7d4c26eb23bb9235b56ea8f",
+    "accession": "0000715072-26-000095",
+    "title": "8-K - RENASANT CORP (0000715072) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/715072/000071507226000095/0000715072-26-000095-index.htm",
+    "source_updated": "2026-12-17T14:12:01-05:00",
+    "first_seen": "2026-12-17T19:48:30.006783+00:00",
+    "item_codes": [
+      "5.02",
+      "9.01"
+    ],
+    "catalysts": [
+      "management_change",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "715072",
+      "symbol": "RNST",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
+  },
+  "3f6641490de8be8e377e2101ebd1ee1e9cbf9187bf26a1b84c3b09db625f4aff": {
+    "id": "3f6641490de8be8e377e2101ebd1ee1e9cbf9187bf26a1b84c3b09db625f4aff",
+    "accession": "0001493152-26-057194",
+    "title": "8-K - IB Acquisition Corp. (0001998781) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1998781/000149315226057194/0001493152-26-057194-index.htm",
+    "source_updated": "2026-12-17T13:58:39-05:00",
+    "first_seen": "2026-12-17T19:48:30.006811+00:00",
+    "item_codes": [
+      "5.07",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1998781",
+      "symbol": null,
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
+      "reason": "missing or multiple symbols",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
+  },
+  "2e6bfca630d5e6ce7da93abecb3d27d20aa11d42b4d47c6dec873d3bd1d883b2": {
+    "id": "2e6bfca630d5e6ce7da93abecb3d27d20aa11d42b4d47c6dec873d3bd1d883b2",
+    "accession": "0001140361-26-048511",
+    "title": "8-K - SUNation Energy, Inc. (0000022701) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/22701/000114036126048511/0001140361-26-048511-index.htm",
+    "source_updated": "2026-12-17T13:29:38-05:00",
+    "first_seen": "2026-12-17T19:48:30.006835+00:00",
+    "item_codes": [
+      "8.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "other",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "22701",
+      "symbol": "SUNE",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
+  },
+  "4c36f35c96643ee86cfa8cee100e772badbf467ea0fd082c3ed846990f58d6f9": {
+    "id": "4c36f35c96643ee86cfa8cee100e772badbf467ea0fd082c3ed846990f58d6f9",
+    "accession": "0001316944-26-000207",
+    "title": "8-K - Federal Home Loan Bank of San Francisco (0001316944) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1316944/000131694426000207/0001316944-26-000207-index.htm",
+    "source_updated": "2026-12-17T13:27:08-05:00",
+    "first_seen": "2026-12-17T19:48:30.006873+00:00",
+    "item_codes": [
+      "2.03"
+    ],
+    "catalysts": [
+      "debt"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1316944",
+      "symbol": null,
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
+      "reason": "missing or multiple symbols",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
+  },
+  "e8ff61758e1091fac6e4faefc6523b795615054d33a25440559db8fcee9d2c4b": {
+    "id": "e8ff61758e1091fac6e4faefc6523b795615054d33a25440559db8fcee9d2c4b",
+    "accession": "0001325814-26-000199",
+    "title": "8-K - Federal Home Loan Bank of Des Moines (0001325814) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1325814/000132581426000199/0001325814-26-000199-index.htm",
+    "source_updated": "2026-12-17T13:03:49-05:00",
+    "first_seen": "2026-12-17T19:48:30.006899+00:00",
+    "item_codes": [
+      "2.03",
+      "9.01"
+    ],
+    "catalysts": [
+      "debt",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1325814",
+      "symbol": null,
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
+      "reason": "missing or multiple symbols",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
+  },
+  "4a645bcddc8fdacd7f0f6f28145c6630877a457156a3347f9f78b3975aeb0332": {
+    "id": "4a645bcddc8fdacd7f0f6f28145c6630877a457156a3347f9f78b3975aeb0332",
+    "accession": "0001331451-26-000241",
+    "title": "8-K - Federal Home Loan Bank of Chicago (0001331451) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1331451/000133145126000241/0001331451-26-000241-index.htm",
+    "source_updated": "2026-12-17T12:18:02-05:00",
+    "first_seen": "2026-12-17T19:48:30.006924+00:00",
+    "item_codes": [
+      "2.03"
+    ],
+    "catalysts": [
+      "debt"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1331451",
+      "symbol": null,
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
+      "reason": "missing or multiple symbols",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
+  },
+  "99521c1f194156e1f9922ebe3f4ba40b9e814cfa9613f51b9047b471d71dfe94": {
+    "id": "99521c1f194156e1f9922ebe3f4ba40b9e814cfa9613f51b9047b471d71dfe94",
+    "accession": "0001829126-26-013544",
+    "title": "8-K - ADVENT TECHNOLOGIES HOLDINGS, INC. (0001744494) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1744494/000182912626013544/0001829126-26-013544-index.htm",
+    "source_updated": "2026-12-17T12:03:17-05:00",
+    "first_seen": "2026-12-17T19:48:30.006946+00:00",
+    "item_codes": [
+      "3.02",
+      "5.01"
+    ],
+    "catalysts": [
+      "equity_issuance",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1744494",
+      "symbol": null,
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
+      "reason": "missing or multiple symbols",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
+  },
+  "7fadb9b8db30e061e8be8f7c0e46429587918eb5f16fe1aab450454389c9ff32": {
+    "id": "7fadb9b8db30e061e8be8f7c0e46429587918eb5f16fe1aab450454389c9ff32",
+    "accession": "0001185185-26-006108",
+    "title": "8-K - OLB GROUP, INC. (0001314196) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1314196/000118518526006108/0001185185-26-006108-index.htm",
+    "source_updated": "2026-12-17T11:55:39-05:00",
+    "first_seen": "2026-12-17T19:48:30.006968+00:00",
+    "item_codes": [
+      "5.03",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1314196",
+      "symbol": "OLB",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
+  },
+  "77cda6306a848d83a54fea248f68609efee1be808014ddc718c466304b93294c": {
+    "id": "77cda6306a848d83a54fea248f68609efee1be808014ddc718c466304b93294c",
+    "accession": "0001213900-26-130370",
+    "title": "8-K - House of Doge Inc. (0001903595) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1903595/000121390026130370/0001213900-26-130370-index.htm",
+    "source_updated": "2026-12-17T11:33:09-05:00",
+    "first_seen": "2026-12-17T19:48:30.006991+00:00",
+    "item_codes": [
+      "1.02",
+      "2.04",
+      "3.01",
+      "8.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "agreement_termination",
+      "unclassified",
+      "unclassified",
+      "other",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1903595",
+      "symbol": "HODO",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
+  },
+  "ed78c02fde03a865c080ba8bb7361f088efaab823c7c1bea026b3393f9babf93": {
+    "id": "ed78c02fde03a865c080ba8bb7361f088efaab823c7c1bea026b3393f9babf93",
+    "accession": "0001326771-26-000203",
+    "title": "8-K - Federal Home Loan Bank of Cincinnati (0001326771) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326771/000132677126000203/0001326771-26-000203-index.htm",
+    "source_updated": "2026-12-17T11:17:19-05:00",
+    "first_seen": "2026-12-17T19:48:30.007021+00:00",
+    "item_codes": [
+      "2.03"
+    ],
+    "catalysts": [
+      "debt"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1326771",
+      "symbol": null,
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
+      "reason": "missing or multiple symbols",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
+  },
+  "1a3dcdfbf0dc6543e546d26c89d67a777fa32dd96da1830a24529f61647232e6": {
+    "id": "1a3dcdfbf0dc6543e546d26c89d67a777fa32dd96da1830a24529f61647232e6",
+    "accession": "0001683168-26-009606",
+    "title": "8-K - Transglobal Management Group, Inc. (0001434601) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1434601/000168316826009606/0001683168-26-009606-index.htm",
+    "source_updated": "2026-12-17T11:09:00-05:00",
+    "first_seen": "2026-12-17T19:48:30.007043+00:00",
+    "item_codes": [
+      "1.01",
+      "3.02",
+      "9.01"
+    ],
+    "catalysts": [
+      "material_agreement",
+      "equity_issuance",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1434601",
+      "symbol": "TMGI",
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
+  },
+  "47f9bed7bda681b7c6feb0c216409c6cf14bfe086f8763137d5f273ec7b12834": {
+    "id": "47f9bed7bda681b7c6feb0c216409c6cf14bfe086f8763137d5f273ec7b12834",
+    "accession": "0001325878-26-000257",
+    "title": "8-K - Federal Home Loan Bank of Topeka (0001325878) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1325878/000132587826000257/0001325878-26-000257-index.htm",
+    "source_updated": "2026-12-17T10:49:53-05:00",
+    "first_seen": "2026-12-17T19:48:30.007066+00:00",
+    "item_codes": [
+      "2.03"
+    ],
+    "catalysts": [
+      "debt"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1325878",
+      "symbol": null,
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
+      "reason": "missing or multiple symbols",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
+  },
+  "151c5f2442365aaf634bb2a68a139168c9dcce80bc44e665a86926c115243021": {
+    "id": "151c5f2442365aaf634bb2a68a139168c9dcce80bc44e665a86926c115243021",
+    "accession": "0001193125-26-500530",
+    "title": "8-K - ExchangeRight Income Fund (0001771514) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1771514/000119312526500530/0001193125-26-500530-index.htm",
+    "source_updated": "2026-12-17T10:30:15-05:00",
+    "first_seen": "2026-12-17T19:48:30.007087+00:00",
+    "item_codes": [
+      "5.02",
+      "9.01"
+    ],
+    "catalysts": [
+      "management_change",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1771514",
+      "symbol": null,
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
+      "reason": "missing or multiple symbols",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
+  },
+  "dc79e8ff91cf251059f170d792484854974535149e95c10e73f12bdcb5339fd1": {
+    "id": "dc79e8ff91cf251059f170d792484854974535149e95c10e73f12bdcb5339fd1",
+    "accession": "0001314152-26-000253",
+    "title": "8-K - JLL Income Property Trust, Inc. (0001314152) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1314152/000131415226000253/0001314152-26-000253-index.htm",
+    "source_updated": "2026-12-17T10:19:30-05:00",
+    "first_seen": "2026-12-17T19:48:30.007113+00:00",
+    "item_codes": [
+      "7.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1314152",
+      "symbol": null,
+      "mapping_observed_at": "2026-12-17T19:48:30.271476+00:00",
+      "reason": "missing or multiple symbols",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T19:48:30.285727+00:00"
   }
 }
