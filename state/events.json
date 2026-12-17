@@ -239,11 +239,11 @@
     "issuer_mapping": {
       "cik": "43920",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "09cf42c06037978aca5549c6bcb30e96c132af70305b076a1e7cec993d0924e9": {
     "id": "09cf42c06037978aca5549c6bcb30e96c132af70305b076a1e7cec993d0924e9",
@@ -543,11 +543,11 @@
     "issuer_mapping": {
       "cik": "1978528",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "33d4c05796885fff6f6e6365cbb4264da89e456d64f867ef03f1f0634bd079a5": {
     "id": "33d4c05796885fff6f6e6365cbb4264da89e456d64f867ef03f1f0634bd079a5",
@@ -571,11 +571,11 @@
     "issuer_mapping": {
       "cik": "2085428",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "cff2570fd552847c73680b20307dfc01e5009789f2f00f70963f000f0a9b9934": {
     "id": "cff2570fd552847c73680b20307dfc01e5009789f2f00f70963f000f0a9b9934",
@@ -719,11 +719,11 @@
     "issuer_mapping": {
       "cik": "899051",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "51af12adf0b2c950a0f43d7ef609b71d7bfd4983783db3392893cf555fa50611": {
     "id": "51af12adf0b2c950a0f43d7ef609b71d7bfd4983783db3392893cf555fa50611",
@@ -747,11 +747,11 @@
     "issuer_mapping": {
       "cik": "1998043",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "980f70ff6c0d4f2b92aec21305080252a7a1fc04b1cea1882386ac3d3640e1c1": {
     "id": "980f70ff6c0d4f2b92aec21305080252a7a1fc04b1cea1882386ac3d3640e1c1",
@@ -835,11 +835,11 @@
     "issuer_mapping": {
       "cik": "1965934",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "db3b488ce2d46cf706efd01a37efeaee2e89a5709dd5891cf7ce8b22d279dde0": {
     "id": "db3b488ce2d46cf706efd01a37efeaee2e89a5709dd5891cf7ce8b22d279dde0",
@@ -969,11 +969,11 @@
     "issuer_mapping": {
       "cik": "46619",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "90b8b6b5d3405d60f1f4ce236fc021d328353b54630f6d7bed28244d460f7777": {
     "id": "90b8b6b5d3405d60f1f4ce236fc021d328353b54630f6d7bed28244d460f7777",
@@ -999,11 +999,11 @@
     "issuer_mapping": {
       "cik": "2161829",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "028263c18b4cf75d0941206bb331c63df57b66c3db55cbb188188151c9dc06b3": {
     "id": "028263c18b4cf75d0941206bb331c63df57b66c3db55cbb188188151c9dc06b3",
@@ -1153,11 +1153,11 @@
     "issuer_mapping": {
       "cik": "2168148",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "ead51cc6b1444ef67c27c3d3e9fb7f9a21a61f76214a4a069c1ee4e145b4652c": {
     "id": "ead51cc6b1444ef67c27c3d3e9fb7f9a21a61f76214a4a069c1ee4e145b4652c",
@@ -1491,11 +1491,11 @@
     "issuer_mapping": {
       "cik": "1829247",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "186b4c53a05740ad5192bd5eb82d351687b9f3338ca9511f56dcec3fc97038aa": {
     "id": "186b4c53a05740ad5192bd5eb82d351687b9f3338ca9511f56dcec3fc97038aa",
@@ -1553,11 +1553,11 @@
     "issuer_mapping": {
       "cik": "1805526",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "9ef976db1baa84809f11a1bf96f3825807b44bedf9fba7acfb6564f6e8eab309": {
     "id": "9ef976db1baa84809f11a1bf96f3825807b44bedf9fba7acfb6564f6e8eab309",
@@ -1581,11 +1581,11 @@
     "issuer_mapping": {
       "cik": "1864531",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "31faaf691914c5fee0bd56efe39ffa55e55ea6405bde686af41f28673f1a5e8b": {
     "id": "31faaf691914c5fee0bd56efe39ffa55e55ea6405bde686af41f28673f1a5e8b",
@@ -1671,11 +1671,11 @@
     "issuer_mapping": {
       "cik": "846617",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "4bd557d0b03e8a9e696f60c135f4c2ecefab0292b1f2afaed109815bc841751b": {
     "id": "4bd557d0b03e8a9e696f60c135f4c2ecefab0292b1f2afaed109815bc841751b",
@@ -1701,11 +1701,11 @@
     "issuer_mapping": {
       "cik": "700564",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "3de2086d84cf50b23ce654935d06fa5301871ffec924877c657969ab28d695f9": {
     "id": "3de2086d84cf50b23ce654935d06fa5301871ffec924877c657969ab28d695f9",
@@ -1731,11 +1731,11 @@
     "issuer_mapping": {
       "cik": "1864531",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "f231549d4bd1f0fea90218dc41eb77aa146c79957135a36567740c46625f553e": {
     "id": "f231549d4bd1f0fea90218dc41eb77aa146c79957135a36567740c46625f553e",
@@ -2275,11 +2275,11 @@
     "issuer_mapping": {
       "cik": "1482541",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "9708c5341024cf668190dad153eb2c3abb83a52d30f8b7c37713c3545ba0df90": {
     "id": "9708c5341024cf668190dad153eb2c3abb83a52d30f8b7c37713c3545ba0df90",
@@ -2449,11 +2449,11 @@
     "issuer_mapping": {
       "cik": "2081628",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "62df59986ea7b759603836ca7690044ef6931b78f8d5f0fd5349b77caf034e36": {
     "id": "62df59986ea7b759603836ca7690044ef6931b78f8d5f0fd5349b77caf034e36",
@@ -2543,11 +2543,11 @@
     "issuer_mapping": {
       "cik": "1971387",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "eed2b97f68a3c27d84e4117f8ee9e773950f13d8ef5ca80dcab47118877ffede": {
     "id": "eed2b97f68a3c27d84e4117f8ee9e773950f13d8ef5ca80dcab47118877ffede",
@@ -2637,11 +2637,11 @@
     "issuer_mapping": {
       "cik": "1841408",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "8f6be61e768108dada8ca5b5998dfe52e4d2e03868e3958374731ab6dc1eb078": {
     "id": "8f6be61e768108dada8ca5b5998dfe52e4d2e03868e3958374731ab6dc1eb078",
@@ -2667,11 +2667,11 @@
     "issuer_mapping": {
       "cik": "49196",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "dcd2905e36446ba1e00ece3f7959a9a864c2325b7a635e97ecfdb4e646a1f36a": {
     "id": "dcd2905e36446ba1e00ece3f7959a9a864c2325b7a635e97ecfdb4e646a1f36a",
@@ -2725,11 +2725,11 @@
     "issuer_mapping": {
       "cik": "1032208",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "04c003535670aeec96db2f93912c517e63d7abcebc425b7bbd4a12ed164dbd04": {
     "id": "04c003535670aeec96db2f93912c517e63d7abcebc425b7bbd4a12ed164dbd04",
@@ -2753,11 +2753,11 @@
     "issuer_mapping": {
       "cik": "1482541",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "267c6d9c69674ef8795430eab18519b689a8a51b93acc3b9a4051bcf4453f358": {
     "id": "267c6d9c69674ef8795430eab18519b689a8a51b93acc3b9a4051bcf4453f358",
@@ -2783,11 +2783,11 @@
     "issuer_mapping": {
       "cik": "2157508",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "d9a2b8c6656dada998e15d119997049b8f34129f9eb7df79724f910230e616a1": {
     "id": "d9a2b8c6656dada998e15d119997049b8f34129f9eb7df79724f910230e616a1",
@@ -2843,11 +2843,11 @@
     "issuer_mapping": {
       "cik": "2013807",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "3bebf3663e1abc0a46e729e2b880ab203b35bf0cf7676630ef3a4c7c3f9bd97f": {
     "id": "3bebf3663e1abc0a46e729e2b880ab203b35bf0cf7676630ef3a4c7c3f9bd97f",
@@ -2905,11 +2905,11 @@
     "issuer_mapping": {
       "cik": "19617",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "a1cbc14b8294766c80535607fabbed9dd669466d982641c52b7e5d5c349ef3dc": {
     "id": "a1cbc14b8294766c80535607fabbed9dd669466d982641c52b7e5d5c349ef3dc",
@@ -3039,11 +3039,11 @@
     "issuer_mapping": {
       "cik": "2134688",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "8b765264a9c7ddd09f5599a2dd32b1e31bed7016766f1727b6bf75bb99c4f77a": {
     "id": "8b765264a9c7ddd09f5599a2dd32b1e31bed7016766f1727b6bf75bb99c4f77a",
@@ -3169,11 +3169,11 @@
     "issuer_mapping": {
       "cik": "1816389",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "b0086dd13540b4084414b03523f198ae5a588f013eef1db158f3f0c309a8c4d7": {
     "id": "b0086dd13540b4084414b03523f198ae5a588f013eef1db158f3f0c309a8c4d7",
@@ -3197,11 +3197,11 @@
     "issuer_mapping": {
       "cik": "1989817",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "13a2ef37670e3a41abdd9ba201614495761a59f84976c66d8d3c3c2bd632a1b9": {
     "id": "13a2ef37670e3a41abdd9ba201614495761a59f84976c66d8d3c3c2bd632a1b9",
@@ -3225,11 +3225,11 @@
     "issuer_mapping": {
       "cik": "1902649",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "11c31c0403db82beb0b2589b6ee116b2c6fdef83353674d23279ce76bf6cb1e4": {
     "id": "11c31c0403db82beb0b2589b6ee116b2c6fdef83353674d23279ce76bf6cb1e4",
@@ -3255,11 +3255,11 @@
     "issuer_mapping": {
       "cik": "1838126",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "752dd4ce17b22e51e1a846b3bb47cdbe73221d52d7a06e40fb09ed46dd063ed0": {
     "id": "752dd4ce17b22e51e1a846b3bb47cdbe73221d52d7a06e40fb09ed46dd063ed0",
@@ -3503,11 +3503,11 @@
     "issuer_mapping": {
       "cik": "1474098",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "d97bc84d4adcd6afb4b39be93811061ea4a83156126ca552e154ef92d30ee734": {
     "id": "d97bc84d4adcd6afb4b39be93811061ea4a83156126ca552e154ef92d30ee734",
@@ -3649,11 +3649,11 @@
     "issuer_mapping": {
       "cik": "1050446",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "fb3ed95b33ba9ce2a061a23f22d8ce2c78b8708a0c56a0949c79cc31563e733b": {
     "id": "fb3ed95b33ba9ce2a061a23f22d8ce2c78b8708a0c56a0949c79cc31563e733b",
@@ -3835,11 +3835,11 @@
     "issuer_mapping": {
       "cik": "2032966",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "de583a224942fb0d76c7dfa6fea969281162d6715b978cf6d91974e1bd1f323c": {
     "id": "de583a224942fb0d76c7dfa6fea969281162d6715b978cf6d91974e1bd1f323c",
@@ -3865,11 +3865,11 @@
     "issuer_mapping": {
       "cik": "1304280",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "525cad78608094eef2979aeb2271683ad4e2149e185c5dbbcd94954bec507e8f": {
     "id": "525cad78608094eef2979aeb2271683ad4e2149e185c5dbbcd94954bec507e8f",
@@ -4521,11 +4521,11 @@
     "issuer_mapping": {
       "cik": "1816554",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "5cb513e1d49c5ffa3f427913cb7774a7903cdf8b70583a411bc165afc634c999": {
     "id": "5cb513e1d49c5ffa3f427913cb7774a7903cdf8b70583a411bc165afc634c999",
@@ -4553,11 +4553,11 @@
     "issuer_mapping": {
       "cik": "2057030",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "42541b2d53f784778625eaac415d9429ab4c69562351c141a544d168d81962ef": {
     "id": "42541b2d53f784778625eaac415d9429ab4c69562351c141a544d168d81962ef",
@@ -4583,11 +4583,11 @@
     "issuer_mapping": {
       "cik": "2085659",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "97ff6ad46d292b7201155fdd4fdd3d7340cf2547517a0e37287068a30e526ab4": {
     "id": "97ff6ad46d292b7201155fdd4fdd3d7340cf2547517a0e37287068a30e526ab4",
@@ -4649,11 +4649,11 @@
     "issuer_mapping": {
       "cik": "1564708",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "f855e0253be0176220e9c232216ecc90782ad018c6acfee12b271563f2846a9d": {
     "id": "f855e0253be0176220e9c232216ecc90782ad018c6acfee12b271563f2846a9d",
@@ -4835,11 +4835,11 @@
     "issuer_mapping": {
       "cik": "1648087",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "ba52fa3b84ac1f649ca9b1a1efeb67c4f760086b66f33d356a36795935b9074f": {
     "id": "ba52fa3b84ac1f649ca9b1a1efeb67c4f760086b66f33d356a36795935b9074f",
@@ -4959,11 +4959,11 @@
     "issuer_mapping": {
       "cik": "1859807",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "1b06919f60ae25f1e9ede0b0a3569e408c69b1a74254be9f5e647d51d79f75da": {
     "id": "1b06919f60ae25f1e9ede0b0a3569e408c69b1a74254be9f5e647d51d79f75da",
@@ -5351,11 +5351,11 @@
     "issuer_mapping": {
       "cik": "1898795",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "4afda93b4d6e96bfb167f19bf76ff917551b8c219f01e0fe27abf403f36070c5": {
     "id": "4afda93b4d6e96bfb167f19bf76ff917551b8c219f01e0fe27abf403f36070c5",
@@ -5409,11 +5409,11 @@
     "issuer_mapping": {
       "cik": "1066247",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "91bae618a0028f9d7c6a71ce175845fc0fcf763483206318e64f5f19356d16f0": {
     "id": "91bae618a0028f9d7c6a71ce175845fc0fcf763483206318e64f5f19356d16f0",
@@ -5437,11 +5437,11 @@
     "issuer_mapping": {
       "cik": "1851322",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "f1285b25f8b55a60fb1e92dd25ce3a9413287c27fa2c32750c2c65b72077284b": {
     "id": "f1285b25f8b55a60fb1e92dd25ce3a9413287c27fa2c32750c2c65b72077284b",
@@ -5467,11 +5467,11 @@
     "issuer_mapping": {
       "cik": "920760",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "9529b8813496d7f0440fadae0c52c4794dd2d9e76d191dfecbfada144196c4d5": {
     "id": "9529b8813496d7f0440fadae0c52c4794dd2d9e76d191dfecbfada144196c4d5",
@@ -5499,11 +5499,11 @@
     "issuer_mapping": {
       "cik": "719413",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "f589404b1b3b588037f666e3ee18d2d3b7d5acfc53e08d582adfba025cdef0ee": {
     "id": "f589404b1b3b588037f666e3ee18d2d3b7d5acfc53e08d582adfba025cdef0ee",
@@ -5531,11 +5531,11 @@
     "issuer_mapping": {
       "cik": "92230",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "a828531bba9f053f182ab502b9b8149b0e85aebbc2481704d3b2f8688540af21": {
     "id": "a828531bba9f053f182ab502b9b8149b0e85aebbc2481704d3b2f8688540af21",
@@ -5567,11 +5567,11 @@
     "issuer_mapping": {
       "cik": "1846235",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "27cb4d1ba18c5a2cfae30b3726be985f45a9e74fe5e472c88810340037b8442d": {
     "id": "27cb4d1ba18c5a2cfae30b3726be985f45a9e74fe5e472c88810340037b8442d",
@@ -5659,11 +5659,11 @@
     "issuer_mapping": {
       "cik": "700564",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "8c89e141da33f64a89aecaeab98552a11cfca7d58ef5e8b61e8070f110469730": {
     "id": "8c89e141da33f64a89aecaeab98552a11cfca7d58ef5e8b61e8070f110469730",
@@ -6119,11 +6119,11 @@
     "issuer_mapping": {
       "cik": "2074973",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "65c84be10c7637567b9d694bf6e9249deb16e2d90de23e2c5dd0495a75b33e8f": {
     "id": "65c84be10c7637567b9d694bf6e9249deb16e2d90de23e2c5dd0495a75b33e8f",
@@ -6247,11 +6247,11 @@
     "issuer_mapping": {
       "cik": "1925531",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "6c64b01258865d7fa9d62f936aafccf2f1294b146a86704e2ee0b9260542140b": {
     "id": "6c64b01258865d7fa9d62f936aafccf2f1294b146a86704e2ee0b9260542140b",
@@ -6361,11 +6361,11 @@
     "issuer_mapping": {
       "cik": "1831096",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "be992dd0226678a190556de87c436d85bf346f903a64ca7e3b00b6f0136a56f0": {
     "id": "be992dd0226678a190556de87c436d85bf346f903a64ca7e3b00b6f0136a56f0",
@@ -6567,11 +6567,11 @@
     "issuer_mapping": {
       "cik": "1754301",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "fffbd81ac32052acf53baffb7ca56611de6573e785a019b94cb9b495e7a6d6b9": {
     "id": "fffbd81ac32052acf53baffb7ca56611de6573e785a019b94cb9b495e7a6d6b9",
@@ -6597,11 +6597,11 @@
     "issuer_mapping": {
       "cik": "1830081",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "15b2cebe83446bf7b964b8f8d7e061c78994ce1540139a1c647a89a35913a155": {
     "id": "15b2cebe83446bf7b964b8f8d7e061c78994ce1540139a1c647a89a35913a155",
@@ -6659,11 +6659,11 @@
     "issuer_mapping": {
       "cik": "1124804",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "72d6109b13f5dacabe092c087d2986e083fd677ce4bd887ae9da935ea3fda1d6": {
     "id": "72d6109b13f5dacabe092c087d2986e083fd677ce4bd887ae9da935ea3fda1d6",
@@ -7001,11 +7001,11 @@
     "issuer_mapping": {
       "cik": "1393311",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "166fda66167ed76ec3cff18d3f7cd8529ba443e71b28f724e696a769c1087ede": {
     "id": "166fda66167ed76ec3cff18d3f7cd8529ba443e71b28f724e696a769c1087ede",
@@ -7095,11 +7095,11 @@
     "issuer_mapping": {
       "cik": "1468929",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "144f8e632826bcef39ccf6e0705b8d6b09d585e0cab2f04f43f0c5a21fe9b5e1": {
     "id": "144f8e632826bcef39ccf6e0705b8d6b09d585e0cab2f04f43f0c5a21fe9b5e1",
@@ -7125,11 +7125,11 @@
     "issuer_mapping": {
       "cik": "948320",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "653c90c2482edead8b222e419afbf02030bbeaa86e65169d16b42a12a96bfe7d": {
     "id": "653c90c2482edead8b222e419afbf02030bbeaa86e65169d16b42a12a96bfe7d",
@@ -7155,11 +7155,11 @@
     "issuer_mapping": {
       "cik": "63754",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "bd3e9253460ae2ba8a4c3c79b0c058ef7e3420545e75b4c7cea31c579ca48240": {
     "id": "bd3e9253460ae2ba8a4c3c79b0c058ef7e3420545e75b4c7cea31c579ca48240",
@@ -7453,11 +7453,11 @@
     "issuer_mapping": {
       "cik": "1969475",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "984dd0e403c442a55e189020f9e791140275fc0af3b08e2fb40b5cdeba7b1b6b": {
     "id": "984dd0e403c442a55e189020f9e791140275fc0af3b08e2fb40b5cdeba7b1b6b",
@@ -7513,11 +7513,11 @@
     "issuer_mapping": {
       "cik": "1771514",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "c3f21e61a48d716f01a9a4e41c1499db8a3fbf56da0fb7ad3fe295bd639eb4ae": {
     "id": "c3f21e61a48d716f01a9a4e41c1499db8a3fbf56da0fb7ad3fe295bd639eb4ae",
@@ -7617,11 +7617,11 @@
     "issuer_mapping": {
       "cik": "107140",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "536fa6018cc3edb2d37695a4358b0856fccacd85e9528da4b801bc2ad17e6cc3": {
     "id": "536fa6018cc3edb2d37695a4358b0856fccacd85e9528da4b801bc2ad17e6cc3",
@@ -7673,11 +7673,11 @@
     "issuer_mapping": {
       "cik": "1976927",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "9bce692d9f871cf9cebacf90aa56297da3930f86c324ae035f04ea5fbe4e5bf5": {
     "id": "9bce692d9f871cf9cebacf90aa56297da3930f86c324ae035f04ea5fbe4e5bf5",
@@ -7705,11 +7705,11 @@
     "issuer_mapping": {
       "cik": "1792509",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "b877eb3972eba4defc4afbe8a7f7518bc85357164a8457dee683570b7195cc50": {
     "id": "b877eb3972eba4defc4afbe8a7f7518bc85357164a8457dee683570b7195cc50",
@@ -7765,11 +7765,11 @@
     "issuer_mapping": {
       "cik": "1329842",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "55427e40dc000f1b8d6bed23fcbad957ddaab7359d4c00583ee8afb7a034ece4": {
     "id": "55427e40dc000f1b8d6bed23fcbad957ddaab7359d4c00583ee8afb7a034ece4",
@@ -7795,11 +7795,11 @@
     "issuer_mapping": {
       "cik": "1289237",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "4739a23a172adc59617db6e6ffa974935767fcda82b72cc0c8950680d44c868e": {
     "id": "4739a23a172adc59617db6e6ffa974935767fcda82b72cc0c8950680d44c868e",
@@ -7825,11 +7825,11 @@
     "issuer_mapping": {
       "cik": "1985375",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "239bb2f9a1d96beef9e42050164afd0c42e05f852507fe34be72884337e2a822": {
     "id": "239bb2f9a1d96beef9e42050164afd0c42e05f852507fe34be72884337e2a822",
@@ -7853,11 +7853,11 @@
     "issuer_mapping": {
       "cik": "1329842",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "9b624ce32e774bf712d1c705b1ed9b52294866780b4d0b7e40d75b9d270d77e5": {
     "id": "9b624ce32e774bf712d1c705b1ed9b52294866780b4d0b7e40d75b9d270d77e5",
@@ -7883,11 +7883,11 @@
     "issuer_mapping": {
       "cik": "1985375",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "913ff65c44c80e779f3b264555e717e6da05669392be86bddc4745031480483d": {
     "id": "913ff65c44c80e779f3b264555e717e6da05669392be86bddc4745031480483d",
@@ -7943,11 +7943,11 @@
     "issuer_mapping": {
       "cik": "1779523",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "d7fd28b1b6b0de4331429f81d9f38c13808a58e871e35700824ed63a75354626": {
     "id": "d7fd28b1b6b0de4331429f81d9f38c13808a58e871e35700824ed63a75354626",
@@ -8093,11 +8093,11 @@
     "issuer_mapping": {
       "cik": "2107762",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "68caa9b01aabe64f5d49e086775603c68cc5b25746804bf911215a9098b117b6": {
     "id": "68caa9b01aabe64f5d49e086775603c68cc5b25746804bf911215a9098b117b6",
@@ -8293,11 +8293,11 @@
     "issuer_mapping": {
       "cik": "2026767",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "0b471e837d7b3ea2ba609bca4c6b2781e2d7f4b420e9208c257f7b3334923b60": {
     "id": "0b471e837d7b3ea2ba609bca4c6b2781e2d7f4b420e9208c257f7b3334923b60",
@@ -8351,11 +8351,11 @@
     "issuer_mapping": {
       "cik": "2024203",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "826d29d220e48279b669df0977ea5d4c582dab2818d4310748dc6769a434ffb6": {
     "id": "826d29d220e48279b669df0977ea5d4c582dab2818d4310748dc6769a434ffb6",
@@ -8443,11 +8443,11 @@
     "issuer_mapping": {
       "cik": "320335",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "7ddce50f56872a7c7af6e2f42706c330e03f64d9d33d82b686711f689e8a24ac": {
     "id": "7ddce50f56872a7c7af6e2f42706c330e03f64d9d33d82b686711f689e8a24ac",
@@ -8475,11 +8475,11 @@
     "issuer_mapping": {
       "cik": "2043630",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "6a086df952290f5fbd19a8bba54a73f8d993860a8c9b7090735cd764563a4021": {
     "id": "6a086df952290f5fbd19a8bba54a73f8d993860a8c9b7090735cd764563a4021",
@@ -8573,11 +8573,11 @@
     "issuer_mapping": {
       "cik": "1685040",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "bd35fd6a809022ee38531d96c1da879e957e38f215891c09bf8b2cfe21f3eeb3": {
     "id": "bd35fd6a809022ee38531d96c1da879e957e38f215891c09bf8b2cfe21f3eeb3",
@@ -8665,11 +8665,11 @@
     "issuer_mapping": {
       "cik": "1400810",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "a094499830e7cf7ad9a8f00b7867207c99fae7b1aeab5a2e461e52e4b905edc1": {
     "id": "a094499830e7cf7ad9a8f00b7867207c99fae7b1aeab5a2e461e52e4b905edc1",
@@ -8693,11 +8693,11 @@
     "issuer_mapping": {
       "cik": "1316944",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "7b1ea76ad5f2e6974a6b1575614ab5197dc49158b9d6835d6e97fe44105e10db": {
     "id": "7b1ea76ad5f2e6974a6b1575614ab5197dc49158b9d6835d6e97fe44105e10db",
@@ -8753,11 +8753,11 @@
     "issuer_mapping": {
       "cik": "752642",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "26fac07dcf7493a09d351a98bb7331c2da86d0523557bf1dafae1a8c61f26ad8": {
     "id": "26fac07dcf7493a09d351a98bb7331c2da86d0523557bf1dafae1a8c61f26ad8",
@@ -8781,11 +8781,11 @@
     "issuer_mapping": {
       "cik": "2119505",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "a39c28bbc1362bd51b0979d276f92be227fceba5ba1944e494dd24740a8e9495": {
     "id": "a39c28bbc1362bd51b0979d276f92be227fceba5ba1944e494dd24740a8e9495",
@@ -8993,11 +8993,11 @@
     "issuer_mapping": {
       "cik": "2033770",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "fe6e449fd00f205e6a3af4d934df15dc03efb26ad6e5fae8303228feeeb84c31": {
     "id": "fe6e449fd00f205e6a3af4d934df15dc03efb26ad6e5fae8303228feeeb84c31",
@@ -9053,11 +9053,11 @@
     "issuer_mapping": {
       "cik": "1905956",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "55e4957b5760a815b01bff91b4196abc4829c86877c5446478c6123781ee602f": {
     "id": "55e4957b5760a815b01bff91b4196abc4829c86877c5446478c6123781ee602f",
@@ -9115,11 +9115,11 @@
     "issuer_mapping": {
       "cik": "2150214",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   },
   "f9544837755de8cc170b4037a37bcd9dadc3a5cbeffff01c15a0b2f01d557361": {
     "id": "f9544837755de8cc170b4037a37bcd9dadc3a5cbeffff01c15a0b2f01d557361",
@@ -9205,10 +9205,2990 @@
     "issuer_mapping": {
       "cik": "1124804",
       "symbol": null,
-      "mapping_observed_at": "2026-12-17T08:22:48.355512+00:00",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
       "reason": "missing or multiple symbols",
       "historical_trade_eligible": false
     },
-    "mapping_decision_at": "2026-12-17T08:22:48.369449+00:00"
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "9032c4f8571cf416c92cdbed9ef18b9c8b4bbe8b9e80c0388aeacf7cb77a1914": {
+    "id": "9032c4f8571cf416c92cdbed9ef18b9c8b4bbe8b9e80c0388aeacf7cb77a1914",
+    "accession": "0001331451-26-000239",
+    "title": "8-K - Federal Home Loan Bank of Chicago (0001331451) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1331451/000133145126000239/0001331451-26-000239-index.htm",
+    "source_updated": "2026-12-17T10:13:12-05:00",
+    "first_seen": "2026-12-17T15:16:13.839244+00:00",
+    "item_codes": [
+      "5.02",
+      "8.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "management_change",
+      "other",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1331451",
+      "symbol": null,
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "missing or multiple symbols",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "d08c6eda610ad3df1996f3eb6f39a9204b4b25d8c2476f60bccfa705c32dade0": {
+    "id": "d08c6eda610ad3df1996f3eb6f39a9204b4b25d8c2476f60bccfa705c32dade0",
+    "accession": "0001330399-26-000185",
+    "title": "8-K - Federal Home Loan Bank of Pittsburgh (0001330399) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1330399/000133039926000185/0001330399-26-000185-index.htm",
+    "source_updated": "2026-12-17T10:13:06-05:00",
+    "first_seen": "2026-12-17T15:16:13.839515+00:00",
+    "item_codes": [
+      "2.03",
+      "9.01"
+    ],
+    "catalysts": [
+      "debt",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1330399",
+      "symbol": null,
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "missing or multiple symbols",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "71a925866ca5c90157a7ce76f1015e2f12e19cb1e968c81aec9dede8e5d36365": {
+    "id": "71a925866ca5c90157a7ce76f1015e2f12e19cb1e968c81aec9dede8e5d36365",
+    "accession": "0001331757-26-000225",
+    "title": "8-K - Federal Home Loan Bank of Dallas (0001331757) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1331757/000133175726000225/0001331757-26-000225-index.htm",
+    "source_updated": "2026-12-17T09:57:58-05:00",
+    "first_seen": "2026-12-17T15:16:13.839551+00:00",
+    "item_codes": [
+      "2.03"
+    ],
+    "catalysts": [
+      "debt"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1331757",
+      "symbol": null,
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "missing or multiple symbols",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "b8a2105b84698a65f364a1c4dfdc5ce6c4f692b27f0b95a380e9f1c46b1af406": {
+    "id": "b8a2105b84698a65f364a1c4dfdc5ce6c4f692b27f0b95a380e9f1c46b1af406",
+    "accession": "0001104659-26-138146",
+    "title": "8-K - STEEL DYNAMICS INC (0001022671) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1022671/000110465926138146/0001104659-26-138146-index.htm",
+    "source_updated": "2026-12-17T09:43:26-05:00",
+    "first_seen": "2026-12-17T15:16:13.839581+00:00",
+    "item_codes": [
+      "7.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1022671",
+      "symbol": "STLD",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "0ba44e540c3e0a4a04a40c9281d29d727d1b78b20bbc78cd4109b26d702e2f1b": {
+    "id": "0ba44e540c3e0a4a04a40c9281d29d727d1b78b20bbc78cd4109b26d702e2f1b",
+    "accession": "0001493152-26-057156",
+    "title": "8-K - MICROVISION, INC. (0000065770) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/65770/000149315226057156/0001493152-26-057156-index.htm",
+    "source_updated": "2026-12-17T09:29:40-05:00",
+    "first_seen": "2026-12-17T15:16:13.839606+00:00",
+    "item_codes": [
+      "7.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "65770",
+      "symbol": "MVIS",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "99d4438cf9aaf8ecd0d826e24e298cfa9c8c42fbdb94ca2d11765347388c149b": {
+    "id": "99d4438cf9aaf8ecd0d826e24e298cfa9c8c42fbdb94ca2d11765347388c149b",
+    "accession": "0001493152-26-057155",
+    "title": "8-K - Xtant Medical Holdings, Inc. (0001453593) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1453593/000149315226057155/0001493152-26-057155-index.htm",
+    "source_updated": "2026-12-17T09:29:39-05:00",
+    "first_seen": "2026-12-17T15:16:13.839629+00:00",
+    "item_codes": [
+      "8.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "other",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1453593",
+      "symbol": "XTNT",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "56ffe7ab41c6116bc92b8aec10b79cf37df9f0f62031826480371983a4c259c7": {
+    "id": "56ffe7ab41c6116bc92b8aec10b79cf37df9f0f62031826480371983a4c259c7",
+    "accession": "0001493152-26-057154",
+    "title": "8-K - FG Communities Holdings Inc. (0001591890) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1591890/000149315226057154/0001493152-26-057154-index.htm",
+    "source_updated": "2026-12-17T09:28:44-05:00",
+    "first_seen": "2026-12-17T15:16:13.839654+00:00",
+    "item_codes": [
+      "1.01",
+      "7.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "material_agreement",
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1591890",
+      "symbol": null,
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "missing or multiple symbols",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "95ab2cce1bdf3b3926765ff1dae00cbcc8738dd05edc9fa676a620ffa326953b": {
+    "id": "95ab2cce1bdf3b3926765ff1dae00cbcc8738dd05edc9fa676a620ffa326953b",
+    "accession": "0001096906-26-002024",
+    "title": "8-K - Glidelogic Corp. (0001848672) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1848672/000109690626002024/0001096906-26-002024-index.htm",
+    "source_updated": "2026-12-17T09:28:13-05:00",
+    "first_seen": "2026-12-17T15:16:13.839678+00:00",
+    "item_codes": [
+      "5.03",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1848672",
+      "symbol": "GDLG",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "c63d3c54b8a68cd41f1bb623e178717ab6356630178d28a123c7dfb4a87ab990": {
+    "id": "c63d3c54b8a68cd41f1bb623e178717ab6356630178d28a123c7dfb4a87ab990",
+    "accession": "0001213900-26-130310",
+    "title": "8-K/A - BioRestorative Therapies, Inc. (0001505497) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1505497/000121390026130310/0001213900-26-130310-index.htm",
+    "source_updated": "2026-12-17T09:25:13-05:00",
+    "first_seen": "2026-12-17T15:16:13.839701+00:00",
+    "item_codes": [
+      "4.02",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1505497",
+      "symbol": "BRTX",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "97ddb98d1063492d51aed28f9ae1192bb7a794b307a6ebcbb668cf6fb916b1d0": {
+    "id": "97ddb98d1063492d51aed28f9ae1192bb7a794b307a6ebcbb668cf6fb916b1d0",
+    "accession": "0001753926-26-002444",
+    "title": "8-K - Rocket Lab Corp (0001819994) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002444/0001753926-26-002444-index.htm",
+    "source_updated": "2026-12-17T09:24:26-05:00",
+    "first_seen": "2026-12-17T15:16:13.839724+00:00",
+    "item_codes": [
+      "1.01",
+      "2.01",
+      "2.03",
+      "7.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "material_agreement",
+      "acquisition_disposition",
+      "debt",
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1819994",
+      "symbol": "RKLB",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "a99cdfaea571294738716edb6a4bf3f7af145b361ec69abd130a10c5b4a5d624": {
+    "id": "a99cdfaea571294738716edb6a4bf3f7af145b361ec69abd130a10c5b4a5d624",
+    "accession": "0001331754-26-000253",
+    "title": "8-K - Federal Home Loan Bank of Indianapolis (0001331754) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1331754/000133175426000253/0001331754-26-000253-index.htm",
+    "source_updated": "2026-12-17T09:22:15-05:00",
+    "first_seen": "2026-12-17T15:16:13.839751+00:00",
+    "item_codes": [
+      "2.03"
+    ],
+    "catalysts": [
+      "debt"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1331754",
+      "symbol": null,
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "missing or multiple symbols",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "7de2b4bb3f631dc53340ad89cc37870bb18fedd8b111bd1c0c5b3ad1082083f5": {
+    "id": "7de2b4bb3f631dc53340ad89cc37870bb18fedd8b111bd1c0c5b3ad1082083f5",
+    "accession": "0001493152-26-057149",
+    "title": "8-K - INVO Fertility, Inc. (0001417926) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1417926/000149315226057149/0001493152-26-057149-index.htm",
+    "source_updated": "2026-12-17T09:18:23-05:00",
+    "first_seen": "2026-12-17T15:16:13.839773+00:00",
+    "item_codes": [
+      "8.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "other",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1417926",
+      "symbol": "IVF",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "c8e134bb1549729ab4f2742be9b4293287fb8cee1041d897d3653274e42c24ab": {
+    "id": "c8e134bb1549729ab4f2742be9b4293287fb8cee1041d897d3653274e42c24ab",
+    "accession": "0000950103-26-019386",
+    "title": "8-K - Iridium Communications Inc. (0001418819) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/0000950103-26-019386-index.htm",
+    "source_updated": "2026-12-17T09:17:36-05:00",
+    "first_seen": "2026-12-17T15:16:13.839795+00:00",
+    "item_codes": [
+      "2.01",
+      "3.01",
+      "3.03",
+      "5.01",
+      "5.02",
+      "5.03",
+      "8.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "acquisition_disposition",
+      "unclassified",
+      "unclassified",
+      "unclassified",
+      "management_change",
+      "unclassified",
+      "other",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1418819",
+      "symbol": "IRDM",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "84650b4663d21c08b78e90c7bb5fc0c0f2712cd5ece3a69f724d13725464de34": {
+    "id": "84650b4663d21c08b78e90c7bb5fc0c0f2712cd5ece3a69f724d13725464de34",
+    "accession": "0001493152-26-057147",
+    "title": "8-K - MOBIX LABS, INC (0001855467) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1855467/000149315226057147/0001493152-26-057147-index.htm",
+    "source_updated": "2026-12-17T09:15:31-05:00",
+    "first_seen": "2026-12-17T15:16:13.839831+00:00",
+    "item_codes": [
+      "7.01",
+      "8.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "other",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1855467",
+      "symbol": null,
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "missing or multiple symbols",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "2135048a1981e7c372e2f03790a3993455d6f4396ea93b90e243b70d685b45cb": {
+    "id": "2135048a1981e7c372e2f03790a3993455d6f4396ea93b90e243b70d685b45cb",
+    "accession": "0001193125-26-500457",
+    "title": "8-K - WOLFSPEED, INC. (0000895419) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/895419/000119312526500457/0001193125-26-500457-index.htm",
+    "source_updated": "2026-12-17T09:12:07-05:00",
+    "first_seen": "2026-12-17T15:16:13.839853+00:00",
+    "item_codes": [
+      "1.01",
+      "3.02",
+      "8.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "material_agreement",
+      "equity_issuance",
+      "other",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "895419",
+      "symbol": "WOLF",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "da5b063d6a48c88707aea7a85641e3a4dee8e9992553121e6c173f1d8c3bf6ec": {
+    "id": "da5b063d6a48c88707aea7a85641e3a4dee8e9992553121e6c173f1d8c3bf6ec",
+    "accession": "0001193125-26-500446",
+    "title": "8-K - Fidelity Private Credit Fund (0001920453) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1920453/000119312526500446/0001193125-26-500446-index.htm",
+    "source_updated": "2026-12-17T09:09:16-05:00",
+    "first_seen": "2026-12-17T15:16:13.839877+00:00",
+    "item_codes": [
+      "1.01",
+      "2.03",
+      "9.01"
+    ],
+    "catalysts": [
+      "material_agreement",
+      "debt",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1920453",
+      "symbol": null,
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "missing or multiple symbols",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "5f7b279c5cb40ec55bfd905e3be9b6f4e3cd62c91baea1491368e79cbaf04cd3": {
+    "id": "5f7b279c5cb40ec55bfd905e3be9b6f4e3cd62c91baea1491368e79cbaf04cd3",
+    "accession": "0001062993-26-006594",
+    "title": "8-K - Enertopia Corp. (0001346022) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1346022/000106299326006594/0001062993-26-006594-index.htm",
+    "source_updated": "2026-12-17T09:02:16-05:00",
+    "first_seen": "2026-12-17T15:16:13.839902+00:00",
+    "item_codes": [
+      "7.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1346022",
+      "symbol": "ENRT",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "8f41e2e00125c096da905e77182f3d0dc6cbfd6cd8ece95a89698020a834697d": {
+    "id": "8f41e2e00125c096da905e77182f3d0dc6cbfd6cd8ece95a89698020a834697d",
+    "accession": "0001104659-26-138118",
+    "title": "8-K - HUDSON TECHNOLOGIES INC /NY (0000925528) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/925528/000110465926138118/0001104659-26-138118-index.htm",
+    "source_updated": "2026-12-17T09:00:40-05:00",
+    "first_seen": "2026-12-17T15:16:13.839925+00:00",
+    "item_codes": [
+      "1.01",
+      "1.02",
+      "2.03",
+      "9.01"
+    ],
+    "catalysts": [
+      "material_agreement",
+      "agreement_termination",
+      "debt",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "925528",
+      "symbol": "HDSN",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "2acaf6d73b012a7221fd32d307979f8ad5e07208757cdd821f9ef1f33de52d84": {
+    "id": "2acaf6d73b012a7221fd32d307979f8ad5e07208757cdd821f9ef1f33de52d84",
+    "accession": "0001829126-26-013531",
+    "title": "8-K - Future Vision II Acquisition Corp. (0002010653) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/2010653/000182912626013531/0001829126-26-013531-index.htm",
+    "source_updated": "2026-12-17T09:00:32-05:00",
+    "first_seen": "2026-12-17T15:16:13.839954+00:00",
+    "item_codes": [
+      "3.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "2010653",
+      "symbol": null,
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "missing or multiple symbols",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "fe347bead03b66c7750d96e04c750a6a15339c3738ea52cfc5d372d83f460198": {
+    "id": "fe347bead03b66c7750d96e04c750a6a15339c3738ea52cfc5d372d83f460198",
+    "accession": "0001628280-26-079978",
+    "title": "8-K - MAMMOTH ENERGY SERVICES, INC. (0001679268) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1679268/000162828026079978/0001628280-26-079978-index.htm",
+    "source_updated": "2026-12-17T09:00:14-05:00",
+    "first_seen": "2026-12-17T15:16:13.839979+00:00",
+    "item_codes": [
+      "5.02"
+    ],
+    "catalysts": [
+      "management_change"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1679268",
+      "symbol": "TUSK",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "81ab39af0cdb0921849281a8f05d66c1a77b7b93044fda04fd361f829e45111f": {
+    "id": "81ab39af0cdb0921849281a8f05d66c1a77b7b93044fda04fd361f829e45111f",
+    "accession": "0001104659-26-138117",
+    "title": "8-K - INNOVATIVE SOLUTIONS & SUPPORT INC (0000836690) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/836690/000110465926138117/0001104659-26-138117-index.htm",
+    "source_updated": "2026-12-17T08:57:36-05:00",
+    "first_seen": "2026-12-17T15:16:13.840001+00:00",
+    "item_codes": [
+      "2.02",
+      "9.01"
+    ],
+    "catalysts": [
+      "earnings",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "836690",
+      "symbol": "IA",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "b71b71ab5634991ecb91cd8510373ccd5ef102e56b858d0ae52510365c19d5c8": {
+    "id": "b71b71ab5634991ecb91cd8510373ccd5ef102e56b858d0ae52510365c19d5c8",
+    "accession": "0001437749-26-040098",
+    "title": "8-K - AYTU BIOPHARMA, INC (0001385818) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1385818/000143774926040098/0001437749-26-040098-index.htm",
+    "source_updated": "2026-12-17T08:54:19-05:00",
+    "first_seen": "2026-12-17T15:16:13.840024+00:00",
+    "item_codes": [
+      "1.02",
+      "2.01",
+      "3.01",
+      "3.03",
+      "5.01",
+      "5.02",
+      "5.03",
+      "7.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "agreement_termination",
+      "acquisition_disposition",
+      "unclassified",
+      "unclassified",
+      "unclassified",
+      "management_change",
+      "unclassified",
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1385818",
+      "symbol": "AYTU",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "71f9363e91e99a730495f869eb803f49697a1c911989314e73c01c606224d841": {
+    "id": "71f9363e91e99a730495f869eb803f49697a1c911989314e73c01c606224d841",
+    "accession": "0001193125-26-500431",
+    "title": "8-K - Pathfinder Bancorp, Inc. (0001609065) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1609065/000119312526500431/0001193125-26-500431-index.htm",
+    "source_updated": "2026-12-17T08:53:50-05:00",
+    "first_seen": "2026-12-17T15:16:13.840070+00:00",
+    "item_codes": [
+      "5.02"
+    ],
+    "catalysts": [
+      "management_change"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1609065",
+      "symbol": "PBHC",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "8cfb89195be6ca73f6fa94b9ca7a7fe396997345bd1b2b8f6b850084c415309e": {
+    "id": "8cfb89195be6ca73f6fa94b9ca7a7fe396997345bd1b2b8f6b850084c415309e",
+    "accession": "0001193125-26-500423",
+    "title": "8-K - IN8BIO, INC. (0001740279) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526500423/0001193125-26-500423-index.htm",
+    "source_updated": "2026-12-17T08:49:31-05:00",
+    "first_seen": "2026-12-17T15:16:13.840095+00:00",
+    "item_codes": [
+      "8.01"
+    ],
+    "catalysts": [
+      "other"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1740279",
+      "symbol": "INAB",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "75e2451c47a746f20fe6e2de52f25e1bf56206a11ecfb66bf59607cfd1f9e84c": {
+    "id": "75e2451c47a746f20fe6e2de52f25e1bf56206a11ecfb66bf59607cfd1f9e84c",
+    "accession": "0001193125-26-500410",
+    "title": "8-K - Alcoa Corp (0001675149) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1675149/000119312526500410/0001193125-26-500410-index.htm",
+    "source_updated": "2026-12-17T08:36:39-05:00",
+    "first_seen": "2026-12-17T15:16:13.840116+00:00",
+    "item_codes": [
+      "8.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "other",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1675149",
+      "symbol": "AA",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "609b2e2aba1322a72df97635d9c026512520cdcfed1c95a252dbcf4ec2adcb8c": {
+    "id": "609b2e2aba1322a72df97635d9c026512520cdcfed1c95a252dbcf4ec2adcb8c",
+    "accession": "0001213900-26-130302",
+    "title": "8-K - SS Innovations International, Inc. (0001676163) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1676163/000121390026130302/0001213900-26-130302-index.htm",
+    "source_updated": "2026-12-17T08:35:13-05:00",
+    "first_seen": "2026-12-17T15:16:13.840138+00:00",
+    "item_codes": [
+      "8.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "other",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1676163",
+      "symbol": "SSII",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "3533975547e0a0e77de53f47024cad32d089e53819ccdfc492210a2b07e9532e": {
+    "id": "3533975547e0a0e77de53f47024cad32d089e53819ccdfc492210a2b07e9532e",
+    "accession": "0001175680-26-000047",
+    "title": "8-K - CytoDyn Inc. (0001175680) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1175680/000117568026000047/0001175680-26-000047-index.htm",
+    "source_updated": "2026-12-17T08:33:06-05:00",
+    "first_seen": "2026-12-17T15:16:13.840160+00:00",
+    "item_codes": [
+      "5.02",
+      "7.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "management_change",
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1175680",
+      "symbol": "CYDY",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "72af5bee1325a4f51094088b6ddda9b77a93d9fde41bbbfd7d567fb2748b2809": {
+    "id": "72af5bee1325a4f51094088b6ddda9b77a93d9fde41bbbfd7d567fb2748b2809",
+    "accession": "0001437749-26-040096",
+    "title": "8-K - BioCardia, Inc. (0000925741) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/925741/000143774926040096/0001437749-26-040096-index.htm",
+    "source_updated": "2026-12-17T08:32:56-05:00",
+    "first_seen": "2026-12-17T15:16:13.840185+00:00",
+    "item_codes": [
+      "8.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "other",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "925741",
+      "symbol": "BCDA",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "6c8300fa503b018f27fb2c2e8f1fbfef4068554ac73b78646ea71f7510ede6dc": {
+    "id": "6c8300fa503b018f27fb2c2e8f1fbfef4068554ac73b78646ea71f7510ede6dc",
+    "accession": "0001213900-26-130300",
+    "title": "8-K - Optimum Communications, Inc. (0001702780) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/0001213900-26-130300-index.htm",
+    "source_updated": "2026-12-17T08:32:50-05:00",
+    "first_seen": "2026-12-17T15:16:13.840206+00:00",
+    "item_codes": [
+      "1.01",
+      "1.03",
+      "2.04",
+      "5.02",
+      "7.01",
+      "8.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "material_agreement",
+      "unclassified",
+      "unclassified",
+      "management_change",
+      "unclassified",
+      "other",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1702780",
+      "symbol": "OPTU",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "5ae4033b9dfb758f39df0d2f773be11508b15841ab3d362725e4e6dcc0441952": {
+    "id": "5ae4033b9dfb758f39df0d2f773be11508b15841ab3d362725e4e6dcc0441952",
+    "accession": "0000723254-26-000052",
+    "title": "8-K - CINTAS CORP (0000723254) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/723254/000072325426000052/0000723254-26-000052-index.htm",
+    "source_updated": "2026-12-17T08:32:31-05:00",
+    "first_seen": "2026-12-17T15:16:13.840235+00:00",
+    "item_codes": [
+      "2.02",
+      "9.01"
+    ],
+    "catalysts": [
+      "earnings",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "723254",
+      "symbol": "CTAS",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "aff67d68a8140529764507b20369a0a40a0eb08ea34c73079724373b4ab4d1f4": {
+    "id": "aff67d68a8140529764507b20369a0a40a0eb08ea34c73079724373b4ab4d1f4",
+    "accession": "0001193125-26-500402",
+    "title": "8-K - PYXUS INTERNATIONAL, INC. (0000939930) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/939930/000119312526500402/0001193125-26-500402-index.htm",
+    "source_updated": "2026-12-17T08:30:09-05:00",
+    "first_seen": "2026-12-17T15:16:13.840258+00:00",
+    "item_codes": [
+      "1.01",
+      "1.02",
+      "2.03",
+      "3.02",
+      "9.01"
+    ],
+    "catalysts": [
+      "material_agreement",
+      "agreement_termination",
+      "debt",
+      "equity_issuance",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "939930",
+      "symbol": "PYYX",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "da1bc74beb83702b48c9dea944d9203734402c31cda46f4f42ca84185bddcf59": {
+    "id": "da1bc74beb83702b48c9dea944d9203734402c31cda46f4f42ca84185bddcf59",
+    "accession": "0001193125-26-500401",
+    "title": "8-K - SYNOPSYS INC (0000883241) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526500401/0001193125-26-500401-index.htm",
+    "source_updated": "2026-12-17T08:30:06-05:00",
+    "first_seen": "2026-12-17T15:16:13.840289+00:00",
+    "item_codes": [
+      "8.01"
+    ],
+    "catalysts": [
+      "other"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "883241",
+      "symbol": "SNPS",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "0b2d5f250fcf74fe48db81f694d99e763c9250215fd092ffac6095b2315e3c11": {
+    "id": "0b2d5f250fcf74fe48db81f694d99e763c9250215fd092ffac6095b2315e3c11",
+    "accession": "0001193125-26-500388",
+    "title": "8-K - Tenaya Therapeutics, Inc. (0001858848) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1858848/000119312526500388/0001193125-26-500388-index.htm",
+    "source_updated": "2026-12-17T08:19:16-05:00",
+    "first_seen": "2026-12-17T15:16:13.840310+00:00",
+    "item_codes": [
+      "5.02"
+    ],
+    "catalysts": [
+      "management_change"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1858848",
+      "symbol": "TNYA",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "70e9b126511af249c29e0549f6fa2d5c0ecae6e5219d825a385ff346942e5fd1": {
+    "id": "70e9b126511af249c29e0549f6fa2d5c0ecae6e5219d825a385ff346942e5fd1",
+    "accession": "0001193125-26-500385",
+    "title": "8-K - Avere Therapeutics, Inc. (0001661059) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1661059/000119312526500385/0001193125-26-500385-index.htm",
+    "source_updated": "2026-12-17T08:17:21-05:00",
+    "first_seen": "2026-12-17T15:16:13.840335+00:00",
+    "item_codes": [
+      "1.01",
+      "2.01",
+      "2.02",
+      "3.02",
+      "3.03",
+      "5.01",
+      "5.02",
+      "5.03",
+      "5.05",
+      "9.01"
+    ],
+    "catalysts": [
+      "material_agreement",
+      "acquisition_disposition",
+      "earnings",
+      "equity_issuance",
+      "unclassified",
+      "unclassified",
+      "management_change",
+      "unclassified",
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1661059",
+      "symbol": null,
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "missing or multiple symbols",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "752432b44549a8ea6586929778b9d9463e486abd63e514995400d63fbcf8e30e": {
+    "id": "752432b44549a8ea6586929778b9d9463e486abd63e514995400d63fbcf8e30e",
+    "accession": "0001213900-26-130290",
+    "title": "8-K - Silver Pegasus Acquisition Corp. (0002028735) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/2028735/000121390026130290/0001213900-26-130290-index.htm",
+    "source_updated": "2026-12-17T08:13:50-05:00",
+    "first_seen": "2026-12-17T15:16:13.840368+00:00",
+    "item_codes": [
+      "1.01",
+      "2.03",
+      "3.02",
+      "9.01"
+    ],
+    "catalysts": [
+      "material_agreement",
+      "debt",
+      "equity_issuance",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "2028735",
+      "symbol": null,
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "missing or multiple symbols",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "fdee3ae7841a04e8df5b54086e0295135f319ebfc6ba09fa4bc5f7ee65dadb48": {
+    "id": "fdee3ae7841a04e8df5b54086e0295135f319ebfc6ba09fa4bc5f7ee65dadb48",
+    "accession": "0001193125-26-500378",
+    "title": "8-K - LEMAITRE VASCULAR INC (0001158895) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1158895/000119312526500378/0001193125-26-500378-index.htm",
+    "source_updated": "2026-12-17T08:07:35-05:00",
+    "first_seen": "2026-12-17T15:16:13.840394+00:00",
+    "item_codes": [
+      "7.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1158895",
+      "symbol": "LMAT",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "eb7fb37c38c010b3d1226540943d8386e2eca5e2e267c607f10a9bd2ac1af583": {
+    "id": "eb7fb37c38c010b3d1226540943d8386e2eca5e2e267c607f10a9bd2ac1af583",
+    "accession": "0001213900-26-130284",
+    "title": "8-K - McKinley Acquisition Corp (0002067592) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026130284/0001213900-26-130284-index.htm",
+    "source_updated": "2026-12-17T08:05:38-05:00",
+    "first_seen": "2026-12-17T15:16:13.840416+00:00",
+    "item_codes": [
+      "1.01",
+      "1.02",
+      "2.03",
+      "3.02",
+      "7.01",
+      "8.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "material_agreement",
+      "agreement_termination",
+      "debt",
+      "equity_issuance",
+      "unclassified",
+      "other",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "2067592",
+      "symbol": null,
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "missing or multiple symbols",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "a41a43fd0b9a68a3b3b515564c717db3afb277dfd3e7b9fbec113b441944a793": {
+    "id": "a41a43fd0b9a68a3b3b515564c717db3afb277dfd3e7b9fbec113b441944a793",
+    "accession": "0001753926-26-002442",
+    "title": "8-K - CLEARONE INC (0000840715) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002442/0001753926-26-002442-index.htm",
+    "source_updated": "2026-12-17T08:05:11-05:00",
+    "first_seen": "2026-12-17T15:16:13.840446+00:00",
+    "item_codes": [
+      "7.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "840715",
+      "symbol": "CLRO",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "26668e6c66d4cf072e001b8181dd832e150aae553b98d86c17c68f5a786bcc2c": {
+    "id": "26668e6c66d4cf072e001b8181dd832e150aae553b98d86c17c68f5a786bcc2c",
+    "accession": "0000763744-26-000134",
+    "title": "8-K - LCI INDUSTRIES (0000763744) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/763744/000076374426000134/0000763744-26-000134-index.htm",
+    "source_updated": "2026-12-17T08:03:59-05:00",
+    "first_seen": "2026-12-17T15:16:13.840468+00:00",
+    "item_codes": [
+      "5.02",
+      "9.01"
+    ],
+    "catalysts": [
+      "management_change",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "763744",
+      "symbol": "LCII",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "f1572bd457af640181ff43c9b0009bbf60fe74b32314e5b6c5fd9ed0652a0b91": {
+    "id": "f1572bd457af640181ff43c9b0009bbf60fe74b32314e5b6c5fd9ed0652a0b91",
+    "accession": "0001437749-26-040093",
+    "title": "8-K - Aqua Metals, Inc. (0001621832) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1621832/000143774926040093/0001437749-26-040093-index.htm",
+    "source_updated": "2026-12-17T08:03:06-05:00",
+    "first_seen": "2026-12-17T15:16:13.840492+00:00",
+    "item_codes": [
+      "1.01",
+      "2.03",
+      "3.02",
+      "8.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "material_agreement",
+      "debt",
+      "equity_issuance",
+      "other",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1621832",
+      "symbol": "AQMS",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "03ef6497337ad56b6340f3057374d78ff3c8f77572a0286151c63349170134cf": {
+    "id": "03ef6497337ad56b6340f3057374d78ff3c8f77572a0286151c63349170134cf",
+    "accession": "0001213900-26-130282",
+    "title": "8-K - NEUROONE MEDICAL TECHNOLOGIES Corp (0001500198) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1500198/000121390026130282/0001213900-26-130282-index.htm",
+    "source_updated": "2026-12-17T08:00:41-05:00",
+    "first_seen": "2026-12-17T15:16:13.840518+00:00",
+    "item_codes": [
+      "2.02",
+      "7.01",
+      "8.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "earnings",
+      "unclassified",
+      "other",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1500198",
+      "symbol": "NMTC",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "32f298b52576b54a500d024c7297b61e35d540fb503c43a128e6266e4cdb0a74": {
+    "id": "32f298b52576b54a500d024c7297b61e35d540fb503c43a128e6266e4cdb0a74",
+    "accession": "0001493152-26-057129",
+    "title": "8-K - CDT Equity Inc. (0001896212) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1896212/000149315226057129/0001493152-26-057129-index.htm",
+    "source_updated": "2026-12-17T08:00:40-05:00",
+    "first_seen": "2026-12-17T15:16:13.840545+00:00",
+    "item_codes": [
+      "3.03",
+      "5.03",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1896212",
+      "symbol": null,
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "missing or multiple symbols",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "3483f714ed1c67737cad3d0331e1a978af8eb5e399454a43e985611292dbe9fd": {
+    "id": "3483f714ed1c67737cad3d0331e1a978af8eb5e399454a43e985611292dbe9fd",
+    "accession": "0001213900-26-130280",
+    "title": "8-K - Marwynn Holdings, Inc. (0002030522) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/2030522/000121390026130280/0001213900-26-130280-index.htm",
+    "source_updated": "2026-12-17T08:00:29-05:00",
+    "first_seen": "2026-12-17T15:16:13.840569+00:00",
+    "item_codes": [
+      "1.01",
+      "7.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "material_agreement",
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "2030522",
+      "symbol": "MWYN",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "5ba65fd27790e0e50a8e7ae44b0064d19ca0cd79ed1d7ddd0630ca58ff8c32b8": {
+    "id": "5ba65fd27790e0e50a8e7ae44b0064d19ca0cd79ed1d7ddd0630ca58ff8c32b8",
+    "accession": "0001683168-26-009601",
+    "title": "8-K - CitroTech Inc. (0000894556) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/894556/000168316826009601/0001683168-26-009601-index.htm",
+    "source_updated": "2026-12-17T08:00:16-05:00",
+    "first_seen": "2026-12-17T15:16:13.840593+00:00",
+    "item_codes": [
+      "5.02",
+      "7.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "management_change",
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "894556",
+      "symbol": "CITR",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "a5a54e929fd6ce92206b7495366cf809d65408f51f87130b701c09bbbdf72001": {
+    "id": "a5a54e929fd6ce92206b7495366cf809d65408f51f87130b701c09bbbdf72001",
+    "accession": "0000022444-26-000072",
+    "title": "8-K - COMMERCIAL METALS Co (0000022444) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/22444/000002244426000072/0000022444-26-000072-index.htm",
+    "source_updated": "2026-12-17T07:55:14-05:00",
+    "first_seen": "2026-12-17T15:16:13.840617+00:00",
+    "item_codes": [
+      "7.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "22444",
+      "symbol": "CMC",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "36c7c9e8a918f0114a62d62ee0e77bb0a5bd738fa7e4e620572b53920df38508": {
+    "id": "36c7c9e8a918f0114a62d62ee0e77bb0a5bd738fa7e4e620572b53920df38508",
+    "accession": "0001013272-26-000031",
+    "title": "8-K - NORWOOD FINANCIAL CORP (0001013272) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1013272/000101327226000031/0001013272-26-000031-index.htm",
+    "source_updated": "2026-12-17T07:46:18-05:00",
+    "first_seen": "2026-12-17T15:16:13.840638+00:00",
+    "item_codes": [
+      "8.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "other",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1013272",
+      "symbol": "NWFL",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "ab67737cde37cbf1036006109a703adae2c526a87f515eddfcf2310b50ca0434": {
+    "id": "ab67737cde37cbf1036006109a703adae2c526a87f515eddfcf2310b50ca0434",
+    "accession": "0000899051-26-000168",
+    "title": "8-K - ALLSTATE CORP (0000899051) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/899051/000089905126000168/0000899051-26-000168-index.htm",
+    "source_updated": "2026-12-17T07:44:31-05:00",
+    "first_seen": "2026-12-17T15:16:13.840660+00:00",
+    "item_codes": [
+      "7.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "899051",
+      "symbol": null,
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "missing or multiple symbols",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "206e2cb4d055e70622049567ac63ad4593533b9c54aaea7fa5a7ae55c5bbe8a5": {
+    "id": "206e2cb4d055e70622049567ac63ad4593533b9c54aaea7fa5a7ae55c5bbe8a5",
+    "accession": "0001104659-26-138076",
+    "title": "8-K - FUELCELL ENERGY INC (0000886128) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/886128/000110465926138076/0001104659-26-138076-index.htm",
+    "source_updated": "2026-12-17T07:35:16-05:00",
+    "first_seen": "2026-12-17T15:16:13.840681+00:00",
+    "item_codes": [
+      "2.02",
+      "7.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "earnings",
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "886128",
+      "symbol": null,
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "missing or multiple symbols",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "ed771fb2a5ff89307da00f2faf3d56cd763c22ca856c919fcea0f98bbe225f9e": {
+    "id": "ed771fb2a5ff89307da00f2faf3d56cd763c22ca856c919fcea0f98bbe225f9e",
+    "accession": "0001193125-26-500304",
+    "title": "8-K - Climb Bio, Inc. (0001768446) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1768446/000119312526500304/0001193125-26-500304-index.htm",
+    "source_updated": "2026-12-17T07:30:14-05:00",
+    "first_seen": "2026-12-17T15:16:13.840703+00:00",
+    "item_codes": [
+      "1.01"
+    ],
+    "catalysts": [
+      "material_agreement"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1768446",
+      "symbol": "CLYM",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "7edb1b2bf7b9c7e09125581f0e5fbb59b74cd80012e9f58511cd0e653ab171ae": {
+    "id": "7edb1b2bf7b9c7e09125581f0e5fbb59b74cd80012e9f58511cd0e653ab171ae",
+    "accession": "0001193125-26-500303",
+    "title": "8-K - Bausch & Lomb Corp (0001860742) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1860742/000119312526500303/0001193125-26-500303-index.htm",
+    "source_updated": "2026-12-17T07:28:18-05:00",
+    "first_seen": "2026-12-17T15:16:13.840724+00:00",
+    "item_codes": [
+      "5.02",
+      "7.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "management_change",
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1860742",
+      "symbol": "BLCO",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "9456416577d070fff58d888ff8334495eabd0b969ddd82a829da3a285fb10e59": {
+    "id": "9456416577d070fff58d888ff8334495eabd0b969ddd82a829da3a285fb10e59",
+    "accession": "0001193125-26-500300",
+    "title": "8-K - SAB Biotherapeutics, Inc. (0001833214) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1833214/000119312526500300/0001193125-26-500300-index.htm",
+    "source_updated": "2026-12-17T07:25:03-05:00",
+    "first_seen": "2026-12-17T15:16:13.840748+00:00",
+    "item_codes": [
+      "7.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1833214",
+      "symbol": "SABS",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "8fd94b18dc69a7d17e30b4a0ea3320d1593e5efdbc0d8bb875c6fbb542ee1380": {
+    "id": "8fd94b18dc69a7d17e30b4a0ea3320d1593e5efdbc0d8bb875c6fbb542ee1380",
+    "accession": "0001104659-26-138072",
+    "title": "8-K - Century Therapeutics, Inc. (0001850119) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1850119/000110465926138072/0001104659-26-138072-index.htm",
+    "source_updated": "2026-12-17T07:24:39-05:00",
+    "first_seen": "2026-12-17T15:16:13.840770+00:00",
+    "item_codes": [
+      "7.01",
+      "8.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "other",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1850119",
+      "symbol": "IPSC",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "fa6e52d1fbf594d0ccc907a25729d82a4c66b39d74b76c613e057ca763f8ff49": {
+    "id": "fa6e52d1fbf594d0ccc907a25729d82a4c66b39d74b76c613e057ca763f8ff49",
+    "accession": "0001193125-26-500294",
+    "title": "8-K - Ridgepost Capital, Inc. (0001841968) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1841968/000119312526500294/0001193125-26-500294-index.htm",
+    "source_updated": "2026-12-17T07:15:15-05:00",
+    "first_seen": "2026-12-17T15:16:13.840792+00:00",
+    "item_codes": [
+      "5.02",
+      "7.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "management_change",
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1841968",
+      "symbol": "RPC",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "2f64da2e6fb8dc4c5e8070f4f782dab97baff3cebc48f0cbc3f96ab4ff97e1ad": {
+    "id": "2f64da2e6fb8dc4c5e8070f4f782dab97baff3cebc48f0cbc3f96ab4ff97e1ad",
+    "accession": "0001628280-26-079909",
+    "title": "8-K - FACTSET RESEARCH SYSTEMS INC (0001013237) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1013237/000162828026079909/0001628280-26-079909-index.htm",
+    "source_updated": "2026-12-17T07:05:24-05:00",
+    "first_seen": "2026-12-17T15:16:13.840818+00:00",
+    "item_codes": [
+      "2.02",
+      "5.07",
+      "9.01"
+    ],
+    "catalysts": [
+      "earnings",
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1013237",
+      "symbol": "FDS",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "4dcad5708b1b2b653bce0f20caf09d32aff4e9e62f8e7297388cd544b0c1bdef": {
+    "id": "4dcad5708b1b2b653bce0f20caf09d32aff4e9e62f8e7297388cd544b0c1bdef",
+    "accession": "0001628280-26-079908",
+    "title": "8-K - GENERAL MILLS INC (0000040704) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/40704/000162828026079908/0001628280-26-079908-index.htm",
+    "source_updated": "2026-12-17T07:02:29-05:00",
+    "first_seen": "2026-12-17T15:16:13.840843+00:00",
+    "item_codes": [
+      "2.02",
+      "9.01"
+    ],
+    "catalysts": [
+      "earnings",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "40704",
+      "symbol": "GIS",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "68b8dbf2b2c2f77ff094777463a7b6b2c9978909a26eaff1dbe6c9b24f735085": {
+    "id": "68b8dbf2b2c2f77ff094777463a7b6b2c9978909a26eaff1dbe6c9b24f735085",
+    "accession": "0001193125-26-500289",
+    "title": "8-K - Decoy Therapeutics Inc. (0001615219) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526500289/0001193125-26-500289-index.htm",
+    "source_updated": "2026-12-17T07:02:13-05:00",
+    "first_seen": "2026-12-17T15:16:13.840865+00:00",
+    "item_codes": [
+      "7.01"
+    ],
+    "catalysts": [
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1615219",
+      "symbol": "DCOY",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "3b3e7012195e1e9addadecdf6b03d3335494bfc8dbe6696444a8246db5462e48": {
+    "id": "3b3e7012195e1e9addadecdf6b03d3335494bfc8dbe6696444a8246db5462e48",
+    "accession": "0001193125-26-500288",
+    "title": "8-K - J.Jill, Inc. (0001687932) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1687932/000119312526500288/0001193125-26-500288-index.htm",
+    "source_updated": "2026-12-17T07:01:22-05:00",
+    "first_seen": "2026-12-17T15:16:13.840887+00:00",
+    "item_codes": [
+      "1.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "material_agreement",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1687932",
+      "symbol": "JILL",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "32f46adbce31f18c65bdaedae6a321a3468ec0eb5ed63f1f0c3c3a651ddaa3ed": {
+    "id": "32f46adbce31f18c65bdaedae6a321a3468ec0eb5ed63f1f0c3c3a651ddaa3ed",
+    "accession": "0001170010-26-000114",
+    "title": "8-K - CARMAX INC (0001170010) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1170010/000117001026000114/0001170010-26-000114-index.htm",
+    "source_updated": "2026-12-17T07:00:32-05:00",
+    "first_seen": "2026-12-17T15:16:13.840909+00:00",
+    "item_codes": [
+      "2.02",
+      "9.01"
+    ],
+    "catalysts": [
+      "earnings",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1170010",
+      "symbol": "KMX",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "1e09c2fa7de0c2dc65bba69920ef9ef99fa55ef9071d6453ed2169e9eb8c7b97": {
+    "id": "1e09c2fa7de0c2dc65bba69920ef9ef99fa55ef9071d6453ed2169e9eb8c7b97",
+    "accession": "0001104659-26-138062",
+    "title": "8-K - Vision Marine Technologies Inc. (0001813783) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1813783/000110465926138062/0001104659-26-138062-index.htm",
+    "source_updated": "2026-12-17T07:00:27-05:00",
+    "first_seen": "2026-12-17T15:16:13.840931+00:00",
+    "item_codes": [
+      "1.01",
+      "3.02",
+      "9.01"
+    ],
+    "catalysts": [
+      "material_agreement",
+      "equity_issuance",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1813783",
+      "symbol": "VMAR",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "e41bdc26164cb6fcc8932265b0c08d633813491b59c115308b71709e07e4f9ee": {
+    "id": "e41bdc26164cb6fcc8932265b0c08d633813491b59c115308b71709e07e4f9ee",
+    "accession": "0001437749-26-040091",
+    "title": "8-K - Investar Holding Corp (0001602658) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1602658/000143774926040091/0001437749-26-040091-index.htm",
+    "source_updated": "2026-12-17T07:00:19-05:00",
+    "first_seen": "2026-12-17T15:16:13.840953+00:00",
+    "item_codes": [
+      "8.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "other",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1602658",
+      "symbol": "ISTR",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "ace61796ac6f52d3ff10c39782fb5915386fa59cbf2f7030872dde423c1d51e4": {
+    "id": "ace61796ac6f52d3ff10c39782fb5915386fa59cbf2f7030872dde423c1d51e4",
+    "accession": "0000085961-26-000025",
+    "title": "8-K - RYDER SYSTEM INC (0000085961) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/85961/000008596126000025/0000085961-26-000025-index.htm",
+    "source_updated": "2026-12-17T06:57:11-05:00",
+    "first_seen": "2026-12-17T15:16:13.840974+00:00",
+    "item_codes": [
+      "5.02",
+      "7.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "management_change",
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "85961",
+      "symbol": "R",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "ca601afb69b2564ba34985f466cde84f9ecbab530a60466f9f07a921a14c6f5b": {
+    "id": "ca601afb69b2564ba34985f466cde84f9ecbab530a60466f9f07a921a14c6f5b",
+    "accession": "0001493152-26-057119",
+    "title": "8-K - U.S. GoldMining Inc. (0001947244) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1947244/000149315226057119/0001493152-26-057119-index.htm",
+    "source_updated": "2026-12-17T06:45:17-05:00",
+    "first_seen": "2026-12-17T15:16:13.840998+00:00",
+    "item_codes": [
+      "7.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1947244",
+      "symbol": "USGO",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "ffed88e412eee0920f73b2a74dc2cb83fb3523fbb1ef0fd41043d8e6434087e4": {
+    "id": "ffed88e412eee0920f73b2a74dc2cb83fb3523fbb1ef0fd41043d8e6434087e4",
+    "accession": "0000065270-26-000079",
+    "title": "8-K - METHODE ELECTRONICS INC (0000065270) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/65270/000006527026000079/0000065270-26-000079-index.htm",
+    "source_updated": "2026-12-17T06:45:09-05:00",
+    "first_seen": "2026-12-17T15:16:13.841019+00:00",
+    "item_codes": [
+      "7.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "65270",
+      "symbol": "MEI",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "4f4e337aa9a991daa1354101bf488cfec585c414e556d59a4bf2c025ab2d7a88": {
+    "id": "4f4e337aa9a991daa1354101bf488cfec585c414e556d59a4bf2c025ab2d7a88",
+    "accession": "0001467373-26-000056",
+    "title": "8-K - Accenture plc (0001467373) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/0001467373-26-000056-index.htm",
+    "source_updated": "2026-12-17T06:41:25-05:00",
+    "first_seen": "2026-12-17T15:16:13.841046+00:00",
+    "item_codes": [
+      "2.02",
+      "9.01"
+    ],
+    "catalysts": [
+      "earnings",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1467373",
+      "symbol": "ACN",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "43419688cf2cb5eab56ec6d514f74ac937162b1cd56a446c8687116298204599": {
+    "id": "43419688cf2cb5eab56ec6d514f74ac937162b1cd56a446c8687116298204599",
+    "accession": "0001193125-26-500274",
+    "title": "8-K - PARSONS CORP (0000275880) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/275880/000119312526500274/0001193125-26-500274-index.htm",
+    "source_updated": "2026-12-17T06:40:51-05:00",
+    "first_seen": "2026-12-17T15:16:13.841081+00:00",
+    "item_codes": [
+      "5.02"
+    ],
+    "catalysts": [
+      "management_change"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "275880",
+      "symbol": "PSN",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "e94c7ce8e95e5b0617cbce2d0fe37f5be36ccf2aa1b1e676a5c632d960e5acdc": {
+    "id": "e94c7ce8e95e5b0617cbce2d0fe37f5be36ccf2aa1b1e676a5c632d960e5acdc",
+    "accession": "0000065270-26-000076",
+    "title": "8-K - METHODE ELECTRONICS INC (0000065270) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/65270/000006527026000076/0000065270-26-000076-index.htm",
+    "source_updated": "2026-12-17T06:40:05-05:00",
+    "first_seen": "2026-12-17T15:16:13.841105+00:00",
+    "item_codes": [
+      "1.01",
+      "7.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "material_agreement",
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "65270",
+      "symbol": "MEI",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "f1ab6c317f93d8629b9d5ceba677aa2e3569f02ca843ffab2187bc188cfc6979": {
+    "id": "f1ab6c317f93d8629b9d5ceba677aa2e3569f02ca843ffab2187bc188cfc6979",
+    "accession": "0001193125-26-500266",
+    "title": "8-K - PRUDENTIAL FINANCIAL INC (0001137774) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1137774/000119312526500266/0001193125-26-500266-index.htm",
+    "source_updated": "2026-12-17T06:34:35-05:00",
+    "first_seen": "2026-12-17T15:16:13.841128+00:00",
+    "item_codes": [
+      "7.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1137774",
+      "symbol": null,
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "missing or multiple symbols",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "9cb28d3b8a1416bcf889152624bdd0b4947688386d8da2e57e419edf46c2684b": {
+    "id": "9cb28d3b8a1416bcf889152624bdd0b4947688386d8da2e57e419edf46c2684b",
+    "accession": "0001104659-26-138046",
+    "title": "8-K - Net Power Inc. (0001845437) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1845437/000110465926138046/0001104659-26-138046-index.htm",
+    "source_updated": "2026-12-17T06:32:51-05:00",
+    "first_seen": "2026-12-17T15:16:13.841150+00:00",
+    "item_codes": [
+      "1.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "material_agreement",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1845437",
+      "symbol": null,
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "missing or multiple symbols",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "fb9246b2333949d47f98717611fcf4ab8839b5508e69822902b1084d734c7acb": {
+    "id": "fb9246b2333949d47f98717611fcf4ab8839b5508e69822902b1084d734c7acb",
+    "accession": "0001193125-26-500253",
+    "title": "8-K - WHIRLPOOL CORP /DE/ (0000106640) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/106640/000119312526500253/0001193125-26-500253-index.htm",
+    "source_updated": "2026-12-17T06:09:37-05:00",
+    "first_seen": "2026-12-17T15:16:13.841172+00:00",
+    "item_codes": [
+      "7.01"
+    ],
+    "catalysts": [
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "106640",
+      "symbol": null,
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "missing or multiple symbols",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "ac015d0a9024916faa848c68ed2ea5d992ad38f28df270287d4837e8f845c5cd": {
+    "id": "ac015d0a9024916faa848c68ed2ea5d992ad38f28df270287d4837e8f845c5cd",
+    "accession": "0001493152-26-057106",
+    "title": "8-K - Artificial Intelligence Technology Solutions Inc. (0001498148) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1498148/000149315226057106/0001493152-26-057106-index.htm",
+    "source_updated": "2026-12-17T06:08:05-05:00",
+    "first_seen": "2026-12-17T15:16:13.841195+00:00",
+    "item_codes": [
+      "8.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "other",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1498148",
+      "symbol": "AITX",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "60d0b647edc0b438b1bb23e1c4cd9a3d5214f13c739b63c64936764b71924917": {
+    "id": "60d0b647edc0b438b1bb23e1c4cd9a3d5214f13c739b63c64936764b71924917",
+    "accession": "0001104659-26-138014",
+    "title": "8-K - Energy Services of America CORP (0001357971) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1357971/000110465926138014/0001104659-26-138014-index.htm",
+    "source_updated": "2026-12-17T06:05:04-05:00",
+    "first_seen": "2026-12-17T15:16:13.841216+00:00",
+    "item_codes": [
+      "8.01"
+    ],
+    "catalysts": [
+      "other"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1357971",
+      "symbol": "ESOA",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "ebb8c137c97d6984e1abb6bbb4a3a050ae3cdc38bfdecc66db1cc655c0f45e21": {
+    "id": "ebb8c137c97d6984e1abb6bbb4a3a050ae3cdc38bfdecc66db1cc655c0f45e21",
+    "accession": "0001493152-26-057103",
+    "title": "8-K - SBC Medical Group Holdings Inc (0001930313) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1930313/000149315226057103/0001493152-26-057103-index.htm",
+    "source_updated": "2026-12-17T06:04:45-05:00",
+    "first_seen": "2026-12-17T15:16:13.841237+00:00",
+    "item_codes": [
+      "1.01",
+      "5.02",
+      "7.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "material_agreement",
+      "management_change",
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1930313",
+      "symbol": null,
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "missing or multiple symbols",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "7a836181f6b51dc64dfa20e9a602bfdf93bf2d765086bf9d4f8d3bfdf914f612": {
+    "id": "7a836181f6b51dc64dfa20e9a602bfdf93bf2d765086bf9d4f8d3bfdf914f612",
+    "accession": "0001104659-26-138005",
+    "title": "8-K - Global Net Lease, Inc. (0001526113) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1526113/000110465926138005/0001104659-26-138005-index.htm",
+    "source_updated": "2026-12-17T06:01:58-05:00",
+    "first_seen": "2026-12-17T15:16:13.841264+00:00",
+    "item_codes": [
+      "7.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1526113",
+      "symbol": null,
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "missing or multiple symbols",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "3e3d2e9bd405d291fae88f23357601ab48657ff231858c1d199a8fe9e219498a": {
+    "id": "3e3d2e9bd405d291fae88f23357601ab48657ff231858c1d199a8fe9e219498a",
+    "accession": "0001437749-26-040083",
+    "title": "8-K - ESCALADE INC (0000033488) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/33488/000143774926040083/0001437749-26-040083-index.htm",
+    "source_updated": "2026-12-17T06:01:56-05:00",
+    "first_seen": "2026-12-17T15:16:13.841287+00:00",
+    "item_codes": [
+      "8.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "other",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "33488",
+      "symbol": "ESCA",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "edd9f1243a0fa2793d54df1b5dcdf925de0169bfb91f6e65eef6cbfc272244ac": {
+    "id": "edd9f1243a0fa2793d54df1b5dcdf925de0169bfb91f6e65eef6cbfc272244ac",
+    "accession": "0001193125-26-500224",
+    "title": "8-K/A - HUBSPOT INC (0001404655) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1404655/000119312526500224/0001193125-26-500224-index.htm",
+    "source_updated": "2026-12-17T06:00:24-05:00",
+    "first_seen": "2026-12-17T15:16:13.841308+00:00",
+    "item_codes": [
+      "5.02",
+      "9.01"
+    ],
+    "catalysts": [
+      "management_change",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1404655",
+      "symbol": "HUBS",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "302b02b4b355aa18af2ba0b9159b996257f827d85b8d121da0c3d7d9b1e6bd20": {
+    "id": "302b02b4b355aa18af2ba0b9159b996257f827d85b8d121da0c3d7d9b1e6bd20",
+    "accession": "0001104659-26-137989",
+    "title": "8-K - Swarmer, Inc (0002092574) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/2092574/000110465926137989/0001104659-26-137989-index.htm",
+    "source_updated": "2026-12-16T21:16:12-05:00",
+    "first_seen": "2026-12-17T15:16:13.841332+00:00",
+    "item_codes": [
+      "1.01",
+      "8.01"
+    ],
+    "catalysts": [
+      "material_agreement",
+      "other"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "2092574",
+      "symbol": "SWMR",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "ff5d63e4caec11d831e0a1eec1abed16b2249364ec4dd23b45ef23c7cb31212a": {
+    "id": "ff5d63e4caec11d831e0a1eec1abed16b2249364ec4dd23b45ef23c7cb31212a",
+    "accession": "0001069157-26-000053",
+    "title": "8-K - EAST WEST BANCORP INC (0001069157) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1069157/000106915726000053/0001069157-26-000053-index.htm",
+    "source_updated": "2026-12-16T21:14:32-05:00",
+    "first_seen": "2026-12-17T15:16:13.841353+00:00",
+    "item_codes": [
+      "8.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "other",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1069157",
+      "symbol": "EWBC",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "cc7ea45202933cd0ef221335b388069b56e2a412b7ac8828db1f8485dd5acd23": {
+    "id": "cc7ea45202933cd0ef221335b388069b56e2a412b7ac8828db1f8485dd5acd23",
+    "accession": "0001193125-26-499979",
+    "title": "8-K - GRAN TIERRA ENERGY INC. (0001273441) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1273441/000119312526499979/0001193125-26-499979-index.htm",
+    "source_updated": "2026-12-16T20:04:43-05:00",
+    "first_seen": "2026-12-17T15:16:13.841377+00:00",
+    "item_codes": [
+      "5.02",
+      "9.01"
+    ],
+    "catalysts": [
+      "management_change",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1273441",
+      "symbol": "GTE",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "1a67a82ba5da817d841faa9d2d7c46f5a58ef7954977540f30f8b22343edcef3": {
+    "id": "1a67a82ba5da817d841faa9d2d7c46f5a58ef7954977540f30f8b22343edcef3",
+    "accession": "0001213900-26-130226",
+    "title": "8-K - Quanome Technologies, Inc. (0001996192) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1996192/000121390026130226/0001213900-26-130226-index.htm",
+    "source_updated": "2026-12-16T20:00:14-05:00",
+    "first_seen": "2026-12-17T15:16:13.841401+00:00",
+    "item_codes": [
+      "3.03",
+      "5.03",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1996192",
+      "symbol": "QNME",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "78594f53d7596f0459598cd58896a636f8d43077117275132948cbf8f7783d81": {
+    "id": "78594f53d7596f0459598cd58896a636f8d43077117275132948cbf8f7783d81",
+    "accession": "0001628280-26-079881",
+    "title": "8-K - Asana, Inc. (0001477720) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1477720/000162828026079881/0001628280-26-079881-index.htm",
+    "source_updated": "2026-12-16T19:42:39-05:00",
+    "first_seen": "2026-12-17T15:16:13.841425+00:00",
+    "item_codes": [
+      "8.01"
+    ],
+    "catalysts": [
+      "other"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1477720",
+      "symbol": "ASAN",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "1245be0aaf11387b642177321fe96155422847129a15dfaf48946bab734ea790": {
+    "id": "1245be0aaf11387b642177321fe96155422847129a15dfaf48946bab734ea790",
+    "accession": "0001564708-26-000284",
+    "title": "8-K - NEWS CORP (0001564708) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000284/0001564708-26-000284-index.htm",
+    "source_updated": "2026-12-16T19:32:39-05:00",
+    "first_seen": "2026-12-17T15:16:13.841445+00:00",
+    "item_codes": [
+      "8.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "other",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1564708",
+      "symbol": null,
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "missing or multiple symbols",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "3fcce7c6aed1ef7752db1098fdec52961d79960e16b1ccde96eef1fbe93e27a8": {
+    "id": "3fcce7c6aed1ef7752db1098fdec52961d79960e16b1ccde96eef1fbe93e27a8",
+    "accession": "0001185185-26-006095",
+    "title": "8-K - RTB Digital, Inc. (0001419275) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1419275/000118518526006095/0001185185-26-006095-index.htm",
+    "source_updated": "2026-12-16T19:02:30-05:00",
+    "first_seen": "2026-12-17T15:16:13.841467+00:00",
+    "item_codes": [
+      "5.07",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1419275",
+      "symbol": "RTB",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "e1618d72f20a7afaa82768d7b3d1f9bb900eed34b62d62662e3dec43d3c5d8d4": {
+    "id": "e1618d72f20a7afaa82768d7b3d1f9bb900eed34b62d62662e3dec43d3c5d8d4",
+    "accession": "0001437749-26-040069",
+    "title": "8-K - Trump Media & Technology Group Corp. (0001849635) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926040069/0001437749-26-040069-index.htm",
+    "source_updated": "2026-12-16T18:49:04-05:00",
+    "first_seen": "2026-12-17T15:16:13.841489+00:00",
+    "item_codes": [
+      "2.01",
+      "3.03",
+      "5.01",
+      "5.02",
+      "5.03",
+      "7.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "acquisition_disposition",
+      "unclassified",
+      "unclassified",
+      "management_change",
+      "unclassified",
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1849635",
+      "symbol": null,
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "missing or multiple symbols",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "ec71e91bb7a2b3dbff766efc054a14464084f35e4d96166db6560f43ab662df2": {
+    "id": "ec71e91bb7a2b3dbff766efc054a14464084f35e4d96166db6560f43ab662df2",
+    "accession": "0001193125-26-499775",
+    "title": "8-K - GRAN TIERRA ENERGY INC. (0001273441) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1273441/000119312526499775/0001193125-26-499775-index.htm",
+    "source_updated": "2026-12-16T18:32:58-05:00",
+    "first_seen": "2026-12-17T15:16:13.841519+00:00",
+    "item_codes": [
+      "2.01",
+      "8.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "acquisition_disposition",
+      "other",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1273441",
+      "symbol": "GTE",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "165ebd76b91c44a21f3f08ada8e112003660532b11029943aad1713a423ca9a2": {
+    "id": "165ebd76b91c44a21f3f08ada8e112003660532b11029943aad1713a423ca9a2",
+    "accession": "0001104659-26-137961",
+    "title": "8-K - Roman DBDR Acquisition Corp. II (0002032528) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/2032528/000110465926137961/0001104659-26-137961-index.htm",
+    "source_updated": "2026-12-16T18:29:58-05:00",
+    "first_seen": "2026-12-17T15:16:13.841542+00:00",
+    "item_codes": [
+      "5.03",
+      "5.07",
+      "8.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "unclassified",
+      "other",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "2032528",
+      "symbol": null,
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "missing or multiple symbols",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "412411de1441420f6696c7e4caf7bc3ae22b2573a78140183c7c122b29300dff": {
+    "id": "412411de1441420f6696c7e4caf7bc3ae22b2573a78140183c7c122b29300dff",
+    "accession": "0001213900-26-130203",
+    "title": "8-K - BioRestorative Therapies, Inc. (0001505497) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1505497/000121390026130203/0001213900-26-130203-index.htm",
+    "source_updated": "2026-12-16T18:02:05-05:00",
+    "first_seen": "2026-12-17T15:16:13.841566+00:00",
+    "item_codes": [
+      "4.02",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1505497",
+      "symbol": "BRTX",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "accee095e5e12ebe4a2491250b9c67b07a76baec43f907d7a34d17b652cb1786": {
+    "id": "accee095e5e12ebe4a2491250b9c67b07a76baec43f907d7a34d17b652cb1786",
+    "accession": "0001193125-26-499667",
+    "title": "8-K - Flowco Holdings Inc. (0002035149) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/2035149/000119312526499667/0001193125-26-499667-index.htm",
+    "source_updated": "2026-12-16T17:51:00-05:00",
+    "first_seen": "2026-12-17T15:16:13.841589+00:00",
+    "item_codes": [
+      "5.02",
+      "8.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "management_change",
+      "other",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "2035149",
+      "symbol": "FLOC",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "eef2b17b96e8cf3f7ac657d699b1b0fa52fd22ad152c961b267e19d709f2e53b": {
+    "id": "eef2b17b96e8cf3f7ac657d699b1b0fa52fd22ad152c961b267e19d709f2e53b",
+    "accession": "0001193125-26-499655",
+    "title": "8-K - CalciMedica, Inc. (0001534133) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1534133/000119312526499655/0001193125-26-499655-index.htm",
+    "source_updated": "2026-12-16T17:44:19-05:00",
+    "first_seen": "2026-12-17T15:16:13.841613+00:00",
+    "item_codes": [
+      "5.02"
+    ],
+    "catalysts": [
+      "management_change"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1534133",
+      "symbol": "CALC",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "f6ff1d380c361472914582a51fb5456d1c4eee97b86b790ee889300470f123a7": {
+    "id": "f6ff1d380c361472914582a51fb5456d1c4eee97b86b790ee889300470f123a7",
+    "accession": "0000093389-26-000118",
+    "title": "8-K - STANDARD MOTOR PRODUCTS, INC. (0000093389) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/93389/000009338926000118/0000093389-26-000118-index.htm",
+    "source_updated": "2026-12-16T17:44:04-05:00",
+    "first_seen": "2026-12-17T15:16:13.841636+00:00",
+    "item_codes": [
+      "5.03",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "93389",
+      "symbol": "SMP",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "8f1feb12e1b4140297c26a5ac0b67f04016c008581962f363159a7c3213dc0f2": {
+    "id": "8f1feb12e1b4140297c26a5ac0b67f04016c008581962f363159a7c3213dc0f2",
+    "accession": "0001587523-26-000039",
+    "title": "8-K - Knowles Corp (0001587523) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1587523/000158752326000039/0001587523-26-000039-index.htm",
+    "source_updated": "2026-12-16T17:43:03-05:00",
+    "first_seen": "2026-12-17T15:16:13.841658+00:00",
+    "item_codes": [
+      "1.01",
+      "2.03",
+      "9.01"
+    ],
+    "catalysts": [
+      "material_agreement",
+      "debt",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1587523",
+      "symbol": "KN",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "3e24d733c2fec6bca63488899a50ee9120e37bb6a0f4d010d62b889989172503": {
+    "id": "3e24d733c2fec6bca63488899a50ee9120e37bb6a0f4d010d62b889989172503",
+    "accession": "0001104659-26-137948",
+    "title": "8-K - Energy Services of America CORP (0001357971) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1357971/000110465926137948/0001104659-26-137948-index.htm",
+    "source_updated": "2026-12-16T17:42:21-05:00",
+    "first_seen": "2026-12-17T15:16:13.841682+00:00",
+    "item_codes": [
+      "1.01",
+      "3.02",
+      "7.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "material_agreement",
+      "equity_issuance",
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1357971",
+      "symbol": "ESOA",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "90ab01b333ecfded2e1f0b7496c8bf833569db60e88af95797bf6697797599a6": {
+    "id": "90ab01b333ecfded2e1f0b7496c8bf833569db60e88af95797bf6697797599a6",
+    "accession": "0001791942-26-000014",
+    "title": "8-K - JBS N.V. (0001791942) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1791942/000179194226000014/0001791942-26-000014-index.htm",
+    "source_updated": "2026-12-16T17:40:49-05:00",
+    "first_seen": "2026-12-17T15:16:13.841708+00:00",
+    "item_codes": [
+      "7.01",
+      "8.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "other",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1791942",
+      "symbol": "JBS",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "05feb825936003f58af84bc2b742b1d6aab283129cb874551fc53e9678bab7c1": {
+    "id": "05feb825936003f58af84bc2b742b1d6aab283129cb874551fc53e9678bab7c1",
+    "accession": "0000787250-26-000065",
+    "title": "8-K - DPL LLC (0000787250) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/787250/000078725026000065/0000787250-26-000065-index.htm",
+    "source_updated": "2026-12-16T17:35:42-05:00",
+    "first_seen": "2026-12-17T15:16:13.841730+00:00",
+    "item_codes": [
+      "8.01"
+    ],
+    "catalysts": [
+      "other"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "787250",
+      "symbol": null,
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "missing or multiple symbols",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "53c63e11026bc3d820015b5570eb98e3809a116659504be92a9d7ae5e0c26d02": {
+    "id": "53c63e11026bc3d820015b5570eb98e3809a116659504be92a9d7ae5e0c26d02",
+    "accession": "0000939057-26-000326",
+    "title": "8-K - PROVIDENT FINANCIAL HOLDINGS INC (0001010470) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1010470/000093905726000326/0000939057-26-000326-index.htm",
+    "source_updated": "2026-12-16T17:32:34-05:00",
+    "first_seen": "2026-12-17T15:16:13.841773+00:00",
+    "item_codes": [
+      "5.04",
+      "9.01"
+    ],
+    "catalysts": [
+      "unclassified",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1010470",
+      "symbol": "PROV",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
+  },
+  "eac3f5fde8906b6df5b52404d70091765035c86d12dfb3387874e0b9e769b8fa": {
+    "id": "eac3f5fde8906b6df5b52404d70091765035c86d12dfb3387874e0b9e769b8fa",
+    "accession": "0001193125-26-499618",
+    "title": "8-K - Capital Bancorp Inc (0001419536) (Filer)",
+    "source": "SEC",
+    "url": "https://www.sec.gov/Archives/edgar/data/1419536/000119312526499618/0001193125-26-499618-index.htm",
+    "source_updated": "2026-12-16T17:31:50-05:00",
+    "first_seen": "2026-12-17T15:16:13.841796+00:00",
+    "item_codes": [
+      "8.01",
+      "9.01"
+    ],
+    "catalysts": [
+      "other",
+      "unclassified"
+    ],
+    "status": "classified",
+    "outcomes": {},
+    "historical_trade_eligible": false,
+    "direction": null,
+    "strength": null,
+    "issuer_mapping": {
+      "cik": "1419536",
+      "symbol": "CBNK",
+      "mapping_observed_at": "2026-12-17T15:16:14.028968+00:00",
+      "reason": "unique current mapping",
+      "historical_trade_eligible": false
+    },
+    "mapping_decision_at": "2026-12-17T15:16:14.043510+00:00"
   }
 }
