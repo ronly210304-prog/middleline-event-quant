@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-21T13:09:35.478283+00:00",
-  "new_events": 57,
-  "total_events": 752,
-  "mapped_events": 543,
+  "timestamp": "2026-12-21T21:40:45.286663+00:00",
+  "new_events": 99,
+  "total_events": 851,
+  "mapped_events": 612,
   "mapping_error": null,
   "mode": "collection_only",
   "paper_initial_cash": 100,
